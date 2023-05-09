@@ -23,5 +23,5 @@ TODO
 TODO
 # Discord Support
 TODO
-#Bug Tracking
+# Bug Tracking
 TODO
