@@ -8,8 +8,11 @@ VPBM supports backup and restore of a wide range of game related content, includ
 * Pinup Popper front end media files
 * Pinup System stored game database settings
 * VPX Specific
-    * VPX Backglass files, POV files, ROM, NVRAM altsound, altcolor and other vPinMame files
-* VPX Game specific registry settings
-***
+    * Backglass and POV files
+    * UltraDMD and FlexDMD content
+    * vPinMame ROM, NVRAM (including offset), altsound, altcolor files
+    * VPReg.stg settings content
+    * Game specific vPinMame registry settings
+* Additional filter rules can be setup by users to include additional content not met by the default rules
 ![vpbmFullScreen](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/e121c49b-6298-4559-a640-6bfc00cdbaad)
 
