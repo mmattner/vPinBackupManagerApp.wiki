@@ -12,6 +12,9 @@ The Save button can be used to save settings changes that have been made. Perfor
 The following values can be set:
 * _**Visual Pinball Base Path**_<br/>
 This value is stored in the settings file as VpinballBasePath and represents the base of the Pinup Popper "Baller Installer" installation. Baller Installer installs all emulators plus the Pinup System software in a common base directory, which by default is C:\\vPinball. This value should only need to change if the Baller Installer installation path was altered.
+
+![image](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/3743e641-cdb8-4e06-9c28-4a08816710e1)
+
 * _**Pinup Popper Install Path**_<br/>
 This value is stored in the settings file as Pinup/PinupDir and represents the installed location of Pinup Popper. In a normal Baller Installer install, this sits inside Visual Pinball Base Path. This value can be relative to Visual Pinball Base Path (if it resides inside) or stored as an absolute path. The value will be saved as a relative value if it is inside Visual Pinball Base Path.
 * _**Backup Path**_<br/>
