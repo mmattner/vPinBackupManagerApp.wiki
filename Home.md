@@ -1,4 +1,4 @@
-![logoTrans](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/39a3fcd8-6485-46fe-b614-b88d3eb23aa7)
+![logo](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/5e956a00-eac5-46d1-8ba5-7a947ac8f345)
 
 _Page is a work in progress, come back later to view updates_
 # What is Virtual Pinball Backup Manager
