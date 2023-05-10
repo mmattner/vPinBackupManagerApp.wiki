@@ -57,8 +57,7 @@ The emulators block contains a list of all supported emulators, identified by th
 While each emulator block only contains the emulator name empty by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#advanced-settings) below for additional settings that can be added here.
 
 # Advanced Settings
-
-![FullConfig](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/606f2ed4-9d46-43c2-a9e5-da3745fb7b0c)
+<img align="right" src="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/606f2ed4-9d46-43c2-a9e5-da3745fb7b0c">
 
 Advanced settings are only intended to be updated by users with an advanced knowledge of VPBM configuraiton, and allow a mechanism to add new global filtering rules for emulators.
 By default, each emulator configuration in the Emulators configuration block contains only a Name value, providing a way for VPBM to identify the pinball emulators that it supports, similarly the Pinup configuration block contains only a PinupDir value indicating the location of the base Pinup System directory.
