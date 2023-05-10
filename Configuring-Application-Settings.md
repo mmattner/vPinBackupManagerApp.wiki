@@ -21,7 +21,7 @@ This value is stored in the settings file as Pinup/PinupDir and represents the i
 
 * _**Backup Path**_<br/>
 This value is stored in the settings file as BackupPath and represents the path that backups will be stored in. By default it is set to sit inside the VpinballBasePath, however in normally operation this is unlikely as backups will generally be stored on a separate disk, or even network drive. Example values for this include: D:\\backups and \\mynetworkserver\\C$\\pinballBackups, where the first example uses a backup folder on the D drive, and the second option connects to a network drive.
-## VPBM ExportManagement
+## VPBM Export Management
 
 ![vPinballExportMgmt](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/cad89abd-fa8b-4f22-b75d-8f65ddfd9036)
 
