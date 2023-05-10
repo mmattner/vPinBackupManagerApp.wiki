@@ -57,4 +57,33 @@ The emulators block contains a list of all supported emulators, identified by th
 While each emulator block only contains the emulator name empty by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#advanced-settings) below for additional settings that can be added here.
 
 # Advanced Settings
-TODO
+Advanced settings are only intended to be updated by users with an advanced knowledge of VPBM configuraiton, and allow a mechanism to add new global filtering rules for emulators.
+By default, each emulator configuration in the Emulators configuration block contains only a Name value, providing a way for VPBM to identify the pinball emulators that it supports, similarly the Pinup configuration block contains only a PinupDir value indicating the location of the base Pinup System directory.
+Advanced users can add configuration elements to these configuration blocks to alter the way the VPBM manages the backup/restore process. The core function performed by VPBM is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of filters defined for each emulator type and pinup system which are used to identify files that match individual games.
+The following built-in filters exist by default for VPBM.
+### **Visual Pinball X**
+* Path=Tables, Filters=[GAMENAME].vpx
+* Path=Tables, Filters=[GAMENAME].directb2s
+* Path=Tables, Filters=[GAMENAME].pov
+* Path=Tables, Filters=[GAMECODE]
+* Path=VPinMAME\altcolor, Filters=[GAMECODE]
+* Path=VPinMAME\altsound, Filters=[GAMECODE]
+* Path=VPinMAME\nvram, Filters=[GAMECODE].nvram, [GAMECODE].nv
+* Path=VPinMAME\roms, Filters=@[GAMECODE].zip
+### **Future Pinball**
+* Path=Tables, Filters=[GAMENAME].fpt
+* Path=BAM\cfg, Filters=[GAMENAME].cfg
+### **Pinup System**
+Path* =PUPVideo, Filters=[GAMECODE]
+* Path=POPMedia\[POPPERMEDIADIR]\Audio, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\AudioLaunch, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\Backglass, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\DMD, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\GameHelp, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\GameInfo, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\Loading, Filters=[GAMENAME].*, [GAMENAME]01(SCREEN0).*, [GAMENAME]01(SCREEN1).*, "[GAMENAME]01(SCREEN2).*, [GAMENAME]01(SCREEN3).*, [GAMENAME]01(SCREEN5).*
+* Path=POPMedia\[POPPERMEDIADIR]\Menu, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\Other2, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\Playfield, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\Topper, Filters=[GAMENAME].*
+* Path=POPMedia\[POPPERMEDIADIR]\Wheel, Filters=[GAMENAME].*
