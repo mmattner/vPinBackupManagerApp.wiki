@@ -4,3 +4,4 @@
 * [Getting Started](https://github.com/mmattner/vPinBackupManagerWiki/wiki#getting-started)
 * [Discord Support](https://github.com/mmattner/vPinBackupManagerWiki/wiki#discord-support)
 * [Bug Tracking](https://github.com/mmattner/vPinBackupManagerWiki/wiki#bug-tracking)
+## Configuring Application Settings
