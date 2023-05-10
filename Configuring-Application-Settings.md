@@ -40,3 +40,7 @@ This value provides a read only view of the current machines host identifier whi
 ![vPinballLogMgmt](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/949c295c-970e-4237-8639-bc638e5a50f4)
 
 Provides the ability to alter the level of log detail produced. There are 6 levels available, in order from most granular to least, they are: Verbose, Debug, Information, Warning, Error, Fatal. The default level of Information is generally a suitable level to use, Verbose, or Debug would generally only be used by developers, while setting logging to Warning, Error, Fatal will reduce logging to only log in cases where abnormal events have occurred.
+# Editing Settings File Manually
+TODO
+# Advanced Settings
+TODO
