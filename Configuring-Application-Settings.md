@@ -1,7 +1,7 @@
 # Settings Overview
 Settings are used to control finer details of how VPBM will operate. There are multiple ways of modifying settings targeting different experience levels.
 Most users will be able to do all that they need using the File->Settings menu. This option is also the only way to add an Export Host Identifier to allow backups to be encoded for export to an alternate host. All backups are encoded to be only readable on the machine they were created on - but it is possibly to export these backups to be readable on another machine, using this setting.
-More experienced users have the ability to edit the configuration file directly using a text editor, while advanced users are able to configure additional advanced filters to control the files assigned to each game.
+More experienced users have the ability to edit the configuration file directly using a text editor, while advanced users are able to configure additional advanced filters to control the files assigned to each game. 
 # Settings Menu
 The Settings menu option found in the File menu provides a easy to use method for changing basic application settings. As can be seen in the screenshot, the Settings form provides integrated tips and information about the settings that are available for update, these will be discussed in more details below.
 The Reset button can be used to revert available settings back to the default values.
