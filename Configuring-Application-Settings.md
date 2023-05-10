@@ -67,14 +67,18 @@ The following built-in filters exist by default for VPBM.
 * Path=Tables, Filters=[GAMENAME].vpx
 * Path=Tables, Filters=[GAMENAME].directb2s
 * Path=Tables, Filters=[GAMENAME].pov
-* Path=Tables, Filters=[GAMECODE]
+* Path=Tables, Filters=[GAMECODE].UltraDMD
+* Path=VPinMAME\VPMAlias.txt, Filters=/0/[GAMECODE], Type=CSV
 * Path=VPinMAME\altcolor, Filters=[GAMECODE]
 * Path=VPinMAME\altsound, Filters=[GAMECODE]
 * Path=VPinMAME\nvram, Filters=[GAMECODE].nvram, [GAMECODE].nv
 * Path=VPinMAME\roms, Filters=@[GAMECODE].zip
+* Path=User\VPReg.stg, Filters=[GAMEVRREGCODE]. Type=VPREG
+
 ### **Future Pinball**
 * Path=Tables, Filters=[GAMENAME].fpt
 * Path=BAM\cfg, Filters=[GAMENAME].cfg
+
 ### **Pinup System**
 Path* =PUPVideo, Filters=[GAMECODE]
 * Path=POPMedia\[POPPERMEDIADIR]\Audio, Filters=[GAMENAME].*
