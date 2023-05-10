@@ -30,8 +30,8 @@ This optional value is stored in the settings file as _**ExportPath**_. Only use
 The ExportPath is only of use if an explicit Export Host Identifier value has been set.
 * _**Export Host Identifier**_<br/>
 This optional value is not stored in the settings file. Only use this field if VPBM is being used to generate backups for a second 'target' machine. The value used to populate this field is a code representing the host machine for which exported backups will be generated. To obtain the code to use to support exporting of backups to a given host, a copy of VPBM must be installed on the intended target host (which is required to process backups regardless). Open the VPBM instance on the other host and open the corresponding Settings dialog (this dialog). Once on the Settings dialog, select and copy the (green) This Host Identifier text value and copy this text to this machine (via email, USR, or similar means). The value obtained can then be pasted into the Export Host Identifier text field to specify this host as the target of export files.
-The Export Host Identifier will be shown shaded red if the current value is determined to be invalid. To test how this setting works, copy the local host identifier into the export host identifier and confirm that the created file can be opened on this machine.
-WARNING: Updating the Export Host Identifier value will result in all existing export files being deleted as they will not be valid with a new Export Host Identifier.
+The Export Host Identifier will be shown shaded red if the current value is determined to be invalid. To test how this setting works, copy the local host identifier into the export host identifier and confirm that the created file can be opened on this machine.<br/>
+**WARNING: Updating the Export Host Identifier value will result in all existing export files being deleted as they will not be valid with a new Export Host Identifier.**<br/>
 * _**This Host Identifier**_<br/>
 This value provides a read only view of the current machines host identifier which can be copied into another VPBM instances Export Host Identifier field. All games backed up by VPBM on this machine will use this host identifier to lock the backup files. Any backups imported to this machine from other machines must be encoded with this identifier to allow them to be extracted.
 ## VPBM Log Management
@@ -43,7 +43,7 @@ Provides the ability to alter the level of log detail produced. There are 6 leve
 # Editing Settings File Manually
 <img align="right" src="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/90431346-db8a-4495-9ccb-615da37054a3">
 The process for manually editing settings is simple, open the file vPinBackupManager.json located in the VPBM installation directory using your preferred text editor and edit the appropriate files discussed above.<br/>
-`#ffffff`WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.<br/>
+**WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.**<br/>
 The basic content of a VPBM settings file is:
 
 * _**VpinballBasePath**_ <br/>
