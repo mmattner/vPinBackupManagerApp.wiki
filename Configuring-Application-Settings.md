@@ -45,12 +45,12 @@ The process for manually editing settings is simple, open the file vPinBackupMan
 WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.
 The basic content of a VPBM settings file is:
 * _**VpinballBasePath**_<br/>
-This value represents the base of the Pinup Popper "Baller Installer" installation. Baller Installer installs all emulators plus the Pinup System software in a common base directory, which by default is C:\\vPinball. This value should only need to change if the Baller Installer installation path was altered.
+This value corresponds to the value _**Visual Pinball Base Path**_ described in [VPinball Paths](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#vpinball-paths)
 * _**BackupPath**_<br/>
-This path represents the path that backups will be stored in. By default it is set to sit inside the VpinballBasePath, however in normally operation this is unlikely as backups will generally be stored on a separate disk, or even network drive. Example values for this include: D:\\backups and \\mynetworkserver\\C$\\pinballBackups, where the first example uses a backup folder on the D drive, and the second option connects to a network drive.
+This value corresponds to the value _**Backup Path**_ described in [VPBM Backup Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#vpbm-backup-management)
 * _**ExportPath**_<br/>
-This path is optional, and only of use if VPBM is being used to generate backups for a second 'target' machine. When this is the case a directory structure is setup to mimic the BackupPath structure, however all backups stored here are encoded for the target machine. Example values for this include: D:\\exports and \\mynetworkserver\\C$\\pinballExports, where the first example uses an export folder on the D drive, and the second option connects to a network drive.
-The ExportPath is only of use if an explicit Export Host Identifier value has been set.
+This value corresponds to the value _**Export Path**_ described in [VPBM Export Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#vpbm-exportmanagement)
+
 
 # Advanced Settings
 TODO
