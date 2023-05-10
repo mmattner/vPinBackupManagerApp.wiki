@@ -12,21 +12,21 @@ The following values can be set:
 ![vPinballPaths](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/ca961422-fc16-4b29-a210-902f6aaffa0d)
 
 * _**Visual Pinball Base Path**_<br/>
-This value is stored in the settings file as VpinballBasePath and represents the base of the Pinup Popper "Baller Installer" installation. Baller Installer installs all emulators plus the Pinup System software in a common base directory, which by default is C:\\vPinball. This value should only need to change if the Baller Installer installation path was altered.
+This value is stored in the settings file as _**VpinballBasePath**_ and represents the base of the Pinup Popper "Baller Installer" installation. Baller Installer installs all emulators plus the Pinup System software in a common base directory, which by default is C:\\vPinball. This value should only need to change if the Baller Installer installation path was altered.
 * _**Pinup Popper Install Path**_<br/>
-This value is stored in the settings file as Pinup/PinupDir and represents the installed location of Pinup Popper. In a normal Baller Installer install, this sits inside Visual Pinball Base Path. This value can be relative to Visual Pinball Base Path (if it resides inside) or stored as an absolute path. The value will be saved as a relative value if it is inside Visual Pinball Base Path.
+This value is stored in the settings file as _**Pinup/PinupDir**_ and represents the installed location of Pinup Popper. In a normal Baller Installer install, this sits inside Visual Pinball Base Path. This value can be relative to Visual Pinball Base Path (if it resides inside) or stored as an absolute path. The value will be saved as a relative value if it is inside Visual Pinball Base Path.
 ## VPBM Backup Management
 
 ![vPinballBackupMgmt](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/7ba71a1e-1585-48ef-a8af-9febf3ed6d29)
 
 * _**Backup Path**_<br/>
-This value is stored in the settings file as BackupPath and represents the path that backups will be stored in. By default it is set to sit inside the VpinballBasePath, however in normally operation this is unlikely as backups will generally be stored on a separate disk, or even network drive. Example values for this include: D:\\backups and \\mynetworkserver\\C$\\pinballBackups, where the first example uses a backup folder on the D drive, and the second option connects to a network drive.
+This value is stored in the settings file as _**BackupPath**_ and represents the path that backups will be stored in. By default it is set to sit inside the VpinballBasePath, however in normally operation this is unlikely as backups will generally be stored on a separate disk, or even network drive. Example values for this include: D:\\backups and \\mynetworkserver\\C$\\pinballBackups, where the first example uses a backup folder on the D drive, and the second option connects to a network drive.
 ## VPBM Export Management
 
 ![vPinballExportMgmt](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/cad89abd-fa8b-4f22-b75d-8f65ddfd9036)
 
 * _**Export Path**_<br/>
-This optional value is stored in the settings file as ExportPath. Only use this field if VPBM is being used to generate backups for a second 'target' machine. When this is the case a directory structure is setup to mimic the BackupPath structure, however all backups stored here are encoded for the target machine. Example values for this include: D:\\exports and \\mynetworkserver\\C$\\pinballExports, where the first example uses an export folder on the D drive, and the second option connects to a network drive.
+This optional value is stored in the settings file as _**ExportPath**_. Only use this field if VPBM is being used to generate backups for a second 'target' machine. When this is the case a directory structure is setup to mimic the BackupPath structure, however all backups stored here are encoded for the target machine. Example values for this include: D:\\exports and \\mynetworkserver\\C$\\pinballExports, where the first example uses an export folder on the D drive, and the second option connects to a network drive.
 The ExportPath is only of use if an explicit Export Host Identifier value has been set.
 * _**Export Host Identifier**_<br/>
 This optional value is not stored in the settings file. Only use this field if VPBM is being used to generate backups for a second 'target' machine. The value used to populate this field is a code representing the host machine for which exported backups will be generated. To obtain the code to use to support exporting of backups to a given host, a copy of VPBM must be installed on the intended target host (which is required to process backups regardless). Open the VPBM instance on the other host and open the corresponding Settings dialog (this dialog). Once on the Settings dialog, select and copy the (green) This Host Identifier text value and copy this text to this machine (via email, USR, or similar means). The value obtained can then be pasted into the Export Host Identifier text field to specify this host as the target of export files.
