@@ -6,27 +6,28 @@ More experienced users have the ability to edit the configuration file directly 
 The Settings menu option found in the File menu provides a easy to use method for changing basic application settings. As can be seen in the screenshot, the Settings form provides integrated tips and information about the settings that are available for update, these will be discussed in more details below.
 The Reset button can be used to revert available settings back to the default values.
 The Save button can be used to save settings changes that have been made. Performing a save will restart the system so that the settings changes can take effect. The Save button is only enabled when there are valid changes to save. Values which have changed are shaded with a yellow background to highlight the proposed changes to the user.
-
-![Settings](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/2cd5bbbe-a2f2-4768-8bd8-b2c15dcf7739)
-
 The following values can be set:
+## VPinball Paths
+
+![image](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/840bdb72-e049-4e3f-a08a-3efe319a4bd3)
+
 * _**Visual Pinball Base Path**_<br/>
 This value is stored in the settings file as VpinballBasePath and represents the base of the Pinup Popper "Baller Installer" installation. Baller Installer installs all emulators plus the Pinup System software in a common base directory, which by default is C:\\vPinball. This value should only need to change if the Baller Installer installation path was altered.
-
-![image](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/3743e641-cdb8-4e06-9c28-4a08816710e1)
-
 * _**Pinup Popper Install Path**_<br/>
 This value is stored in the settings file as Pinup/PinupDir and represents the installed location of Pinup Popper. In a normal Baller Installer install, this sits inside Visual Pinball Base Path. This value can be relative to Visual Pinball Base Path (if it resides inside) or stored as an absolute path. The value will be saved as a relative value if it is inside Visual Pinball Base Path.
+## VPBM Backup Management
 * _**Backup Path**_<br/>
 This value is stored in the settings file as BackupPath and represents the path that backups will be stored in. By default it is set to sit inside the VpinballBasePath, however in normally operation this is unlikely as backups will generally be stored on a separate disk, or even network drive. Example values for this include: D:\\backups and \\mynetworkserver\\C$\\pinballBackups, where the first example uses a backup folder on the D drive, and the second option connects to a network drive.
 * _**Export Path**_<br/>
 This optional value is stored in the settings file as ExportPath. Only use this field if VPBM is being used to generate backups for a second 'target' machine. When this is the case a directory structure is setup to mimic the BackupPath structure, however all backups stored here are encoded for the target machine. Example values for this include: D:\\exports and \\mynetworkserver\\C$\\pinballExports, where the first example uses an export folder on the D drive, and the second option connects to a network drive.
 The ExportPath is only of use if an explicit Export Host Identifier value has been set.
+## VPBM ExportManagement
 * _**Export Host Identifier**_<br/>
 This optional value is not stored in the settings file. Only use this field if VPBM is being used to generate backups for a second 'target' machine. The value used to populate this field is a code representing the host machine for which exported backups will be generated. To obtain the code to use to support exporting of backups to a given host, a copy of VPBM must be installed on the intended target host (which is required to process backups regardless). Open the VPBM instance on the other host and open the corresponding Settings dialog (this dialog). Once on the Settings dialog, select and copy the (green) This Host Identifier text value and copy this text to this machine (via email, USR, or similar means). The value obtained can then be pasted into the Export Host Identifier text field to specify this host as the target of export files.
 The Export Host Identifier will be shown shaded red if the current value is determined to be invalid. To test how this setting works, copy the local host identifier into the export host identifier and confirm that the created file can be opened on this machine.
 WARNING: Updating the Export Host Identifier value will result in all existing export files being deleted as they will not be valid with a new Export Host Identifier.
 * _**This Host Identifier**_<br/>
 This value provides a read only view of the current machines host identifier which can be copied into another VPBM instances Export Host Identifier field. All games backed up by VPBM on this machine will use this host identifier to lock the backup files. Any backups imported to this machine from other machines must be encoded with this identifier to allow them to be extracted.
+## VPBM Log Management
 * _**Logging Level**_<br/>
 Provides the ability to alter the level of log detail produced. There are 6 levels available, in order from most granular to least, they are: Verbose, Debug, Information, Warning, Error, Fatal. The default level of Information is generally a suitable level to use, Verbose, or Debug would generally only be used by developers, while setting logging to Warning, Error, Fatal will reduce logging to only log in cases where abnormal events have occurred.
