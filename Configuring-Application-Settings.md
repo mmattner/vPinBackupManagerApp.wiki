@@ -16,8 +16,15 @@ This value is stored in the settings file as VpinballBasePath and represents the
 * _**Pinup Popper Install Path**_<br/>
 This value is stored in the settings file as Pinup/PinupDir and represents the installed location of Pinup Popper. In a normal Baller Installer install, this sits inside Visual Pinball Base Path. This value can be relative to Visual Pinball Base Path (if it resides inside) or stored as an absolute path. The value will be saved as a relative value if it is inside Visual Pinball Base Path.
 ## VPBM Backup Management
+
+![vPinballBackupMgmt](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/7ba71a1e-1585-48ef-a8af-9febf3ed6d29)
+
 * _**Backup Path**_<br/>
 This value is stored in the settings file as BackupPath and represents the path that backups will be stored in. By default it is set to sit inside the VpinballBasePath, however in normally operation this is unlikely as backups will generally be stored on a separate disk, or even network drive. Example values for this include: D:\\backups and \\mynetworkserver\\C$\\pinballBackups, where the first example uses a backup folder on the D drive, and the second option connects to a network drive.
+## VPBM ExportManagement
+
+![vPinballExportMgmt](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/cad89abd-fa8b-4f22-b75d-8f65ddfd9036)
+
 * _**Export Path**_<br/>
 This optional value is stored in the settings file as ExportPath. Only use this field if VPBM is being used to generate backups for a second 'target' machine. When this is the case a directory structure is setup to mimic the BackupPath structure, however all backups stored here are encoded for the target machine. Example values for this include: D:\\exports and \\mynetworkserver\\C$\\pinballExports, where the first example uses an export folder on the D drive, and the second option connects to a network drive.
 The ExportPath is only of use if an explicit Export Host Identifier value has been set.
@@ -30,4 +37,7 @@ WARNING: Updating the Export Host Identifier value will result in all existing e
 This value provides a read only view of the current machines host identifier which can be copied into another VPBM instances Export Host Identifier field. All games backed up by VPBM on this machine will use this host identifier to lock the backup files. Any backups imported to this machine from other machines must be encoded with this identifier to allow them to be extracted.
 ## VPBM Log Management
 * _**Logging Level**_<br/>
+
+![vPinballLogMgmt](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/949c295c-970e-4237-8639-bc638e5a50f4)
+
 Provides the ability to alter the level of log detail produced. There are 6 levels available, in order from most granular to least, they are: Verbose, Debug, Information, Warning, Error, Fatal. The default level of Information is generally a suitable level to use, Verbose, or Debug would generally only be used by developers, while setting logging to Warning, Error, Fatal will reduce logging to only log in cases where abnormal events have occurred.
