@@ -1,5 +1,5 @@
 ![logoTrans](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/39a3fcd8-6485-46fe-b614-b88d3eb23aa7)
-<span style="font-size: 36pt; color: rgb(0, 153, 0);">VPBM</span>
+<span style="font-size:36pt; color:rgb(0, 153, 0);text-shadow:black -1px -1px, black 0px -1px, black 1px -1px, black -1px 1px, black 0px 1px, black 1px 1px;">VPBM</span>
 
 _Page is a work in progress, come back later to view updates_
 # What is Virtual Pinball Backup Manager
