@@ -43,7 +43,8 @@ Provides the ability to alter the level of log detail produced. There are 6 leve
 # Editing Settings File Manually
 <img align="right" src="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/90431346-db8a-4495-9ccb-615da37054a3">
 The process for manually editing settings is simple, open the file vPinBackupManager.json located in the VPBM installation directory using your preferred text editor and edit the appropriate files discussed above.<br/>
-**WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.**<br/>
+
+**WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.** <br/>
 The basic content of a VPBM settings file is:
 
 * _**VpinballBasePath**_ <br/>
