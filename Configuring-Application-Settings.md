@@ -4,8 +4,6 @@ Most users will be able to do all that they need using the File->Settings menu. 
 More experienced users have the ability to edit the configuration file directly using a text editor, while advanced users are able to configure additional advanced filters to control the files assigned to each game.
 # Settings Menu
 The Settings menu option found in the File menu provides a easy to use method for changing basic application settings. As can be seen in the screenshot, the Settings form provides integrated tips and information about the settings that are available for update, these will be discussed in more details below.
-![Settings](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/2cd5bbbe-a2f2-4768-8bd8-b2c15dcf7739)
-
 The Reset button can be used to revert available settings back to the default values.
 The Save button can be used to save settings changes that have been made. Performing a save will restart the system so that the settings changes can take effect. The Save button is only enabled when there are valid changes to save. Values which have changed are shaded with a yellow background to highlight the proposed changes to the user.
 ![Settings](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/2cd5bbbe-a2f2-4768-8bd8-b2c15dcf7739)
