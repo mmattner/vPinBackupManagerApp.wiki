@@ -69,13 +69,13 @@ The following built-in filters exist by default for VPBM.
 * Path=Tables, Filters=[GAMENAME].pov
 * Path=Tables, Filters=[GAMECODE].UltraDMD
 * Path=VPinMAME\VPMAlias.txt, Filters=/0/[GAMECODE], Type=CSV
-_searches for entry in column 0 of the VPMAlais.txt file matching [GAMECODE]_
+<br/>_searches for entry in column 0 of the VPMAlais.txt file matching [GAMECODE]_
 * Path=VPinMAME\altcolor, Filters=[GAMECODE]
 * Path=VPinMAME\altsound, Filters=[GAMECODE]
 * Path=VPinMAME\nvram, Filters=[GAMECODE].nvram, [GAMECODE].nv
 * Path=VPinMAME\roms, Filters=@[GAMECODE].zip
 * Path=User\VPReg.stg, Filters=[GAMEVRREGCODE]. Type=VPREG
-_searches for storage entry in the VPReg.stg file with name matching [GAMEVRREGCODE]_
+<br/>_searches for storage entry in the VPReg.stg file with name matching [GAMEVRREGCODE]_
 
 ### **Future Pinball**
 * Path=Tables, Filters=[GAMENAME].fpt
