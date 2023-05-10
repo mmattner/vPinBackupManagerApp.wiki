@@ -16,9 +16,6 @@ VPBM supports backup and restore of a wide range of game related content, includ
     * VPReg.stg settings content
     * Game specific vPinMame registry settings
 * Additional filter rules can be setup by users to include additional content not met by the default rules
-
-[![thumbnail](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/c6c4e717-7f46-4c7b-af5d-216f8dc9cab0)](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/e121c49b-6298-4559-a640-6bfc00cdbaad) _[click to expand](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/e121c49b-6298-4559-a640-6bfc00cdbaad)_
-
 # Download & Installation
 The latest stable release of VPBM is hosted on VPUniverse [here](https://vpuniverse.com/files/file/13996-virtual-pinball-backup-manager-installer/)
 # Getting Started
