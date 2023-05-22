@@ -1,4 +1,4 @@
-# Overview
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Overview
 <a href="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/fb07c185-cf32-4574-82b7-5e6ac7c4feba"><img align="right" src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/e7d2b351-dcb3-4d7d-817e-a415f29b381b" title="click to expand"></a>
 The Selected Game Content panel provides a read only view of game files and related content that make up a game and its settings. This content includes:
 
@@ -15,7 +15,7 @@ The source of information viewed in this panel is determined by the selections m
 2. If **Backup** is selected, the displayed content is taken from the currently games backup file.
 
 There are two components that make up this panel, these are listed here and described in further detail below.
-# Quick View Status Strip
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Quick View Status Strip
 The Quick View Status Strip is shown as a strip of traffic light coloured rectangles across the top of the **Selected Game Content** panel.
 
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0f417cb2-2d05-491e-b48f-a4d9182a3f0c)
@@ -29,7 +29,7 @@ This status strip provides a very quick to view indication of the presence or no
 Hovering the mouse over a status panel will provide a description of the file it represents, and for files that were found, will provide the file name for quick reference.
 
 For files that were found a single click will expand the tree view below to navigate to the file that has been clicked on.
-# Tree View
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Tree View
 
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/131f48d9-54aa-49e6-96d5-d5ff7aae6e3c)
 
