@@ -7,5 +7,5 @@
 ## [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings)
 * [Settings Overview](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#settings-overview)
 * [Settings Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings#settings-menu)
-* [Editing Settings File Manually](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings#editing-settings-file-manually)
-* [Advanced Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings#advanced-settings)
+* [Editing Settings File Manually](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-editing-settings-file-manually)
+* [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#advanced-settings)
