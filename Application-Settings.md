@@ -49,12 +49,12 @@ The basic content of a VPBM settings file is:
 * _**VpinballBasePath**_ <br/>
 This value corresponds to the value _**Visual Pinball Base Path**_ described in [VPinball Paths](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpinball-paths)
 * _**BackupPath** _<br/>
-This value corresponds to the value _**Backup Path**_ described in [VPBM Backup Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings#vpbm-backup-management)
+This value corresponds to the value _**Backup Path**_ described in [VPBM Backup Management](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpbm-backup-management)
 * _**ExportPath**_<br/>
 This value corresponds to the value _**Export Path**_ described in [VPBM Export Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings#vpbm-exportmanagement)
 * _ **Emulators**_<br/>
 The emulators block contains a list of all supported emulators, identified by the name of the emulator - as it is stored within the Emulator Setup page of the Pinup Popper Setup application shown [here](https://www.nailbuster.com/wikipinup/doku.php?id=getting_started).
-While each emulator block only contains the emulator name empty by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings#advanced-settings) below for additional settings that can be added here.
+While each emulator block only contains the emulator name empty by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Advanced Settings
 Advanced settings are only intended to be updated by users with an advanced knowledge of VPBM configuration, and allow a mechanism to add new global filtering rules for emulators.
