@@ -12,6 +12,16 @@ In addition to managing custom filters, the Custom File Filters panel provides a
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0c7b9e96-42ba-4a3d-b0e8-eecbf919273e)
 
 # Defining a Filter
+Custom File Filters are made up of two elements, shown below:
+
+### Path
+A path relative to Emulator Base Path to perform the filtering in. Wildcards (*) are not permitted in this path.
+### Filter
+A filter to apply to the contents of Path to identify game content. A filter may match to a filename within Path or to a directory name. When a match is made to a directory, the directory and all its content is included as game content. Wildcards (*) may be included in this filter, however path separators (\) are not.
+
+Both Path and Filter values may make use of VPBM path variables, described below to represent parts of the path/filename. The calculated values of these variables is displayed in the bottom of the Custom File Filters Panel
+
+In the example image the calculated values are 007 Goldeneye (Sega 1996) VPinWorkshop 1.0 MOD VR for [GAMENAME] and gldneye for [GAMECODE]. The [GAMECODE] value is used in the second example filter to look for a directory inside the VPinMAME\artwork directory matching the [GAMECODE] value so would look for files or directories called gldneye.
 
 # Path Variables
 
