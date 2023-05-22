@@ -18,8 +18,6 @@ VPBM supports backup and restore of a wide range of game related content, includ
 * Additional filter rules can be setup by users to include additional content not met by the default rules
 # Download & Installation
 Download the latest stable release of VPBM from the [releases section](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)
-# Getting Started
-TODO
 # Updates
 VPBM contains built in update functionality. At startup, if connected to the internet, VPBM searches for any available updates. If an update is found, VPBM displays an indication of the update in the status bar.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/b3c8d780-bb18-462d-8220-d16214bc2918)
