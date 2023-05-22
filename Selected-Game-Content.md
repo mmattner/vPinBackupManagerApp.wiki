@@ -8,7 +8,7 @@ The Selected Game Content panel provides a read only view of game files and rela
 
 As mentioned above, this information is read only and allows users to see what values have been found (when viewing current game content) or what values have been stored in the backup file (when viewing backup game content).
 
-The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/selectedGameDisplayControl.html) panel.
+The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) panel.
 
 1. If Disk is selected, the displayed content is taken from the currently active Pinup Popper database.
 2. If Backup is selected, the displayed content is taken from the currently games backup file.
