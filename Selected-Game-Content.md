@@ -1,5 +1,5 @@
 # Overview
-<a href="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/e7d2b351-dcb3-4d7d-817e-a415f29b381b"><img align="right" src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/fb07c185-cf32-4574-82b7-5e6ac7c4feba" title="click to expand"></a>
+<a href="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/fb07c185-cf32-4574-82b7-5e6ac7c4feba"><img align="right" src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/e7d2b351-dcb3-4d7d-817e-a415f29b381b" title="click to expand"></a>
 The Selected Game Content panel provides a read only view of game files and related content that make up a game and its settings. This content includes:
 
 1. All emulator defined game files, as dictated by configured gamer filters. Examples includes game/table files, as well as B2S and POV files, VPinMAME ROM, and alt colour/sound files or BAM game config files.
