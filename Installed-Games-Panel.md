@@ -3,16 +3,40 @@
 # Colour Coding Rules
 
 # Viewing Backup Differences
+Hovering over a game marked as not matching the backup (red rows) will provide a tooltip identifying all the differences between the backup file and the files on the system. This allows the user to better understand the inconsistency and determine how to resolve it. In the example the game **Attack from Mars (Bally 1995) G5k 1.1 SSF** is being hovered over (screen capture does not show the pointer icon).
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/5e548828-6395-472e-b304-8594c43998d7)
 
+Changes shown in the tooltip are broken into the following categories:
+
+**Files missing from backup**
+These are files found on the system (using configured file matching rules) that were not found in the backup file.
+**Files only in backup**
+These are files that exist in the backup file that were not found on the system (using configured file matching rules).
+**Files with differences**
+These are files found to have different content between the system and the backup file.
+**Game Details (Database) differs**
+The backup file contains a copy of all game details found in the PinUp database when it was backed up, this entry is an indication that one or more database entries differ between the system and backup content.
+**Game Registry entries differ**
+Some emulators store information about games in the registry (in particular Visual Pinball/vPinMame) uses the registry to save game settings). These settings are stored in the backup file. This entry is an indication that one or more registry values differ between the system and backup content.
+**Game custom file filters differ**
+This application allows users to define custom file filters to find additional game specific files associated with a game, this is described further in [Custom File Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/customFileFilters.html), however this indication indicates that the custom file filters stored for the current system and game differ from those used when the backup was created.
+
+The [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameContent.html) and [Selected Game Details](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameDetails.html) panels can be used further to drill to the files in question and provide further insight.
 # Filtering Games
+The Filter by Emulator combo box allows users to filter the games displayed in the game details table.
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/29fb6adf-75a3-45a5-9022-51e0fb773a12)
 
+There are two filtering options available:
+1. **Filter on Emulator** allows users to limit displayed games to a single emulator, or all emulators
+2. **Only View Games Requiring Action** allows users to hide all games that have matching backups and only show games still requiring action
 # Restoring Deleted Games
-
+Refer to [Restore Deleted Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/restoreDeletedGames.html) for details on how to restore previously deleted games from stored backups.
 # Importing New Games
-
+Refer to [Import Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/importNewGames.html) for details on how to import new games from out side of the stored backups.
 # Sorting Games
 The headings in the game list allow rows to be sorted. Clicking on the headers will adjust row sorting. In this example, rows are being sorted by game name in a descending order.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/6fb16278-66fc-44a2-9aae-5dcc770f366c)
+
 Sorting can be performed on both the Emulator and Name columns in either an ascending or descending order. As can be seen in the Name column heading, an arrow identifies the sort order being used.
 # Games List Control Buttons
 Five buttons residing across the top of the **Installed Games** panel provide the key operations that are perfomed within VPBM, these operations are described below.
