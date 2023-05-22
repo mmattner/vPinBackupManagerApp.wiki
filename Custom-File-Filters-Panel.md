@@ -29,6 +29,9 @@ In the example image the calculated values are **007 Goldeneye (Sega 1996) VPinW
 
 **[GAMECODE]**:Instances of the text "[GAMECODE]" in the Path or File Filter values will be replaced by the corresponding text value. This value represents the internal game name (cGameName in VPX and sometimes cPuPPack in Future Pinball) of the game. If no value is found the game script this value will be blank.
 
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/f8326d87-1887-4478-839f-dccefca8c124)
+
+
 # Managing Custom File Filters
 three buttons are provided to allow users to **Create** new, **Update** or **Delete** existing custom filters. These buttons will become available when they are valid to use.
 
