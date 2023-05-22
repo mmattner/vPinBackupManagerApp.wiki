@@ -1,5 +1,4 @@
-<img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="60" />
-_This page is a work in progress, come back later to view updates_
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/602aa57a-d35b-4d79-971a-9319df3b2161)
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> What is Virtual Pinball Backup Manager
 <a href="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/e121c49b-6298-4559-a640-6bfc00cdbaad"><img align="right" src="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/c6c4e717-7f46-4c7b-af5d-216f8dc9cab0" title="click to expand"></a>
