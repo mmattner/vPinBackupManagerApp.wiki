@@ -16,6 +16,10 @@ VPBM supports backup and restore of a wide range of game related content, includ
     * VPReg.stg settings content
     * Game specific vPinMame registry settings
 * Additional filter rules can be setup by users to include additional content not met by the default rules
+
+## Help Quick Links
+1. [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings) help
+
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Download & Installation
 Download the latest stable release of VPBM from the [releases section](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Updates
