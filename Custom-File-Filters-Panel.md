@@ -32,7 +32,7 @@ In the example image the calculated values are **007 Goldeneye (Sega 1996) VPinW
 ## Overriding Path Variables
 Some path variables provide functionality to allow users to overwrite their values. This allows for vairables incorrectly extracted, or not able to be extracted to be manually set (and stored) by the user. To mark a variable for override, check the override checkbox to the left of the varaible value. Onced marked for override, the variables text field is enabled and its value can be changed. Click the **Override** button to save the update.
 
-In the example below, **[GAMECODE]** has been marked for override.
+In the example below, **[GAMECODE]** has been marked for override meaning that any filter containing **[GAMECODE]** will use **gldneye-newcode**.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/f8326d87-1887-4478-839f-dccefca8c124)
 
 
