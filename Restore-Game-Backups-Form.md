@@ -1,7 +1,7 @@
 
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/1ccf22f9-0660-4566-98d0-f94b0438772f)
 
-# Overview
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Overview
 The **Restore Game Backups** form allows backup games that are do not have a corresponding entry in the **Pinup System** database to be restored to the system.
 
 This function is very similar to the **Restore Selected** functionality found on the [Installed Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel) panel, which the key difference being that **Restore Selected** operates on games that are already present in the **Pinup System** while this import functionality handles games that do not already exist in the **Pinup System** database but for which backups exist in the appropriate backup directory - generally these will be games previously installed, backed up, and then deleted.
@@ -14,7 +14,7 @@ Games that are deleted from the [Installed Games](https://github.com/mmattner/vP
 
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/841fc082-ea13-463d-9e20-9111e312498e)
 
-# How to Restore Deleted Game Backups
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> How to Restore Deleted Game Backups
 The following steps are used to import new games using menu options.
 
 1. Select the **Restore From Backup** option from the [Import Menu](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-Menu#restore-from-backup-menu-option).
