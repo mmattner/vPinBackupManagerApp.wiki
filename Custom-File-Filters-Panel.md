@@ -30,6 +30,7 @@ In the example image the calculated values are **007 Goldeneye (Sega 1996) VPinW
 **[GAMECODE]**:Instances of the text "[GAMECODE]" in the Path or File Filter values will be replaced by the corresponding text value. This value represents the internal game name (cGameName in VPX and sometimes cPuPPack in Future Pinball) of the game. If no value is found the game script this value will be blank.
 
 ## Overriding Path Variables
+Some vpath variables provide functionality to allow users to overwrite their values. This allows for vairables incorrectly extracted, or not able to be extracted to be manually set (and stored) by the user. To mark a variable for override, check the override checkbox to the left of the varaible value. Onced marked for override, the variables text field is enabled and its value can be changed. Click the **Override** button to save the update.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/f8326d87-1887-4478-839f-dccefca8c124)
 
 
