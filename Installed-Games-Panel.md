@@ -10,6 +10,7 @@ Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBa
 Non backed up games use the default colouring of black text on white rows when unselected and white text on blue rows when selected.
 1. The game AC-DC (Stern 2012) Britman 1.01 MOD in the screenshot is an example of an unselected row that has not been backed up.
 2. The game AC-DC (Stern 2012) Ninuzzu 1.5 SSF MOD in the screenshot is an example of a selected row that has not been backed up.
+
 Colouring of backed up games reflects the status of the individual backups by comparing the contents of each games backup , to the corresponding files found in the system. A green shading theme is used when the backup content matches the content found on the system, while a red theme is used when there are differences found between the backup file and the content found on the system. The row colours are shaded darker when rows are selected.
 1. The game Addams Family, The (Bally 1992) G5k 2.3.1 SSF in the screenshot is an example of an unselected row that has a backup with matching content.
 2. The game Addams Family, The (Bally 1992) SG1bsoN 1.0.0 MOD in the screenshot is an example of a selected row that has a backup with matching content.
