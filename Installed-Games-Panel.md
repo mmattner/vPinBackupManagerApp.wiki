@@ -9,16 +9,27 @@ Hovering over a game marked as not matching the backup (red rows) will provide a
 Changes shown in the tooltip are broken into the following categories:
 
 **Files missing from backup**
+
 These are files found on the system (using configured file matching rules) that were not found in the backup file.
+
 **Files only in backup**
+
 These are files that exist in the backup file that were not found on the system (using configured file matching rules).
+
 **Files with differences**
+
 These are files found to have different content between the system and the backup file.
+
 **Game Details (Database) differs**
+
 The backup file contains a copy of all game details found in the PinUp database when it was backed up, this entry is an indication that one or more database entries differ between the system and backup content.
+
 **Game Registry entries differ**
+
 Some emulators store information about games in the registry (in particular Visual Pinball/vPinMame) uses the registry to save game settings). These settings are stored in the backup file. This entry is an indication that one or more registry values differ between the system and backup content.
+
 **Game custom file filters differ**
+
 This application allows users to define custom file filters to find additional game specific files associated with a game, this is described further in [Custom File Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/customFileFilters.html), however this indication indicates that the custom file filters stored for the current system and game differ from those used when the backup was created.
 
 The [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameContent.html) and [Selected Game Details](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameDetails.html) panels can be used further to drill to the files in question and provide further insight.
