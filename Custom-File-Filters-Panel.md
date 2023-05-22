@@ -38,7 +38,7 @@ In the example below, **[GAMECODE]** has been marked for override meaning that a
 
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Managing Custom File Filters
-three buttons are provided to allow users to **Create** new, **Update** or **Delete** existing custom filters. These buttons will become available when they are valid to use.
+Three buttons are provided to allow users to **Create** new, **Update** or **Delete** existing custom filters. These buttons will become available when they are valid to use.
 
 Once defined custom file filters will be considered along with the default file filters for the games emulator and influence which files are considered part of the game.
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Making Custom File Filters Global
