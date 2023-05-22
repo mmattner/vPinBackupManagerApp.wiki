@@ -21,3 +21,4 @@
 * [Report Bug / Request Feature Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-report-bug--request-feature-menu-option)
 * [Change Log Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-change-log-menu-option)
 * [About Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-about-menu-option)
+## [Installed Games Panel (TODO Links)](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel)
