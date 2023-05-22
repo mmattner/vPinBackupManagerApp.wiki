@@ -41,6 +41,6 @@ The tree view provides a complete tree-view representation of all content found 
 2. Pinup system - containing Pup Pack content and POP media files that were found
 3. Registry settings - containing details of game specific registry settings.
 
-Expanding the tree and navigating to a file item will show the full path to the file on either the file system (when **Current** is selected in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content/selectedGameDisplayControl.html) panel) or within the backup file. Double clicking on a file entry will attempt to open the file using the default Windows application associated with the file.
+Expanding the tree and navigating to a file item will show the full path to the file on either the file system (when **Current** is selected in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) panel) or within the backup file. Double clicking on a file entry will attempt to open the file using the default Windows application associated with the file.
 
 Contents of the registry node (if present) provides a quick way of viewing current registry settings for the game.
