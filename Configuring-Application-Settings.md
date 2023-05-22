@@ -75,8 +75,8 @@ The following built-in filters exist by default for VPBM.
 * **Path**=VPinMAME\nvram, **Filters**=[GAMECODE].nvram, [GAMECODE].nv
 * **Path**=VPinMAME\roms, **Filters**=@[GAMECODE].zip
 * **Path**=User\VPReg.stg, **Filters**=[GAMEVRREGCODE] **Type**=VPREG
-* **Path**=User, **Filters**=[USERTXT]
 <br/>_searches for storage entry in the VPReg.stg file with name matching [GAMEVRREGCODE]_
+* **Path**=User, **Filters**=[USERTXT]
 
 ### **Future Pinball**
 * **Path**=Tables, **Filters**=[GAMENAME].fpt
