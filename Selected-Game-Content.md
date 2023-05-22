@@ -1,5 +1,6 @@
 # Overview
 The Selected Game Content panel provides a read only view of game files and related content that make up a game and its settings. This content includes:
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/fb07c185-cf32-4574-82b7-5e6ac7c4feba)
 
 1. All emulator defined game files, as dictated by configured gamer filters. Examples includes game/table files, as well as B2S and POV files, VPinMAME ROM, and alt colour/sound files or BAM game config files.
 2. Any Pup Pack content for the game from within the Pinup System PupVideo directory.
