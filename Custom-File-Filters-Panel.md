@@ -1,0 +1,21 @@
+# Overview
+At times there will be games for which the default file filters do not pick up all associated emulator game content. This may occur because the game uses multiple ROMs (in VPX) or perhaps there are specific library files required for the game (Future Pinball).
+
+The Custom File Filters panel is designed to address this sort of situation by allowing users to add their own additional game specific filters directly targeting these missing files. These filters, once added are stored with the game, both in the backup file and in the Pinup System database.
+
+Custom File Filters are only designed to work within the emulator directory structure, the base emulator directory for the selected game is shown in the Emulator Base Path text field.
+
+As custom file filters are modified, content in the Selected Game Content panel are immediately updated to reflect.
+
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/724de72a-7543-4533-8cfb-af63285d1eb2)
+
+# Defining a Filter
+
+# Path Variables
+
+# Managing Custom File Filters
+hree buttons are provided to allow users to **Create** new, **Update** or **Delete** existing custom filters. These buttons will become available when they are valid to use.
+
+Once defined custom file filters will be considered along with the default file filters for the games emulator and influence which files are considered part of the game.
+# Making Custom File Filters Global
+Should it be determined that a custom filter should be applied to all games for the current emulator, then the filter should be added globally via the VPBM configuration file, as described in [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings).
