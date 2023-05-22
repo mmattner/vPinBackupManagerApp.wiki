@@ -1,4 +1,4 @@
-# Overview
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Overview
 Entries within this list are colour coded to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
 
 Selected rows will be highlighted in a highlight colour, this will be described in more details along with colour coding rules below. 
@@ -6,7 +6,7 @@ Selected rows will be highlighted in a highlight colour, this will be described 
 Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/_edit#gameListControlButtons) if you want to jump straight into using the tool.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/4d0fdff4-be8b-4355-9be0-9bff062925ad)
 
-# Colour Coding Rules
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Colour Coding Rules
 Non backed up games use the default colouring of black text on white rows when unselected and white text on blue rows when selected.
 1. The game AC-DC (Stern 2012) Britman 1.01 MOD in the screenshot is an example of an unselected row that has not been backed up.
 2. The game AC-DC (Stern 2012) Ninuzzu 1.5 SSF MOD in the screenshot is an example of a selected row that has not been backed up.
@@ -16,7 +16,7 @@ Colouring of backed up games reflects the status of the individual backups by co
 2. The game Addams Family, The (Bally 1992) SG1bsoN 1.0.0 MOD in the screenshot is an example of a selected row that has a backup with matching content.
 3. The game Attack from Mars (Bally 1995) G5k 1.1 SSF in the screenshot is an example of an unselected row that has a backup with differing content.
 4. The game Attack from Mars (Bally 1995) SG1bson 1.1 MOD in the screenshot is an example of a selected row that has a backup with differing content.
-# Viewing Backup Differences
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Viewing Backup Differences
 Hovering over a game marked as not matching the backup (red rows) will provide a tooltip identifying all the differences between the backup file and the files on the system. This allows the user to better understand the inconsistency and determine how to resolve it. In the example the game **Attack from Mars (Bally 1995) G5k 1.1 SSF** is being hovered over (screen capture does not show the pointer icon).
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/5e548828-6395-472e-b304-8594c43998d7)
 
@@ -34,23 +34,23 @@ The backup file contains a copy of all game details found in the PinUp database 
 Some emulators store information about games in the registry (in particular Visual Pinball/vPinMame) uses the registry to save game settings). These settings are stored in the backup file. This entry is an indication that one or more registry values differ between the system and backup content.
 ### Game custom file filters differ
 This application allows users to define custom file filters to find additional game specific files associated with a game, this is described further in [Custom File Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/customFileFilters.html), however this indication indicates that the custom file filters stored for the current system and game differ from those used when the backup was created.
-# Filtering Games
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Filtering Games
 The Filter by Emulator combo box allows users to filter the games displayed in the game details table.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/29fb6adf-75a3-45a5-9022-51e0fb773a12)
 
 There are two filtering options available:
 1. **Filter on Emulator** allows users to limit displayed games to a single emulator, or all emulators
 2. **Only View Games Requiring Action** allows users to hide all games that have matching backups and only show games still requiring action
-# Restoring Deleted Games
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Restoring Deleted Games
 Refer to [Restore Deleted Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/restoreDeletedGames.html) for details on how to restore previously deleted games from stored backups.
-# Importing New Games
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Importing New Games
 Refer to [Import Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/importNewGames.html) for details on how to import new games from out side of the stored backups.
-# Sorting Games
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Sorting Games
 The headings in the game list allow rows to be sorted. Clicking on the headers will adjust row sorting. In this example, rows are being sorted by game name in a descending order.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/6fb16278-66fc-44a2-9aae-5dcc770f366c)
 
 Sorting can be performed on both the Emulator and Name columns in either an ascending or descending order. As can be seen in the Name column heading, an arrow identifies the sort order being used.
-# Games List Control Buttons
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Games List Control Buttons
 Five buttons residing across the top of the **Installed Games** panel provide the key operations that are perfomed within VPBM, these operations are described below.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/6257a197-a379-4821-a1e7-332506a3660b)
 ### Backup Game
@@ -73,6 +73,6 @@ This button is only enabled if two pre-conditions are met:
 1. An **Export Path** value has been configured in settings to specify where exporeted backups should be placed.
 2. An **Export Host Identifier** value has been configured in settings to specify which host to generate exported backups for.
 If clicked, existing backups for all selected games will be processed, with new copies made encoded for export to the intended **Export Host Identifier**. Once generated, these exports can be copied onto media and transferred to the export host.
-# Progress Reporting
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Progress Reporting
 Processing triggered by these buttons can take some time, as such a progress bar is displayed across the bottom of the application while operations are occuring as shown below. Note the **Import New** operation does not show progress in this way.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/4b15e9e5-f60c-4a6b-a9e4-c3f8dd2dec0f)
