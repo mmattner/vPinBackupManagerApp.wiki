@@ -1,8 +1,8 @@
-# Settings Overview
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Settings Overview
 Settings are used to control finer details of how VPBM will operate. There are multiple ways of modifying settings targeting different experience levels.<br/>
 Most users will be able to do everything that they requireusing the **File->Settings menu** which provides an integrated GUI to set the majority of application settings. This option is also the only way to add an Export Host Identifier to allow backups to be encoded for export to an alternate host. (_All backups are encoded to be only readable on the machine they were created on - but it is possibly to export these backups to be readable on another machine, using this setting._)<br/>
 More experienced users have the ability to edit the configuration file directly using a text editor, while more advanced users are able to configure additional advanced filters to control the file matches assigned to each game. 
-# File->Settings Menu
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> File->Settings Menu
 The Settings menu option found in the File menu provides a easy to use method for changing basic application settings. As can be seen in the screenshot, the Settings form provides integrated tips and information about the settings that are available for update, these will be discussed in more details below.
 The Reset button can be used to revert available settings back to the default values.
 The Save button can be used to save settings changes that have been made. Performing a save will restart the system so that the settings changes can take effect. The Save button is only enabled when there are valid changes to save. Values which have changed are shaded with a yellow background to highlight the proposed changes to the user.
@@ -40,7 +40,7 @@ This value provides a read only view of the current machines host identifier whi
 ![vPinballLogMgmt](https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/949c295c-970e-4237-8639-bc638e5a50f4)
 
 Provides the ability to alter the level of log detail produced. There are 6 levels available, in order from most granular to least, they are: Verbose, Debug, Information, Warning, Error, Fatal. The default level of Information is generally a suitable level to use, Verbose, or Debug would generally only be used by developers, while setting logging to Warning, Error, Fatal will reduce logging to only log in cases where abnormal events have occurred.
-# Editing Settings File Manually
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Editing Settings File Manually
 <img align="right" src="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/90431346-db8a-4495-9ccb-615da37054a3">
 The process for manually editing settings is simple, open the file vPinBackupManager.json located in the VPBM installation directory using your preferred text editor and edit the appropriate files discussed above.<br/> 
 **WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.** <br/>
@@ -56,7 +56,7 @@ This value corresponds to the value _**Export Path**_ described in [VPBM Export 
 The emulators block contains a list of all supported emulators, identified by the name of the emulator - as it is stored within the Emulator Setup page of the Pinup Popper Setup application shown [here](https://www.nailbuster.com/wikipinup/doku.php?id=getting_started).
 While each emulator block only contains the emulator name empty by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#advanced-settings) below for additional settings that can be added here.
 
-# Advanced Settings
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Advanced Settings
 <img align="right" src="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/606f2ed4-9d46-43c2-a9e5-da3745fb7b0c">
 
 Advanced settings are only intended to be updated by users with an advanced knowledge of VPBM configuraiton, and allow a mechanism to add new global filtering rules for emulators.
