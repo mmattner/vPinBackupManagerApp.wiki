@@ -20,8 +20,6 @@ The backup file contains a copy of all game details found in the PinUp database 
 Some emulators store information about games in the registry (in particular Visual Pinball/vPinMame) uses the registry to save game settings). These settings are stored in the backup file. This entry is an indication that one or more registry values differ between the system and backup content.
 ### Game custom file filters differ
 This application allows users to define custom file filters to find additional game specific files associated with a game, this is described further in [Custom File Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/customFileFilters.html), however this indication indicates that the custom file filters stored for the current system and game differ from those used when the backup was created.
-
-The [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameContent.html) and [Selected Game Details](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameDetails.html) panels can be used further to drill to the files in question and provide further insight.
 # Filtering Games
 The Filter by Emulator combo box allows users to filter the games displayed in the game details table.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/29fb6adf-75a3-45a5-9022-51e0fb773a12)
