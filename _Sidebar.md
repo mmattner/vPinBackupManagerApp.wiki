@@ -2,7 +2,7 @@
 * [What is Virtual Pinball Backup Manager](https://github.com/mmattner/vPinBackupManagerApp/wiki#-what-is-virtual-pinball-backup-manager)
 * [Download & Installation](https://github.com/mmattner/vPinBackupManagerApp/wiki#-download--installation)
 * [Updates](https://github.com/mmattner/vPinBackupManagerApp/wiki#-updates)
-* [Bug Tracking](https://github.com/mmattner/vPinBackupManagerApp/wiki#-bug-tracking)
+* [Bug Tracking & Feature Requests](https://github.com/mmattner/vPinBackupManagerApp/wiki#-bug-tracking--feature-requests)
 * [Integrations](https://github.com/mmattner/vPinBackupManagerApp/wiki#-integrations)
 ## [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings)
 * [Settings Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-settings-overview)
