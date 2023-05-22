@@ -45,9 +45,9 @@ There are two filtering options available:
 1. **Filter on Emulator** allows users to limit displayed games to a single emulator, or all emulators
 2. **Only View Games Requiring Action** allows users to hide all games that have matching backups and only show games still requiring action
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Restoring Deleted Games
-Refer to [Restore Deleted Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/restoreDeletedGames.html) for details on how to restore previously deleted games from stored backups.
+Refer to [Restoring Game Backups](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form) for details on how to restore previously deleted games from stored backups.
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Importing New Games
-Refer to [Import Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/importNewGames.html) for details on how to import new games from out side of the stored backups.
+Refer to [Importing New Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-New-Games-Form) for details on how to import new games from out side of the stored backups.
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Sorting Games
 The headings in the game list allow rows to be sorted. Clicking on the headers will adjust row sorting. In this example, rows are being sorted by game name in a descending order.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/6fb16278-66fc-44a2-9aae-5dcc770f366c)
