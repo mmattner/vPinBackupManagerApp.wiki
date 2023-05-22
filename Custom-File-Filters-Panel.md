@@ -14,10 +14,8 @@ In addition to managing custom filters, the Custom File Filters panel provides a
 # Defining a Filter
 Custom File Filters are made up of two elements, shown below:
 
-### Path
-A path relative to Emulator Base Path to perform the filtering in. Wildcards (*) are not permitted in this path.
-### Filter
-A filter to apply to the contents of Path to identify game content. A filter may match to a filename within Path or to a directory name. When a match is made to a directory, the directory and all its content is included as game content. Wildcards (*) may be included in this filter, however path separators (\) are not.
+**Path**: A path relative to Emulator Base Path to perform the filtering in. Wildcards (*) are not permitted in this path.
+**Filter**: A filter to apply to the contents of Path to identify game content. A filter may match to a filename within Path or to a directory name. When a match is made to a directory, the directory and all its content is included as game content. Wildcards (*) may be included in this filter, however path separators (\) are not.
 
 Both Path and Filter values may make use of VPBM path variables, described below to represent parts of the path/filename. The calculated values of these variables is displayed in the bottom of the Custom File Filters Panel
 
