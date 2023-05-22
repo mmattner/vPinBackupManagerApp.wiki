@@ -7,7 +7,7 @@ Custom File Filters are only designed to work within the emulator directory stru
 
 As custom file filters are modified, content in the Selected Game Content panel are immediately updated to reflect.
 
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/724de72a-7543-4533-8cfb-af63285d1eb2)
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0c7b9e96-42ba-4a3d-b0e8-eecbf919273e)
 
 # Defining a Filter
 
