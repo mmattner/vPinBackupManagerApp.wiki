@@ -3,7 +3,7 @@ Entries within this list are colour coded to indicate the status of backups for 
 
 Selected rows will be highlighted in a highlight colour, this will be described in more details along with colour coding rules below. 
 
-Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/_edit#gameListControlButtons) if you want to jump straight into using the tool.
+Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-games-list-control-buttons) if you want to jump straight into using the tool.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/4d0fdff4-be8b-4355-9be0-9bff062925ad)
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Colour Coding Rules
