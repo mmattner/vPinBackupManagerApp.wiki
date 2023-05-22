@@ -15,4 +15,27 @@ The source of information viewed in this panel is determined by the selections m
 
 There are two components that make up this panel, these are listed here and described in further detail below.
 # Quick View Status Strip
+The Quick View Status Strip is shown as a strip of traffic light coloured rectangles across the top of the Selected Game Content
+
+panel.
+This status strip provides a very quick to view indication of the presence or not of key game files. The makeup of the status panels shown in this strip will vary by emulator and is driven by emulator configuration. The colour of each status panel in the strip provides an indication of the game files status, the colours are:
+
+1. A red status panel indicates the corresponding file is marked as mandatory and was not found. Failure to supply this file will result in the game not running or being significantly limited.
+2. A green status panel indicates that the file was found.
+3. A yellow status panel indicates the file was not found, however the file is not marked as mandatory.
+
+Hovering the mouse over a status panel will provide a description of the file it represents, and for files that were found, will provide the file name for quick reference.
+
+For files that were found a single click will expand the tree view below to navigate to the file that has been clicked on.
 # Tree View
+The Tree View is the large "Windows Explorer" like control that dominates the Selected Game Content
+ panel.
+The tree view provides a complete tree-view representation of all content found for the game. Depending in what game content has been found, the tree-view may have 3 base nodes representing:
+
+1. The game emulator - containing all game emulator specific files
+2. Pinup system - containing Pup Pack content and POP media files that were found
+3. Registry settings - containing details of game specific registry settings.
+
+Expanding the tree and navigating to a file item will show the full path to the file on either the file system (when Current is selected in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content/selectedGameDisplayControl.html) panel) or within the backup file. Double clicking on a file entry will attempt to open the file using the default Windows application associated with the file.
+
+Contents of the registry node (if present) provides a quick way of viewing current registry settings for the game.
