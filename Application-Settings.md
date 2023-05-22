@@ -51,7 +51,7 @@ This value corresponds to the value _**Visual Pinball Base Path**_ described in 
 * _**BackupPath** _<br/>
 This value corresponds to the value _**Backup Path**_ described in [VPBM Backup Management](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpbm-backup-management)
 * _**ExportPath**_<br/>
-This value corresponds to the value _**Export Path**_ described in [VPBM Export Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings#vpbm-exportmanagement)
+This value corresponds to the value _**Export Path**_ described in [VPBM Export Management](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpbm-export-management)
 * _ **Emulators**_<br/>
 The emulators block contains a list of all supported emulators, identified by the name of the emulator - as it is stored within the Emulator Setup page of the Pinup Popper Setup application shown [here](https://www.nailbuster.com/wikipinup/doku.php?id=getting_started).
 While each emulator block only contains the emulator name empty by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
