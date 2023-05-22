@@ -14,7 +14,7 @@ For emulators that use the registry to store information - for instance VPX, che
 The VPBM backup folder structures are scanned for game backups. Backups will either match to installed games, and hence show up in the main game list, or not match live games, in which case the Import menu contains a Restore From Backup option allowing the game to be re-installed should the user wish to.
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Settings Menu Option
-The Settings menu option launches a dialog allowing users to adjust common VPBM settings. Refer to the Settings Menu section within [Application Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Configuring-Application-Settings). Updating settings results in the application restarting to allow setting updates to be reflected.
+The Settings menu option launches a dialog allowing users to adjust common VPBM settings. Refer to the Settings Menu section within [Application Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings). Updating settings results in the application restarting to allow setting updates to be reflected.
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Exit Menu Option
 The Exit menu option is used to terminate the application. Users can alternatively close the application with the X button in the top right corner.
