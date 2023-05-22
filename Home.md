@@ -27,7 +27,7 @@ Clicking on the red text in the status bar will trigger a dialog confirming you 
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/f47d4534-913d-4d53-9c59-de646fdbf6ad)
 
 Clicking OK launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time VPBM will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Bug Tracking
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Bug Tracking & Feature Requests
 Users can report bugs or make feature requests on Github using the following [link](https://github.com/mmattner/vPinBackupManagerApp/issues/new).
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Integrations
 ## VPin Studio
