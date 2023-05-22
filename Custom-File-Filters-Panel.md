@@ -7,6 +7,8 @@ Custom File Filters are only designed to work within the emulator directory stru
 
 As custom file filters are modified, content in the Selected Game Content panel are immediately updated to reflect.
 
+In addition to managing custom filters, the Custom File Filters panel provides a summary of filter varaibles that are available for use. These variables are extracted from table scripts, however for variables other than **[GAMENAME]** a facility is provided for users to override individual variables for a given game. This is provided to handle cases where automatic extraction of variables is not possible, or producing incorrect results.
+
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0c7b9e96-42ba-4a3d-b0e8-eecbf919273e)
 
 # Defining a Filter
