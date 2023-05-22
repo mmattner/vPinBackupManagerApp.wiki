@@ -47,17 +47,17 @@ The process for manually editing settings is simple, open the file vPinBackupMan
 The basic content of a VPBM settings file is:
 
 * _**VpinballBasePath**_ <br/>
-This value corresponds to the value _**Visual Pinball Base Path**_ described in [VPinball Paths](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#vpinball-paths)
+This value corresponds to the value _**Visual Pinball Base Path**_ described in [VPinball Paths](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpinball-paths)
 * _**BackupPath** _<br/>
-This value corresponds to the value _**Backup Path**_ described in [VPBM Backup Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#vpbm-backup-management)
+This value corresponds to the value _**Backup Path**_ described in [VPBM Backup Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings#vpbm-backup-management)
 * _**ExportPath**_<br/>
-This value corresponds to the value _**Export Path**_ described in [VPBM Export Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#vpbm-exportmanagement)
+This value corresponds to the value _**Export Path**_ described in [VPBM Export Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings#vpbm-exportmanagement)
 * _ **Emulators**_<br/>
 The emulators block contains a list of all supported emulators, identified by the name of the emulator - as it is stored within the Emulator Setup page of the Pinup Popper Setup application shown [here](https://www.nailbuster.com/wikipinup/doku.php?id=getting_started).
 While each emulator block only contains the emulator name empty by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Configuring-Application-Settings#advanced-settings) below for additional settings that can be added here.
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Advanced Settings
-Advanced settings are only intended to be updated by users with an advanced knowledge of VPBM configuraiton, and allow a mechanism to add new global filtering rules for emulators.
+Advanced settings are only intended to be updated by users with an advanced knowledge of VPBM configuration, and allow a mechanism to add new global filtering rules for emulators.
 By default, each emulator configuration in the Emulators configuration block contains only a Name value, providing a way for VPBM to identify the pinball emulators that it supports, similarly the Pinup configuration block contains only a PinupDir value indicating the location of the base Pinup System directory.
 Advanced users can add configuration elements to these configuration blocks to alter the way the VPBM manages the backup/restore process. The core function performed by VPBM is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of filters defined for each emulator type and pinup system which are used to identify files that match individual games.
 The following built-in filters exist by default for VPBM.
