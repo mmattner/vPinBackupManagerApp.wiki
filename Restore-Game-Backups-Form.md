@@ -21,3 +21,5 @@ The following steps are used to import new games using menu options.
 To close the dialog without performing a restore, press the **Close** button.
 
 _WARNING: Backup files containing games with GameName or GameFileName values matching already installed games will not be available for restoration._
+
+<span style="color:red">some **This is Red Bold.** text</span>
