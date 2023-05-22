@@ -39,3 +39,5 @@
 * [Tree View](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content#-tree-view)
 ## [Selected Game Details](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Details)
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Details#-overview)
+## [Selected Game Pinup Media](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media)
+* [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media#-overview)
