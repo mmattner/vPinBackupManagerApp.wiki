@@ -1,7 +1,7 @@
 <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="60" />
 _This page is a work in progress, come back later to view updates_
 
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" />What is Virtual Pinball Backup Manager
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> What is Virtual Pinball Backup Manager
 <a href="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/e121c49b-6298-4559-a640-6bfc00cdbaad"><img align="right" src="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/c6c4e717-7f46-4c7b-af5d-216f8dc9cab0" title="click to expand"></a>
 Virtual Pinball Backup Manager (VPBM) is designed to manage backups of individual Virtual Pinball games within a Pinup System/Baller Installer installation.
 VPBM currently supports Visual Pinball (VPX) and Future Pinball emulators.
@@ -17,9 +17,9 @@ VPBM supports backup and restore of a wide range of game related content, includ
     * VPReg.stg settings content
     * Game specific vPinMame registry settings
 * Additional filter rules can be setup by users to include additional content not met by the default rules
-# Download & Installation
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Download & Installation
 Download the latest stable release of VPBM from the [releases section](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)
-# Updates
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Updates
 VPBM contains built in update functionality. At startup, if connected to the internet, VPBM searches for any available updates. If an update is found, VPBM displays an indication of the update in the status bar.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/b3c8d780-bb18-462d-8220-d16214bc2918)
 
@@ -27,10 +27,10 @@ Clicking on the red text in the status bar will trigger a dialog confirming you 
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/f47d4534-913d-4d53-9c59-de646fdbf6ad)
 
 Clicking OK launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time VPBM will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
-# Bug Tracking
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Bug Tracking
 Users can report bugs or make feature requests on Github using the following [link](https://github.com/mmattner/vPinBackupManagerApp/issues/new).
 # Integrations
-## VPin Studio
+## <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> VPin Studio
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d1742dff-cf4c-4d7f-a4ea-748437680d15)
 
 VPBM is being used by VPin Studio to provide backup and restore functionality.
