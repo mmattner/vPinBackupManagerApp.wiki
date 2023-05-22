@@ -1,4 +1,4 @@
-# Overview
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Overview
 Functionality exists to import new games into the system. This allows game backups, not currently stored by VPBM to be copied to VPBMs backup folder structure, and to be restored from there - effectively performing an install of the games. Imported backups cannot already reside in the VPBMs backup folder structure, these backups can be restored using the [Restore Game Backups](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form) functionality, found in the [Import Menu](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-Menu).
 # How to Import New Games
 New games can be imported in one of two ways:
@@ -16,7 +16,7 @@ The following steps are used to drag and drop.
 2. Drag the files onto the VPBMs Installed Games List (as highlighted in red) and drop them to trigger the import.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d35bcf22-3465-4c0d-a8f4-3510ec8d0d50)
 
-#  What Happens During an Import
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" />  What Happens During an Import
 The import process adds one step to the process performed by the [Restore Game Backups](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form) functionality, in that prior to the game being restored it is copied into the appropriate backup folder. As such, the full import process is:
 
 1. Select the files to import.
