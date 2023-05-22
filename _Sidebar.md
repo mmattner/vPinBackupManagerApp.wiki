@@ -16,7 +16,7 @@
 ## [Import Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Menu)
 * [Restore From Backup Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-Menu#restore-from-backup-menu-option)
 * [Import New Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-Menu#import-new-menu-option)
-## [Help Menu (TODO Change Log)](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Help-Menu)
+## [Help Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Help-Menu)
 * [Help Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-help-menu-option)
 * [Report Bug / Request Feature Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-report-bug--request-feature-menu-option)
 * [Change Log Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-change-log-menu-option)
