@@ -1,3 +1,6 @@
+
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d8c2a877-a6af-4aef-acd1-b1cd4acbf39c)
+
 # Restore From Backup Menu Option
 The Restore From Backup menu option provides the user to re-install a game previously deleted, but for which a backup is maintained in the system.
 
