@@ -6,4 +6,5 @@ There are two elements that can be controlled, they are:
 1. Whether game information is to be displayed from the Current system (currently installed game - on disk) or from the Backup. The Backup option is only made available for games that have a backup file present. By default the Current option is selected.
 Selecting one of these radio buttons toggles the displayed content source.
 2. Whether the [Selected Game Details](https://github.com/mmattner/vPinBackupManagerApp/wiki/selectedGameDetails.html) panel should be displayed or not.
+
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/15da7a6d-b84c-4bdf-b0d0-61158e4464c3)
