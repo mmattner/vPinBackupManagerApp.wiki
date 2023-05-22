@@ -17,10 +17,14 @@ VPBM supports backup and restore of a wide range of game related content, includ
     * Game specific vPinMame registry settings
 * Additional filter rules can be setup by users to include additional content not met by the default rules
 # Download & Installation
-The latest stable release of VPBM ican be found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)
+Download the latest stable release of VPBM from the [releases section](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)
 # Getting Started
 TODO
-# Discord Support
-TODO
+# Updates
+VPBM contains built in update functionality. At startup, if connected to the internet, VPBM searches for any available updates. If an update is found, VPBM displays an indication of the update in the status bar.
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/6bd99278-1f84-475f-b70c-ae7e886bafc1)
+Clicking on the red text in the status bar will trigger a dialog confirming you wish to proceed with the update.
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/6fcb6062-18be-4ac9-a690-fb76ef72d687)
+Clicking OK launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time VPBM will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
 # Bug Tracking
 TODO
