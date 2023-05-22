@@ -9,6 +9,7 @@ As custom file filters are modified, content in the Selected Game Content panel 
 
 In addition to managing custom filters, the Custom File Filters panel provides a summary of path variables that are available for use. These variables are extracted from table scripts. For variables other than **[GAMENAME]** a facility is provided for users to override individual variables for a given game. This is provided to handle cases where automatic extraction of variables is not possible, or producing incorrect results.
 
+<img align="center" src="[https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/c6c4e717-7f46-4c7b-af5d-216f8dc9cab0" title="click to expand](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0c7b9e96-42ba-4a3d-b0e8-eecbf919273e)">
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0c7b9e96-42ba-4a3d-b0e8-eecbf919273e)
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Defining a Filter
