@@ -30,6 +30,7 @@ For files that were found a single click will expand the tree view below to navi
 # Tree View
 The Tree View is the large "Windows Explorer" like control that dominates the Selected Game Content
  panel.
+
 The tree view provides a complete tree-view representation of all content found for the game. Depending in what game content has been found, the tree-view may have 3 base nodes representing:
 
 1. The game emulator - containing all game emulator specific files
