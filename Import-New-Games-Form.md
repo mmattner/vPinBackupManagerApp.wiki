@@ -17,3 +17,10 @@ The following steps are used to drag and drop.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d35bcf22-3465-4c0d-a8f4-3510ec8d0d50)
 
 #  What Happens During an Import
+The import process adds one step to the process performed by the [Restore Game Backups](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form) functionality, in that prior to the game being restored it is copied into the appropriate backup folder. As such, the full import process is:
+
+1. Select the files to import.
+2. Validate the files and copy the valid backups to the appropriate backup folder, based on emulator and game name extracted from the file.
+3. Restore the game to disk.
+
+_WARNING: Should the imported game correspond to a game already found in the Pinup System database, the game will be copied into the backup directory, but not restored - this allows VPBM to highlight any differences between the imported backup and the game as installed as is described in [Installed Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel)._
