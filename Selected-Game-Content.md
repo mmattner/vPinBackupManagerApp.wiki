@@ -17,6 +17,7 @@ The source of information viewed in this panel is determined by the selections m
 There are two components that make up this panel, these are listed here and described in further detail below.
 # Quick View Status Strip
 The Quick View Status Strip is shown as a strip of traffic light coloured rectangles across the top of the **Selected Game Content** panel.
+
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0f417cb2-2d05-491e-b48f-a4d9182a3f0c)
 
 This status strip provides a very quick to view indication of the presence or not of key game files. The makeup of the status panels shown in this strip will vary by emulator and is driven by emulator configuration. The colour of each status panel in the strip provides an indication of the game files status, the colours are:
