@@ -1,3 +1,6 @@
+
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/1ccf22f9-0660-4566-98d0-f94b0438772f)
+
 # Overview
 The **Restore Game Backups** form allows backup games that are do not have a corresponding entry in the **Pinup System** database to be restored to the system.
 
