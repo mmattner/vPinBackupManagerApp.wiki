@@ -1,9 +1,9 @@
 # Overview
 At times there will be games for which the default file filters do not pick up all associated emulator game content. This may occur because the game uses multiple ROMs (in VPX) or perhaps there are specific library files required for the game (Future Pinball).
 
-The Custom File Filters panel is designed to address this sort of situation by allowing users to add their own additional game specific filters directly targeting these missing files. These filters, once added are stored with the game, both in the backup file and in the Pinup System database.
+The **Custom File Filters panel** is designed to address this sort of situation by allowing users to add their own additional game specific filters directly targeting these missing files. These filters, once added are stored with the game, both in the backup file and in the Pinup System database.
 
-Custom File Filters are only designed to work within the emulator directory structure, the base emulator directory for the selected game is shown in the Emulator Base Path text field.
+**Custom File Filters** are only designed to work within the emulator directory structure, the base emulator directory for the selected game is shown in the **Emulator Base Path** text field.
 
 As custom file filters are modified, content in the Selected Game Content panel are immediately updated to reflect.
 
@@ -12,20 +12,25 @@ In addition to managing custom filters, the Custom File Filters panel provides a
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0c7b9e96-42ba-4a3d-b0e8-eecbf919273e)
 
 # Defining a Filter
-Custom File Filters are made up of two elements, shown below:
+**Custom File Filters** are made up of two elements, shown below:
 
-**Path**: A path relative to Emulator Base Path to perform the filtering in. Wildcards (*) are not permitted in this path.
+**Path**: A path relative to **Emulator Base Path** to perform the filtering in. Wildcards (*) are not permitted in this path.
 
-**Filter**: A filter to apply to the contents of Path to identify game content. A filter may match to a filename within Path or to a directory name. When a match is made to a directory, the directory and all its content is included as game content. Wildcards (*) may be included in this filter, however path separators (\) are not.
+**Filter**: A filter to apply to the contents of **Path** to identify game content. A filter may match to a filename within **Path** or to a directory name. When a match is made to a directory, the directory and all its content is included as game content. Wildcards (*) may be included in this filter, however path separators (\) are not.
 
-Both Path and Filter values may make use of VPBM path variables, described below to represent parts of the path/filename. The calculated values of these variables is displayed in the bottom of the Custom File Filters Panel
+Both **Path** and **Filter** values may make use of VPBM path variables, described below to represent parts of the path/filename. The calculated values of these variables is displayed in the bottom of the **Custom File Filters Panel**.
 
-In the example image the calculated values are 007 Goldeneye (Sega 1996) VPinWorkshop 1.0 MOD VR for [GAMENAME] and gldneye for [GAMECODE]. The [GAMECODE] value is used in the second example filter to look for a directory inside the VPinMAME\artwork directory matching the [GAMECODE] value so would look for files or directories called gldneye.
+In the example image the calculated values are **007 Goldeneye (Sega 1996) VPinWorkshop 1.0 MOD VR** for **[GAMENAME]** and gldneye for **[GAMECODE]**. The **[GAMECODE]** value is used in the second example filter to look for a directory inside the **VPinMAME\artwork** directory matching the **[GAMECODE]** value so would look for files or directories called **gldneye**.
 
 # Path Variables
+**Custom File Filters** will often make use of common game values representing the games filename, or the game name itself (often its **ROM** name in VPX). To save the user having to manual enter these values, two variables are provided that can be included in either the **Path** or **File Filter** values. The calculated values of these variables is displayed at the bottom of the panel to indicate what the variables will be substituted with. These variables are:
+
+**[GAMENAME]**: Instances of the text "[GAMENAME]" in the Path or File Filter values will be replaced by the corresponding text value. This represents the filename of the game (minus extension).
+
+**[GAMECODE]**:Instances of the text "[GAMECODE]" in the Path or File Filter values will be replaced by the corresponding text value. This value represents the internal game name (cGameName in VPX and sometimes cPuPPack in Future Pinball) of the game. If no value is found the game script this value will be blank.
 
 # Managing Custom File Filters
-hree buttons are provided to allow users to **Create** new, **Update** or **Delete** existing custom filters. These buttons will become available when they are valid to use.
+three buttons are provided to allow users to **Create** new, **Update** or **Delete** existing custom filters. These buttons will become available when they are valid to use.
 
 Once defined custom file filters will be considered along with the default file filters for the games emulator and influence which files are considered part of the game.
 # Making Custom File Filters Global
