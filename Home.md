@@ -29,4 +29,7 @@ Clicking on the red text in the status bar will trigger a dialog confirming you 
 
 Clicking OK launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time VPBM will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
 # Bug Tracking
-The following [link](https://github.com/mmattner/vPinBackupManagerApp/issues/new) can be used to raise a new bug (or enhancement) tcket.
+Users can report bugs or make feature requests on Github using the following [link](https://github.com/mmattner/vPinBackupManagerApp/issues/new).
+# Integrations
+## VPin Studio
+VPBM is being used by VPin Studio to provide backup and restore functionality, information on VPin Studio can be found [here](https://github.com/syd711/vpin-studio/wiki). Vpin Studio can be downloaded [here](https://github.com/mmattner/vPinBackupManagerApp/releases)
