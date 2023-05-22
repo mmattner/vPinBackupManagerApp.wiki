@@ -4,3 +4,8 @@ The Selected Game Display Control panel is provided to allow users to manage wha
 The control allows the user to select whether game information is to be displayed from the Current system (currently installed game - on disk) or from the Backup. The Backup option is only made available for games that have a backup file present. By default the Current option is selected.
 
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/9a890a22-cc14-4c55-a38c-3cde15de2408)
+
+Content in the following panels is updated:
+1. [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content)
+2. [Selected Game Details](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Details)
+3. [Selected Game Pinup Media](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media)
