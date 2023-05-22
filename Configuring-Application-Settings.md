@@ -64,34 +64,35 @@ By default, each emulator configuration in the Emulators configuration block con
 Advanced users can add configuration elements to these configuration blocks to alter the way the VPBM manages the backup/restore process. The core function performed by VPBM is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of filters defined for each emulator type and pinup system which are used to identify files that match individual games.
 The following built-in filters exist by default for VPBM.
 ### **Visual Pinball X**
-* Path=Tables, Filters=[GAMENAME].vpx
-* Path=Tables, Filters=[GAMENAME].directb2s
-* Path=Tables, Filters=[GAMENAME].pov
-* Path=Tables, Filters=[GAMECODE].UltraDMD
-* Path=VPinMAME\VPMAlias.txt, Filters=/0/[GAMECODE], Type=CSV
-<br/>_searches for entry in column 0 of the VPMAlais.txt file matching [GAMECODE]_
-* Path=VPinMAME\altcolor, Filters=[GAMECODE]
-* Path=VPinMAME\altsound, Filters=[GAMECODE]
-* Path=VPinMAME\nvram, Filters=[GAMECODE].nvram, [GAMECODE].nv
-* Path=VPinMAME\roms, Filters=@[GAMECODE].zip
-* Path=User\VPReg.stg, Filters=[GAMEVRREGCODE]. Type=VPREG
+* **Path**=Tables, **Filters**=[GAMENAME].vpx
+* **Path**=Tables, **Filters**=[GAMENAME].directb2s
+* **Path**=Tables, **Filters**=[GAMENAME].pov
+* **Path**=Tables, **Filters**=[GAMECODE].UltraDMD
+* **Path**=VPinMAME\VPMAlias.txt, **Filters**=/0/[GAMECODE], **Type**=CSV
+<br/>_searches for entry in column 0 of the VPMAlias.txt file matching [GAMECODE]_
+* **Path**=VPinMAME\altcolor, **Filters**=[GAMECODE]
+* **Path**=VPinMAME\altsound, **Filters**=[GAMECODE]
+* **Path**=VPinMAME\nvram, **Filters**=[GAMECODE].nvram, [GAMECODE].nv
+* **Path**=VPinMAME\roms, **Filters**=@[GAMECODE].zip
+* **Path**=User\VPReg.stg, **Filters**=[GAMEVRREGCODE] **Type**=VPREG
+* **Path**=User, **Filters**=[USERTXT]
 <br/>_searches for storage entry in the VPReg.stg file with name matching [GAMEVRREGCODE]_
 
 ### **Future Pinball**
-* Path=Tables, Filters=[GAMENAME].fpt
-* Path=BAM\cfg, Filters=[GAMENAME].cfg
+* **Path**=Tables, Filters**=[GAMENAME].fpt
+* **Path**=BAM\cfg, **Filters**=[GAMENAME].cfg
 
 ### **Pinup System**
-Path* =PUPVideo, Filters=[GAMECODE]
-* Path=POPMedia\[POPPERMEDIADIR]\Audio, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\AudioLaunch, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\Backglass, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\DMD, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\GameHelp, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\GameInfo, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\Loading, Filters=[GAMENAME].*, [GAMENAME]01(SCREEN0).*, [GAMENAME]01(SCREEN1).*, "[GAMENAME]01(SCREEN2).*, [GAMENAME]01(SCREEN3).*, [GAMENAME]01(SCREEN5).*
-* Path=POPMedia\[POPPERMEDIADIR]\Menu, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\Other2, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\Playfield, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\Topper, Filters=[GAMENAME].*
-* Path=POPMedia\[POPPERMEDIADIR]\Wheel, Filters=[GAMENAME].*
+* **Path**=PUPVideo, Filters=[GAMECODE]
+* **Path**=POPMedia\[POPPERMEDIADIR]\Audio, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\AudioLaunch, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\Backglass, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\DMD, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\GameHelp, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\GameInfo, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\Loading, **Filters**=[GAMENAME].*, [GAMENAME]01(SCREEN0).*, [GAMENAME]01(SCREEN1).*, "[GAMENAME]01(SCREEN2).*, [GAMENAME]01(SCREEN3).*, [GAMENAME]01(SCREEN5).*
+* **Path**=POPMedia\[POPPERMEDIADIR]\Menu, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\Other2, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\Playfield, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\Topper, **Filters**=[GAMENAME].*
+* **Path**=POPMedia\[POPPERMEDIADIR]\Wheel, **Filters**=[GAMENAME].*
