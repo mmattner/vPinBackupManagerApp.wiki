@@ -1,7 +1,20 @@
 # Overview
+Entries within this list are colour coded to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
+
+Selected rows will be highlighted in a highlight colour, this will be described in more details along with colour coding rules below. 
+
+Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/_edit#gameListControlButtons) if you want to jump straight into using the tool.
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/4d0fdff4-be8b-4355-9be0-9bff062925ad)
 
 # Colour Coding Rules
-
+Non backed up games use the default colouring of black text on white rows when unselected and white text on blue rows when selected.
+1. The game AC-DC (Stern 2012) Britman 1.01 MOD in the screenshot is an example of an unselected row that has not been backed up.
+2. The game AC-DC (Stern 2012) Ninuzzu 1.5 SSF MOD in the screenshot is an example of a selected row that has not been backed up.
+Colouring of backed up games reflects the status of the individual backups by comparing the contents of each games backup , to the corresponding files found in the system. A green shading theme is used when the backup content matches the content found on the system, while a red theme is used when there are differences found between the backup file and the content found on the system. The row colours are shaded darker when rows are selected.
+1. The game Addams Family, The (Bally 1992) G5k 2.3.1 SSF in the screenshot is an example of an unselected row that has a backup with matching content.
+2. The game Addams Family, The (Bally 1992) SG1bsoN 1.0.0 MOD in the screenshot is an example of a selected row that has a backup with matching content.
+3. The game Attack from Mars (Bally 1995) G5k 1.1 SSF in the screenshot is an example of an unselected row that has a backup with differing content.
+4. The game Attack from Mars (Bally 1995) SG1bson 1.1 MOD in the screenshot is an example of a selected row that has a backup with differing content.
 # Viewing Backup Differences
 Hovering over a game marked as not matching the backup (red rows) will provide a tooltip identifying all the differences between the backup file and the files on the system. This allows the user to better understand the inconsistency and determine how to resolve it. In the example the game **Attack from Mars (Bally 1995) G5k 1.1 SSF** is being hovered over (screen capture does not show the pointer icon).
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/5e548828-6395-472e-b304-8594c43998d7)
