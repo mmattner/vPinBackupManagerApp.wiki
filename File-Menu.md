@@ -1,6 +1,8 @@
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Refresh Menu Option
 The Refresh menu option performs a full refresh of all data stored within the VPBM effectively providing the same effect as re-starting the application.
+
 The Refresh menu option will not generally be required to be called but is of use if underlying game files or database settings may have been changed external to VPBM while the application is running. An example of this would be the case where Pinup was used to import new games and media without having restarted VPBM.
+
 The refresh includes the following items:
 ## Pinup Database
 The underlying Pinup Database is re-queried to get a list of all installed games and enabled emulators. Additionally the database is queried for any configured custom file filters defined for installed games, used to add additional (non-standard) files to the files associated with a game.
