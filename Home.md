@@ -34,5 +34,7 @@ Users can report bugs or make feature requests on Github using the following [li
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d1742dff-cf4c-4d7f-a4ea-748437680d15)
 
 VPBM is being used by VPin Studio to provide backup and restore functionality.
+
 VPin Studio documentation can be found [here](https://github.com/syd711/vpin-studio/wiki).
+
 Vpin Studio can be downloaded [here](https://github.com/mmattner/vPinBackupManagerApp/releases).
