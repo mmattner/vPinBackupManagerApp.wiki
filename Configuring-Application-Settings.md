@@ -79,11 +79,11 @@ The following built-in filters exist by default for VPBM.
 <br/>_searches for storage entry in the VPReg.stg file with name matching [GAMEVRREGCODE]_
 
 ### **Future Pinball**
-* **Path**=Tables, Filters**=[GAMENAME].fpt
+* **Path**=Tables, **Filters**=[GAMENAME].fpt
 * **Path**=BAM\cfg, **Filters**=[GAMENAME].cfg
 
 ### **Pinup System**
-* **Path**=PUPVideo, Filters=[GAMECODE]
+* **Path**=PUPVideo, **Filters**=[GAMECODE]
 * **Path**=POPMedia\[POPPERMEDIADIR]\Audio, **Filters**=[GAMENAME].*
 * **Path**=POPMedia\[POPPERMEDIADIR]\AudioLaunch, **Filters**=[GAMENAME].*
 * **Path**=POPMedia\[POPPERMEDIADIR]\Backglass, **Filters**=[GAMENAME].*
