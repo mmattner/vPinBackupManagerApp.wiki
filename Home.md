@@ -36,7 +36,7 @@ VPBM supports backup and restore of a wide range of game related content, includ
 Download the latest stable release of VPBM from the [releases section](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Updates
 VPBM contains built in update functionality. At startup, if connected to the internet, VPBM searches for any available updates. If an update is found, VPBM displays an indication of the update in the status bar.
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/b3c8d780-bb18-462d-8220-d16214bc2918)
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/3224bbf2-59e8-4b47-9611-dfc68c48b6b8)
 
 Clicking on the red text in the status bar will trigger a dialog confirming you wish to proceed with the update.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/f47d4534-913d-4d53-9c59-de646fdbf6ad)
