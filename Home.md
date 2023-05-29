@@ -37,9 +37,11 @@ Download the latest stable release of VPBM from the [releases section](https://g
 The self installing MSI is used for a clean installation. Once installed a self updater will check for available updates upon startup and allow the user to trigger an update (see Updates section below).
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Updates
 VPBM contains built in update functionality. At startup, if connected to the internet, VPBM searches for any available updates. If an update is found, VPBM displays an indication of the update in the status bar.
+
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/b092e3dc-8552-48fa-8758-5571900037d0)
 
 Clicking on the red text in the status bar will trigger a dialog confirming you wish to proceed with the update.
+
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/f47d4534-913d-4d53-9c59-de646fdbf6ad)
 
 Clicking OK launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time VPBM will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
@@ -47,10 +49,11 @@ Clicking OK launches the auto updater. As per the description the updater will t
 Users can report bugs or make feature requests on Github using the following [link](https://github.com/mmattner/vPinBackupManagerApp/issues/new).
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Integrations
 ## VPin Studio
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d1742dff-cf4c-4d7f-a4ea-748437680d15)
+<img align="left" src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d1742dff-cf4c-4d7f-a4ea-748437680d15" title="VPin Studio">
 
 VPBM is being used by VPin Studio to provide backup and restore functionality.
 
+
 VPin Studio documentation can be found [here](https://github.com/syd711/vpin-studio/wiki).
 
-Vpin Studio can be downloaded [here](https://github.com/mmattner/vPinBackupManagerApp/releases).
+VPin Studio can be downloaded [here](https://github.com/mmattner/vPinBackupManagerApp/releases).
