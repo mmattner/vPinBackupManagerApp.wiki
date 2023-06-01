@@ -38,11 +38,11 @@ The process for manually editing settings is simple, open the file vPinBackupMan
 The basic content of a VPBM settings file is:
 
 * _**VpinballBasePath**_ <br/>
-This value corresponds to the value _**Visual Pinball Base Path**_ described in [VPinball Paths](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpinball-paths)
+This value corresponds to the value _**Visual Pinball Base Path**_ described above.
 * _**BackupPath**_<br/>
-This value corresponds to the value **Backup Path** described in [VPBM Backup Management](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpbm-backup-management)
+This value corresponds to the value **Backup Path** described above.
 * _**ExportPath**_<br/>
-This value corresponds to the value **Export Path** described in [VPBM Export Management](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpbm-export-management)
+This value corresponds to the value **Export Path** described above.
 * _**Emulators**_<br/>
 The emulators block contains a list of all supported emulators, identified by the name of the emulator - as it is stored within the **Emulator Setup** page of the **Pinup Popper Setup** application shown [here](https://www.nailbuster.com/wikipinup/doku.php?id=getting_started).
 While each emulator block only contains the emulator name empty by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
