@@ -7,7 +7,7 @@ Entries within this list are colour coded to indicate the status of backups for 
 Selected rows will be highlighted in a highlight colour, this will be described in more details along with colour coding rules below. 
 
 Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-games-list-control-buttons) if you want to jump straight into using the tool.
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/4d0fdff4-be8b-4355-9be0-9bff062925ad)
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/aa45884c-12ae-4d2d-8ad1-0a9defd3c9c2)
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Colour Coding Rules
 Non backed up games use the default colouring of black text on white rows when unselected and white text on blue rows when selected.
@@ -55,7 +55,7 @@ The headings in the game list allow rows to be sorted. Clicking on the headers w
 Sorting can be performed on both the Emulator and Name columns in either an ascending or descending order. As can be seen in the Name column heading, an arrow identifies the sort order being used.
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Games List Control Buttons
 Five buttons residing across the top of the **Installed Games** panel provide the key operations that are perfomed within VPBM, these operations are described below.
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/6257a197-a379-4821-a1e7-332506a3660b)
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/38e66bec-b1ae-4895-80de-e120fab8351f)
 ### Backup Game
 Pressing this button triggers processing to loop through all selected games and generate new backup files for them, these backup files will be stored within the configured backup directory within a subdirectory based on the games emulator. Backup files contain a full set of fiels and metadata used to restore the game when required, this content includes:
 1. All emulator specific game files, such as (for VPX) rom files, backglass and POV files, and (for Future Pinball) BAM config files. These files will vary by emulator.
