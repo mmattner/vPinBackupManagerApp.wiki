@@ -20,7 +20,7 @@ VPBM supports backup and restore of a wide range of game related content, includ
 ## Help Quick Links
 1. [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings) help
 2. [File Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/File-Menu) help
-3. [Import Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Menu) help
+3. [Import / Restore Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Restore-Menu) help
 4. [Help Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Help-Menu) help
 5. [Installed Games Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel) help
 6. [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) help
