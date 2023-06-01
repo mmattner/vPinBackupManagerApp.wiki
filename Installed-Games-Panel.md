@@ -76,6 +76,12 @@ This button is only enabled if two pre-conditions are met:
 1. An **Export Path** value has been configured in settings to specify where exporeted backups should be placed.
 2. An **Export Host Identifier** value has been configured in settings to specify which host to generate exported backups for.
 If clicked, existing backups for all selected games will be processed, with new copies made encoded for export to the intended **Export Host Identifier**. Once generated, these exports can be copied onto media and transferred to the export host.
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Installed Games Context Menu
+The five operations provides in the **Games List Control Buttons** section above are also available via a right mouse button context menu within the **Games List** for the row that the mouse button is clicked in. Available context menu items are limited to those relevant to the selected row.
+
+In the image below, the selected row does not have a backup, so the **Restore Game**, **Delete Backup**, and **Export Backup** options are not provided.
+
+In addition to the row based commands, the context menu also provides acces to the and commands from the [Import / Restore Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Restore-Menu).
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Progress Reporting
 Processing triggered by these buttons can take some time, as such a progress bar is displayed across the bottom of the application while operations are occuring as shown below. Note the **Import New** operation does not show progress in this way.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/4b15e9e5-f60c-4a6b-a9e4-c3f8dd2dec0f)
