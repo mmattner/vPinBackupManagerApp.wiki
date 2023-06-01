@@ -13,7 +13,7 @@
 * [Refresh Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-refresh-menu-option)
 * [Settings Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-settings-menu-option)
 * [Exit Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-exit-menu-option)
-## [Import / Restore Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Menu)
+## [Import / Restore Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Restore-Menu)
 * [Restore From Backup Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-Menu#restore-from-backup-menu-option)
 * [Import New Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-Menu#import-new-menu-option)
 ## [Help Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Help-Menu)
