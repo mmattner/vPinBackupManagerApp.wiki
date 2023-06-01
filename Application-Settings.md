@@ -55,9 +55,24 @@ This value corresponds to the value **Logging Level** described in the **Setting
 This value corresponds to the value **Log Rotation Size (Mb)** described in the **Settings** Menu section above.
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Advanced Settings
-Advanced settings are only intended to be updated by users with an advanced knowledge of VPBM configuration, and allow a mechanism to add new global filtering rules for emulators.
-By default, each emulator configuration in the Emulators configuration block contains only a Name value, providing a way for VPBM to identify the pinball emulators that it supports, similarly the Pinup configuration block contains only a PinupDir value indicating the location of the base Pinup System directory.
-Advanced users can add configuration elements to these configuration blocks to alter the way the VPBM manages the backup/restore process. The core function performed by VPBM is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of filters defined for each emulator type and pinup system which are used to identify files that match individual games.
+Advanced settings are only intended to be updated by users with an advanced knowledge of **VPBM** configuration and allow a mechanism to add new global filtering rules for emulators.
+By default, each emulator configuration in the Emulators configuration block contains only a Name value, providing a way for **VPBM** to identify the pinball emulators that it supports, similarly the **Pinup** configuration block contains only a **PinupDir** value indicating the location of the base **Pinup System** directory.
+Advanced users can add configuration elements to these configuration blocks to alter the way the **VPBM** manages the backup/restore process. The core function performed by **VPBM** is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of **filters** defined for each emulator type and **Pinup System** which are used to identify files that match individual games.
+Embedded within each emulator configuration is an additional **PathFilters** block, which by default is not used. This block however can be added to allow users to specify additional file filters that should be applied globally for a specific emulator, or **Pinup System**. This functionality should only be used where a new filter is to be applied to all games for a given emulator, in cases where a single game requires additional filters, refer to [Custom File Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Custom-File-Filters-Panel).
+Filters make use of some **VPBM** variables, and allow **VPBM** to calculate their values at runtime, which are:
+* _**[GAMENAME]**_<br/>
+The name of the game as found on disk, minus the game extension.
+* _**[GAMECODE]**_<br/>
+A game 'code' extracted from the game script. This corresponds to the **cGameName** value for VPX games and the **cPuPPack** value for Future Pinball games. It is the name used to create a Pup Pack folder for each game in Pinup System.
+* _**[REALROM]**_<br/>
+VPX games that share a common ROM but require their own individual **cGameName** related files use an alias entry in the **VPMAlias.txt** file that maps **cGameName** values to the ROM to use. This value represents the ROM being mapped to. For games without a **VPMAlias.txt** entry, the value will match **[GAMECODE]**. Further information on **VPMAlias.txt** can be found in the following link [VPM Alias Revisted](https://www.youtube.com/watch?v=6NhWvUN9_so)
+* _**[VPREGCODE]**_<br/>
+Some VPX games store settings or content such as high score entries in the **VPReg.stg** file. A key is used to identify the block of storage in this file containing the data. This key is set in the corresponding game script with a call to **SaveValue** and this variable captures that value if it exists.
+* _**[USERTXT]**_<br/>
+Some VPX games store content in general text files within the **User** directory. Games using this feature make call to write to UserDirectory with a filename (minus the **.txt** extension) and this variable captures that value if it exists.
+* _**[POPPERMEDIADIR]**_<br/>
+The subdirectory within the Pinup Popper POPMedia directory allocated to the given emulator.
+
 The following built-in filters exist by default for VPBM.
 ### **Visual Pinball X**
 * **Path**=_Tables, **Filters**=[GAMENAME].vpx
