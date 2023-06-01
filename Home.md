@@ -28,6 +28,17 @@ Virtual Pinball Backup Manager (**VPBM**) is designed to manage backups of indiv
     * Game libraries - (via custom filters)
 * **NOTE: Additional filter rules can be setup by users to include additional content not met by the default rules**
 
+The contents of a games backup can easily be viewed within the application using the tree view, while an integrated Quick View bar provides users a quick visual indication of the presence of critical files.
+
+Pinup database game details are displayed, as is Pinup media, in a manner consistent with how media is displayed within Pinup Menu Setup.
+
+VPBM is not designed to replace Pinup System, in fact it depends on it to function - rather it tries to add features that make managing game files and settings easier. I found myself storing all files used by a game in a backup folder and then having to manually copy these files when I felt the need to update my system, VPBM automates this process.
+
+VPBM has been designed to quickly highlight to users when a games backup has fallen out of synch with the currently installed version of the game, allowing users to use the functions provides to address the inconsistencies.
+
+VPBM backup files are encrypted and locked to the machine that they were created on, however a mechanism is provided to export games to a known external system. For infromation on this feature, refer to the Export Path and Export Host Identifier settings described at [Application Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Home/applicationSettings.html). This process does not a llow games to be exported and shared universally.
+
+Integrated help is provided, with the various menus and application panels making up the application each having their own help buttons. Quick links to this help is provided below.
 ## Help Quick Links
 1. [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings) help
 2. [File Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/File-Menu) help
