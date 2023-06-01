@@ -40,19 +40,19 @@ Pinup database game details are displayed, as is Pinup media, in a manner consis
 
 Integrated help is provided, with the various menus and application panels making up the application each having their own help buttons. Quick links to this help is provided below.
 ## Help Quick Links
-1. [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings) help
-2. [File Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/File-Menu) help
-3. [Import / Restore Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Restore-Menu) help
-4. [Help Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Help-Menu) help
-5. [Installed Games Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel) help
-6. [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) help
-7. [Selected Game Content Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content) help
-8. [Selected Game Details Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Details) help
-9. [Selected Game Pinup Media Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media) help
-10. [Filter Variables Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Filter-Variables-Panel) help
-11. [Custom File Filters Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Custom-File-Filters-Panel) help
-12. [Restore Game Backups Form](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form) help
-13. [Import New Games Form](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-New-Games-Form) help
+* [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings) help
+* [File Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/File-Menu) help
+* [Import / Restore Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Restore-Menu) help
+* [Help Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Help-Menu) help
+* [Installed Games Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel) help
+* [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) help
+* [Selected Game Content Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content) help
+* [Selected Game Details Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Details) help
+* [Selected Game Pinup Media Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media) help
+* [Filter Variables Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Filter-Variables-Panel) help
+* [Custom File Filters Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Custom-File-Filters-Panel) help
+* [Restore Game Backups Form](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form) help
+* [Import New Games Form](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-New-Games-Form) help
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Download & Installation
 Download the latest stable release of VPBM from the [releases section](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)
