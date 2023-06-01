@@ -7,7 +7,7 @@ New games can be imported in one of two ways:
 
 ## Import Games Using Import Menu
 The following steps are used to import new games using menu options.
-1. Select the **Import New Games** option from the [Import Menu](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-Menu).
+1. Select the **Import New Games** option from the [Import / Restore Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Restore-Menu).
 2. In the resulting **Import Pinball Backups** dialog, select one or more backups to restore.
 3. Press the **Open** button to trigger the import.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/9f758b24-20b7-4820-8763-48342083098a)
