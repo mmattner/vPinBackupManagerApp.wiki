@@ -69,13 +69,13 @@ The following built-in filters exist by default for VPBM.
 * **Path**=Tables, **Filters**=[GAMENAME].directb2s
 * **Path**=Tables, **Filters**=[GAMENAME].pov
 * **Path**=Tables, **Filters**=[GAMECODE].UltraDMD
-* **Path**=Tables\B2STableSettings.xml, **Filters**=[GAMECODE], **Type**=XML _**Note** Searches for node in B2STableSettings.xml matching [GAMECODE]_
-* **Path**=VPinMAME\VPMAlias.txt, **Filters**=/0/[GAMECODE], **Type**=CSV _**Note** Searches for entry in column 0 of the VPMAlias.txt file matching [GAMECODE]_
+* **Path**=Tables\B2STableSettings.xml, **Filters**=[GAMECODE], **Type**=XML Lookup
+* **Path**=VPinMAME\VPMAlias.txt, **Filters**=/0/[GAMECODE], **Type**=CSV Lookup
 * **Path**=VPinMAME\altcolor, **Filters**=[GAMECODE]
 * **Path**=VPinMAME\altsound, **Filters**=[GAMECODE]
 * **Path**=VPinMAME\nvram, **Filters**=[GAMECODE].nvram, [GAMECODE].nv
 * **Path**=VPinMAME\roms, **Filters**=@[GAMECODE].zip
-* **Path**=User\VPReg.stg, **Filters**=[GAMEVRREGCODE] **Type**=VPREG _**Note** Searches for storage entry in the VPReg.stg file with name matching [GAMEVRREGCODE]_
+* **Path**=User\VPReg.stg, **Filters**=[GAMEVRREGCODE] **Type**=VPREG Lookup
 * **Path**=User, **Filters**=[USERTXT]
 
 ### **Future Pinball**
