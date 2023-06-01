@@ -56,7 +56,7 @@ Sorting can be performed on both the Emulator and Name columns in either an asce
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Games List Control Buttons
 Five buttons residing across the top of the **Installed Games** panel provide the key operations that are perfomed within VPBM, these operations are described below.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/38e66bec-b1ae-4895-80de-e120fab8351f)
-### Backup Game
+### Backup Games
 Pressing this button triggers processing to loop through all selected games and generate new backup files for them, these backup files will be stored within the configured backup directory within a subdirectory based on the games emulator. Backup files contain a full set of fiels and metadata used to restore the game when required, this content includes:
 1. All emulator specific game files, such as (for VPX) rom files, backglass and POV files, and (for Future Pinball) BAM config files. These files will vary by emulator.
 2. Pinup Pup Packs - for games with pup packs
@@ -65,13 +65,13 @@ Pressing this button triggers processing to loop through all selected games and 
 5. A game details file (**gameDetails.json**) which stores every piece of game information found in the Pinup database Games table for the game.
 6. A registry settings file (**registrySettings.json**) which stores and game specific emulator registry settings.
 7. A custom file paths file (**customFilePaths.json**) which stores filter information to locate and additional 'game specific' emualtor files to be stored.
-### Restore Game
+### Restore Games
 Pressing this button triggers processing to loop through all selected games and restoring them to a state consistant with the backup file. This action effectively performs the reverse of the **Backup Selected** button. All game and pinup files are restored, additionally the pinup database is updated to match the stored content and and registry settings defined for the game are also updated.
-### Delete Game
+### Delete Games
 Pressing this button deletes the game content, removing the game entirely from the current system for all selected games. Any backup files are NOT deleted meaning that they can be re-imported if required. This is achieved using the **Import/Export -> Import New** menu option. A warning dialog is provided to ensure that users confirm the delete action is required.
-### Delete Backup
+### Delete Backups
 Pressing this button deletes all selected game backups, however gamre content is left as is.
-### Export Backup
+### Export Backups
 This button is only enabled if two pre-conditions are met:
 1. An **Export Path** value has been configured in settings to specify where exporeted backups should be placed.
 2. An **Export Host Identifier** value has been configured in settings to specify which host to generate exported backups for.
