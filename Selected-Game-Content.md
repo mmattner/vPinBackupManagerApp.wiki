@@ -34,8 +34,6 @@ Hovering the mouse over a status panel will provide a description of the file it
 For files that were found a single click will expand the tree view below to navigate to the file that has been clicked on.
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Tree View
 
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/131f48d9-54aa-49e6-96d5-d5ff7aae6e3c)
-
 The Tree View is the large "Windows Explorer" like control that dominates the **Selected Game Content** panel.
 
 The tree view provides a complete tree-view representation of all content found for the game. Depending in what game content has been found, the tree-view may have 3 base nodes representing:
