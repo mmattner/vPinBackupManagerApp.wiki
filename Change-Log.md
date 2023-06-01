@@ -1,6 +1,8 @@
 
 Note this change log takes effect from version 1.3 when VPBM became publicly available.
-
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Version 1.13
+* Added support for backup/restore of B2STableSettings.xml entries.
+* Fixed bug identifying if VPX tables have 'user text' or VPReg.stg content.
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Version 1.12
 * Fixed bug preventing command line export using supplied export host ID.
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Version 1.11
