@@ -17,5 +17,5 @@ Clicking on a green media status button will expand the tree view in the [Select
 
 The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) panel.
 
-1. If Disk is selected, the displayed content is taken from the currently active Pinup Popper database.
-2. If Backup is selected, the displayed content is taken from the currently games backup file.
+1. If **Disk** is selected, the displayed content is taken from the currently active Pinup Popper database.
+2. If **Backup** is selected, the displayed content is taken from the currently games backup file.
