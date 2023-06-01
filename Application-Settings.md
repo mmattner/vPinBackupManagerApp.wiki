@@ -65,17 +65,17 @@ By default, each emulator configuration in the Emulators configuration block con
 Advanced users can add configuration elements to these configuration blocks to alter the way the VPBM manages the backup/restore process. The core function performed by VPBM is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of filters defined for each emulator type and pinup system which are used to identify files that match individual games.
 The following built-in filters exist by default for VPBM.
 ### **Visual Pinball X**
-* **Path**=Tables, **Filters**=[GAMENAME].vpx
-* **Path**=Tables, **Filters**=[GAMENAME].directb2s
-* **Path**=Tables, **Filters**=[GAMENAME].pov
-* **Path**=Tables, **Filters**=[GAMECODE].UltraDMD
-* **Path**=Tables\B2STableSettings.xml, **Filters**=[GAMECODE], **Type**=XML Lookup
-* **Path**=VPinMAME\VPMAlias.txt, **Filters**=/0/[GAMECODE], **Type**=CSV Lookup
-* **Path**=VPinMAME\altcolor, **Filters**=[GAMECODE]
-* **Path**=VPinMAME\altsound, **Filters**=[GAMECODE]
-* **Path**=VPinMAME\nvram, **Filters**=[GAMECODE].nvram, [GAMECODE].nv
-* **Path**=VPinMAME\roms, **Filters**=@[GAMECODE].zip
-* **Path**=User\VPReg.stg, **Filters**=[GAMEVRREGCODE] **Type**=VPREG Lookup
+* **Path**=_Tables, **Filters**=[GAMENAME].vpx
+* **Path**=_Tables, **Filters**=[GAMENAME].directb2s
+* **Path**=_Tables, **Filters**=[GAMENAME].pov
+* **Path**=_Tables, **Filters**=[GAMECODE].UltraDMD
+* **Path**=_Tables\B2STableSettings.xml, **Filters**=[GAMECODE], **Type**=XML Lookup
+* **Path**=_VPinMAME\VPMAlias.txt, **Filters**=/0/[GAMECODE], **Type**=CSV Lookup
+* **Path**=_VPinMAME\altcolor, **Filters**=[GAMECODE]
+* **Path**=_VPinMAME\altsound, **Filters**=[GAMECODE]
+* **Path**=_VPinMAME\nvram, **Filters**=[GAMECODE].nvram, [GAMECODE].nv
+* **Path**=_VPinMAME\roms, **Filters**=@[GAMECODE].zip
+* **Path**=_User\VPReg.stg, **Filters**=[GAMEVRREGCODE] **Type**=VPREG Lookup
 * **Path**=User, **Filters**=[USERTXT]
 
 ### **Future Pinball**
