@@ -6,9 +6,9 @@ Settings are used to control finer details of how **VPBM** will operate. There a
 Most users will be able to do everything that they requireusing the **File->Settings menu** which provides an integrated GUI to set the majority of application settings. This option is also the only way to add an Export Host Identifier to allow backups to be encoded for export to an alternate host. (_All backups are encoded to be only readable on the machine they were created on - but it is possibly to export these backups to be readable on another machine, using this setting._)<br/>
 More experienced users have the ability to edit the configuration file directly using a text editor, while more advanced users are able to configure additional advanced filters to control the file matches assigned to each game. 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Settings Menu
-The Settings menu option found in the File menu provides a easy to use method for changing basic application settings. As can be seen in the screenshot, the Settings form provides integrated tips and information about the settings that are available for update, these will be discussed in more details below.
-The Reset button can be used to revert available settings back to the default values.
-The Save button can be used to save settings changes that have been made. Performing a save will restart the system so that the settings changes can take effect. The Save button is only enabled when there are valid changes to save. Values which have changed are shaded with a yellow background to highlight the proposed changes to the user.
+The **Settings** menu option found in the **File** menu provides a easy to use method for changing basic application settings. As can be seen in the screenshot, the Settings form provides integrated tips and information about the settings that are available for update, these will be discussed in more details below.
+The **Reset** button can be used to revert available settings back to the default values.
+The **Save** button can be used to save settings changes that have been made. Performing a save will restart the system so that the settings changes can take effect. The **Save** button is only enabled when there are valid changes to save. Values which have changed are shaded with a yellow background to highlight the proposed changes to the user.
 The following values can be set:
 ## VPinball Paths
 
