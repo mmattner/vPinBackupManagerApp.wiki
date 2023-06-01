@@ -9,6 +9,7 @@ More experienced users have the ability to edit the configuration file directly 
 The **Settings** menu option found in the **File** menu provides a easy to use method for changing basic application settings. As can be seen in the screenshot, the Settings form provides integrated tips and information about the settings that are available for update, these will be discussed in more details below.
 The **Reset** button can be used to revert available settings back to the default values.
 The **Save** button can be used to save settings changes that have been made. Performing a save will restart the system so that the settings changes can take effect. The **Save** button is only enabled when there are valid changes to save. Values which have changed are shaded with a yellow background to highlight the proposed changes to the user.
+
 The following values can be set:
 ## VPinball Paths
 
