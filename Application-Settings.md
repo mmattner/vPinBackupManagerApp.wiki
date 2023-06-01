@@ -69,6 +69,7 @@ The following built-in filters exist by default for VPBM.
 * **Path**=Tables, **Filters**=[GAMENAME].directb2s
 * **Path**=Tables, **Filters**=[GAMENAME].pov
 * **Path**=Tables, **Filters**=[GAMECODE].UltraDMD
+* **Path**=Tables\B2STableSettings.xml, **Filters**=[GAMECODE], **Type**=XML
 * **Path**=VPinMAME\VPMAlias.txt, **Filters**=/0/[GAMECODE], **Type**=CSV
 <br/>_searches for entry in column 0 of the VPMAlias.txt file matching [GAMECODE]_
 * **Path**=VPinMAME\altcolor, **Filters**=[GAMECODE]
