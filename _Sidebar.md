@@ -41,7 +41,7 @@
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Details#-overview)
 ## [Selected Game Pinup Media Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media)
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media#-overview)
-## [[Filter Variables Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Filter-Variables-Panel)]
+## [Filter Variables Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Filter-Variables-Panel)
 (https://github.com/mmattner/vPinBackupManagerApp/wiki/Filter-Variables-Panel)
 * [Overview] (https://github.com/mmattner/vPinBackupManagerApp/wiki/Filter-Variables-Panel#-overview)
 * [Filter Variable Summary] (https://github.com/mmattner/vPinBackupManagerApp/wiki/Filter-Variables-Panel#-filter-variable-summary)
