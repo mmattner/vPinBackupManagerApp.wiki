@@ -8,18 +8,25 @@ Virtual Pinball Backup Manager (**VPBM**) is designed to manage backups of indiv
 **VPBM** currently supports Visual Pinball (VPX) and Future Pinball emulators.
 
 **VPBM** supports backup and restore of a wide range of game related content, including:
-* Game scripts and files
-* Pinup Player Pup Packs
-* Pinup Popper front end media files
-* Pinup System stored game database settings
+* Game files
+* Game specific Pup Packs
+* Game specific Pinup media files
+* Game specific Pinup database settings
 * VPX Specific
-    * Backglass and POV files
-    * B2S Settings
-    * UltraDMD and FlexDMD content
-    * vPinMame ROM, NVRAM (including offset), altsound, altcolor files
-    * VPReg.stg settings content
-    * Game specific vPinMame registry settings
-* Additional filter rules can be setup by users to include additional content not met by the default rules
+    * B2S (backglass) files
+    * Game specific B2S settings
+    * POV (point-of-view) files
+    * Flex DMD/Ultra DMD files and folders
+    * VPReg.stg entries
+    * Custom user text files
+    * VPinMAME ROMs
+    * VpinMAME VPMAlias.txt entries
+    * VPinMAME altcolor and altsound
+    * VPinMAME NVRAM (including offset handling)
+    * All stored game specific registry settings found in 'Computer\HKEY_CURRENT_USER\SOFTWARE\Freeware\Visual PinMame'
+* Future Pinball specific
+    * Game libraries - (via custom filters)
+* **NOTE: Additional filter rules can be setup by users to include additional content not met by the default rules**
 
 ## Help Quick Links
 1. [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings) help
