@@ -30,17 +30,3 @@ Three buttons are provided to allow users to **Create** new, **Update** or **Del
 Once defined custom file filters will be considered along with the default file filters for the games emulator and influence which files are considered part of the game.
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Making Custom File Filters Global
 Should it be determined that a custom filter should be applied to all games for the current emulator, then the filter should be added globally via the VPBM configuration file, as described in [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings).
-
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Path Variables
-**Custom File Filters** will often make use of common game values representing the games filename, or the game name itself (often its **ROM** name in VPX). To save the user having to manual enter these values, two variables are provided that can be included in either the **Path** or **File Filter** values. The calculated values of these variables is displayed at the bottom of the panel to indicate what the variables will be substituted with. These variables are:
-
-**[GAMENAME]**: Instances of the text "[GAMENAME]" in the Path or File Filter values will be replaced by the corresponding text value. This represents the filename of the game (minus extension).
-
-**[GAMECODE]**: Instances of the text "[GAMECODE]" in the Path or File Filter values will be replaced by the corresponding text value. This value represents the internal game name (cGameName in VPX and sometimes cPuPPack in Future Pinball) of the game. If no value is found the game script this value will be blank.
-
-## Overriding Path Variables
-Some path variables provide functionality to allow users to overwrite their values. This allows for vairables incorrectly extracted, or not able to be extracted to be manually set (and stored) by the user. To mark a variable for override, check the override checkbox to the left of the varaible value. Onced marked for override, the variables text field is enabled and its value can be changed. Click the **Override** button to save the update.
-
-In the example below, **[GAMECODE]** has been marked for override meaning that any filter containing **[GAMECODE]** will use **gldneye-newcode**.
-
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/75f07c1d-500f-4185-a2a2-084d519f901e)
