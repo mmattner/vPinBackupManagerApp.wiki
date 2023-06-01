@@ -12,6 +12,7 @@ VPBM supports backup and restore of a wide range of game related content, includ
 * Pinup System stored game database settings
 * VPX Specific
     * Backglass and POV files
+    * B2S Settings entries
     * UltraDMD and FlexDMD content
     * vPinMame ROM, NVRAM (including offset), altsound, altcolor files
     * VPReg.stg settings content
