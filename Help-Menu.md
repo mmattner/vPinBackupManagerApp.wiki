@@ -8,5 +8,5 @@ This menu option launches the Github [New Issue](https://github.com/mmattner/vPi
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Change Log Menu Option
 This menu option displays the [change log](https://github.com/mmattner/vPinBackupManagerApp/wiki/Change-Log).
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> About Menu Option
-The About menu option presents an About box describing the VPBM application.
+The About menu option presents an About box describing the **VPBM** application.
 
