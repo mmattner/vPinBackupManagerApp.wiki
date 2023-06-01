@@ -39,7 +39,7 @@ The basic content of a VPBM settings file is:
 
 * _**VpinballBasePath**_ <br/>
 This value corresponds to the value _**Visual Pinball Base Path**_ described in [VPinball Paths](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpinball-paths)
-* _**BackupPath** _<br/>
+* _**BackupPath**_<br/>
 This value corresponds to the value _**Backup Path**_ described in [VPBM Backup Management](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpbm-backup-management)
 * _**ExportPath**_<br/>
 This value corresponds to the value _**Export Path**_ described in [VPBM Export Management](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#vpbm-export-management)
