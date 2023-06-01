@@ -15,7 +15,7 @@ The following steps are used to import new games using menu options.
 ## Import Games By Dragging Files into Games List
 The following steps are used to drag and drop.
 1. Use the Windows File Explorer to locate the backup file(s) to import and select them.
-2. Drag the files onto the VPBMs Installed Games List (as highlighted in red) and drop them to trigger the import.
+2. Drag the files onto the **VPBMs** **Installed Games List** (as highlighted in red) and drop them to trigger the import.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d35bcf22-3465-4c0d-a8f4-3510ec8d0d50)
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" />  What Happens During an Import
