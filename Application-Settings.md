@@ -44,13 +44,15 @@ This value corresponds to the value **Backup Path** described in the **Settings 
 * _**ExportPath**_<br/>
 This value corresponds to the value **Export Path** described in the **Settings Menu** section above.
 * _**Emulators**_<br/>
-The emulators block contains a list of all supported emulators, identified by the name of the emulator - as it is stored within the **Emulator Setup** page of the **Pinup Popper Setup** application shown [here](https://www.nailbuster.com/wikipinup/doku.php?id=getting_started).
-While each emulator block only contains the emulator name empty by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
+The emulators block contains a list of all supported emulators identified by the name of the emulator - as it is stored within the **Emulator Setup** page of the **Pinup Popper Setup** application shown [here](https://www.nailbuster.com/wikipinup/doku.php?id=getting_started).
+While each emulator block only contains the emulator name by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
 * _**Pinup**_<br/>
-The Pinup block, is provided to explicitly define the location of the Pinup System application. Like each emulator block, the Pinup block is designed o allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
+The Pinup block, is provided to explicitly define the location of the **Pinup System** application. Like each emulator block, the Pinup block is designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
 The **PinupDir** value may be absolute or relative (the default), when set to relative, the path is relative to the value of **VpinballBasePath**.
 * _**LogLevel**_<br/>
-Provides the ability to alter the level of log detail produced. There are 6 levels available, in order from most granular to least, they are: Verbose, Debug, Information, Warning, Error, Fatal. The default level of Information is generally a suitable level to use, Verbose, or Debug would generally only be used by developers, while setting logging to Warning, Error, Fatal will reduce logging to only log in cases where abnormal events have occurred.
+This value corresponds to the value **Logging Level** described in the **Settings** Menu section above.
+* _**LogRotationSizeMb**_<br/>
+This value corresponds to the value **Log Rotation Size (Mb)** described in the **Settings** Menu section above.
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Advanced Settings
 Advanced settings are only intended to be updated by users with an advanced knowledge of VPBM configuration, and allow a mechanism to add new global filtering rules for emulators.
