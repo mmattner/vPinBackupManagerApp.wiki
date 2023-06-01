@@ -82,6 +82,8 @@ The five operations provides in the **Games List Control Buttons** section above
 In the image below, the selected row does not have a backup, so the **Restore Game**, **Delete Backup**, and **Export Backup** options are not provided.
 
 In addition to the row based commands, the context menu also provides acces to the and commands from the [Import / Restore Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Restore-Menu).
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/7feb818c-11ad-4abc-a911-4b363e8e23c4)
+
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Progress Reporting
 Processing triggered by these buttons can take some time, as such a progress bar is displayed across the bottom of the application while operations are occuring as shown below. Note the **Import New** operation does not show progress in this way.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/4b15e9e5-f60c-4a6b-a9e4-c3f8dd2dec0f)
