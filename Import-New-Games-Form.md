@@ -25,4 +25,4 @@ The import process adds one step to the process performed by the [Restore Game B
 2. Validate the files and copy the valid backups to the appropriate backup folder, based on emulator and game name extracted from the file.
 3. Restore the game to disk.
 
-_NOTE: Should the imported game correspond to a game already found in the Pinup System database, the game will not ne installed._
+_NOTE: Should the imported game correspond to a game already found in the Pinup System database, the game will not be installed._
