@@ -33,7 +33,9 @@ Provides the ability to alter the level of log detail produced. There are 6 leve
 All log files are rotated daily. This value allows users to rotate logs based on the size of the log, such that when logs reach the specified size, the active log file is stored and a new log file initiated. A value of 0 indicates that no size based rotation will take place. Any other value indicates the size (in Mb) at which the log will be rotated. A maximum value of 200 is allowed.
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Editing Settings File Manually
-<img align="right" src="https://github.com/mmattner/vPinBackupManagerWiki/assets/483200/90431346-db8a-4495-9ccb-615da37054a3">
+
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/97d4fba3-4a59-4598-b782-9267c67067d9)
+
 The process for manually editing settings is simple, open the file vPinBackupManager.json located in the VPBM installation directory using your preferred text editor and edit the appropriate files discussed above.<br/> 
 **WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.** <br/>
 The basic content of a VPBM settings file is:
