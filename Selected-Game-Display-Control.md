@@ -5,7 +5,6 @@ The control allows the user to select whether game information is to be displaye
 
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/2adba153-ee1c-4810-913c-cd0b2fe50039)
 
-Content in the following panels is updated:
-1. [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content)
-2. [Selected Game Details](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Details)
-3. [Selected Game Pinup Media](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media)
+Content in other selected game content panels is updated to reflect the change and the title of these panels changed to reflect the display source, with the text "<strong>(Backup)</strong>" added if backup content ids being displayed. Controls in these panels may be disabled when viewing backups if modification is not possible.
+
+
