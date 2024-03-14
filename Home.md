@@ -60,6 +60,7 @@ Integrated help is provided, with the various menus and application panels makin
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Command Line Mode
 VPBM provides built in command line support of all major functions. This allows VPBM to be used by tools such as [VPin Studio](https://github.com/syd711/vpin-studio/wiki).
+
 Integrated command line help is available and can be viewed by opening a Command Prompt, navigating to the VPBM folder and running the command: "vPinBackupManager --help".
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Download & Installation
