@@ -25,7 +25,7 @@ VPX specific
 
 **NOTE: Additional filter rules can be setup by users to include additional content not met by the default rules**
 
-
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmFullScreen.jpg" width="956" />
 ![VPBM](https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmFullScreen.jpg)
 
 
