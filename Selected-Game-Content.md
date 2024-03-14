@@ -1,6 +1,3 @@
-
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/1ccf22f9-0660-4566-98d0-f94b0438772f)
-
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Overview
 <a href="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/fb07c185-cf32-4574-82b7-5e6ac7c4feba"><img align="right" src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/e7d2b351-dcb3-4d7d-817e-a415f29b381b" title="click to expand"></a>
 The **Selected Game Content** panel provides a read only view of game files and related content that make up a game and its settings. This content includes:
@@ -16,6 +13,8 @@ The source of information viewed in this panel is determined by the selections m
 
 1. If **Disk** is selected, the displayed content is taken from the currently active Pinup Popper database.
 2. If **Backup** is selected, the displayed content is taken from the currently games backup file.
+
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/8dd482f3-d91e-4f21-98fd-48e7f789e6ac)
 
 There are two components that make up this panel, these are listed here and described in further detail below.
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Quick View Status Strip
