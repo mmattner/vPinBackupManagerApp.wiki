@@ -32,7 +32,6 @@ VPX specific
 
 
 
-
 The contents of a games backup can easily be viewed within the application using the tree view, while an integrated **Quick View** bar provides users a quick visual indication of the presence of critical files.
 
 Pinup database game details are displayed, as is Pinup media, in a manner consistent with how media is displayed within Pinup Menu Setup.
@@ -41,9 +40,10 @@ Pinup database game details are displayed, as is Pinup media, in a manner consis
 
 **VPBM** has been designed to quickly highlight to users when a games backup has fallen out of synch with the currently installed version of the game, allowing users to use the functions provides to address the inconsistencies.
 
-**VPBM** backup files are encrypted and locked to the machine that they were created on, however a mechanism is provided to export games to a known external system. For infromation on this feature, refer to the Export Path and Export Host Identifier settings described at [Application Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Home/applicationSettings.html). This process does not allow games to be exported and shared universally.
+**VPBM** backup files are encrypted and locked to the machine that they were created on, however a mechanism is provided to export games to a known external system. For infromation on this feature, refer to the **Export Path** and **Export Host Identifier** settings described in [Application Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Home/applicationSettings.html). This process does not allow games to be exported and shared universally.
 
 Integrated help is provided, with the various menus and application panels making up the application each having their own help buttons. Quick links to this help is provided below.
+
 ## Help Quick Links
 * [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings)
 * [File Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/File-Menu)
