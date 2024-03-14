@@ -1,6 +1,3 @@
-
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/71052695-8e74-4191-a0be-37b5a5f2f4ce)
-
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Settings Overview
 Settings are used to control finer details of how **VPBM** will operate. There are multiple ways of modifying settings targeting different experience levels.<br/>
 Most users will be able to do all that they need using the **File->Settings menu** which provides an integrated GUI to set the majority of application settings. This option is also the only way to add an **Export Host Identifier** to allow backups to be encoded for export to an alternate host. All backups are encoded to be only readable on the machine they were created on - but it is possibly to export these backups to be readable on another machine, using this setting.<br/>
