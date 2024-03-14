@@ -7,7 +7,6 @@ This panel serves two purposes - to display the current extracted values of vari
 
 When modifying custom file filters, double clicking on a variable label (such as **[GAMENAME]**) will copy the text and allow it to be pasted into filter text fields.
 ![modifyingFilterVariable](https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/modifyingFilterVariable.gif)
-<img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0fdb5eba-b874-4575-bc82-7b6e74d3d382"/>
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Filter Variable Summary
 Not all filter variables can be edited by the user (for instance **[GAMENAME]**). Additionally, some variables are only valid for specific emulators. Only filter variables valid for the currently selected games emulator are displayed.
