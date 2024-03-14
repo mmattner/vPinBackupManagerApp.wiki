@@ -40,8 +40,6 @@ The process for manually editing settings is simple, open the file vPinBackupMan
 **WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.** <br/>
 The basic content of a VPBM settings file is:
 
-* _**VpinballBasePath**_ <br/>
-This value corresponds to the value _**Visual Pinball Base Path**_ described in the **Settings Menu** section above.
 * _**BackupPath**_<br/>
 This value corresponds to the value **Backup Path** described in the **Settings Menu** section above.
 * _**ExportPath**_<br/>
