@@ -1,6 +1,3 @@
-
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/1ccf22f9-0660-4566-98d0-f94b0438772f)
-
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Overview
 The **Selected Game Details** panel provides a read only view of the currently selected games details. This information mirrors the information found within the Pinup Popper Games Manager, but is a read only copy of this information.
 
