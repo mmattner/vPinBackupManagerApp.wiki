@@ -19,8 +19,6 @@ There are two components that make up this panel, these are listed here and desc
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Quick View Status Strip
 The Quick View Status Strip is shown as a strip of traffic light coloured rectangles across the top of the **Selected Game Content** panel.
 
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0f417cb2-2d05-491e-b48f-a4d9182a3f0c)
-
 This status strip provides a very quick to view indication of the presence or not of key game files. The makeup of the status panels shown in this strip will vary by emulator and is driven by emulator configuration. The colour of each status panel in the strip provides an indication of the game files status, the colours are:
 
 1. A red status panel indicates the corresponding file is marked as mandatory and was not found. Failure to supply this file will result in the game not running or being significantly limited.
