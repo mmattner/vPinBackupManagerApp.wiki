@@ -70,7 +70,7 @@ The self installing MSI is used for a clean installation. Once installed a self 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Installing Updates
 **VPBM** contains built in update functionality. At startup, if connected to the internet, **VPBM** searches for any available updates. If an update is found, **VPBM** displays an indication of the update in the status bar.
 
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/ff8d54e7-9605-4457-91db-5da02c29e9e4)
+![update](https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationUpdate.jpg)
 
 Clicking on the red text in the status bar will trigger a dialog confirming you wish to proceed with the update and provide two methods of performing the update - automatic and manual.
 * An automatic update requires a single button click, but could present issues if Antivirus or Windows Defender block the update zip being downloaded from https://github.com/mmattner/vPinBackupManagerApp/releases/latest.
