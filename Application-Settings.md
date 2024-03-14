@@ -6,13 +6,14 @@ Settings are used to control finer details of how **VPBM** will operate. There a
 Most users will be able to do all that they need using the **File->Settings menu** which provides an integrated GUI to set the majority of application settings. This option is also the only way to add an **Export Host Identifier** to allow backups to be encoded for export to an alternate host. All backups are encoded to be only readable on the machine they were created on - but it is possibly to export these backups to be readable on another machine, using this setting.<br/>
 More experienced users have the ability to edit the configuration file directly using a text editor, while more advanced users are able to configure additional advanced filters to control the file matches assigned to each game. 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Settings Menu
-The **Settings** menu option found in the **File** menu provides a easy to use method for changing basic application settings. As can be seen in the screenshot, the Settings form provides integrated tips and information about the settings that are available for update, these will be discussed in more details below.
-The **Reset** button can be used to revert available settings back to the default values.
+The **Settings** menu option found in the **File** menu provides a easy to use method for changing basic application settings.
+
+![VPBM Settings](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/973642f6-3738-4402-a109-1a710cd1434f)
+
+The **Restore Defaults** button can be used to restore available settings back to the default values.
 The **Save** button can be used to save settings changes that have been made. Performing a save will restart the system so that the settings changes can take effect. The **Save** button is only enabled when there are valid changes to save. Values which have changed are shaded with a yellow background to highlight the proposed changes to the user.
 
 The following values can be set:
-* _**Visual Pinball Base Path**_<br/>
-This value is stored in the settings file as **VpinballBasePath** and represents the base of the Pinup Popper "Baller Installer" installation. Baller Installer installs all emulators plus the Pinup System software in a common base directory, which by default is **C:\\vPinball**. This value should only need to change if the Baller Installer installation path was altered.
 * _**Pinup Popper Install Path**_<br/>
 This value is stored in the settings file as **Pinup/PinupDir** and represents the installed location of Pinup Popper. In a normal Baller Installer install, this sits inside **Visual Pinball Base Path**. This value can be relative to **Visual Pinball Base Path** (if it resides inside) or stored as an absolute path. The value will be saved as a relative value if it is inside **Visual Pinball Base Path**.
 * _**Backup Path**_<br/>
