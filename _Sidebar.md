@@ -1,5 +1,6 @@
 ## [Welcome](https://github.com/mmattner/vPinBackupManagerWiki/wiki)
 * [What is Virtual Pinball Backup Manager](https://github.com/mmattner/vPinBackupManagerApp/wiki#-what-is-virtual-pinball-backup-manager)
+* [Command Line Mode](https://github.com/mmattner/vPinBackupManagerApp/wiki#-command-line-mode)
 * [Download & Installation](https://github.com/mmattner/vPinBackupManagerApp/wiki#-download--installation)
 * [Updates](https://github.com/mmattner/vPinBackupManagerApp/wiki#-updates)
 * [Bug Tracking & Feature Requests](https://github.com/mmattner/vPinBackupManagerApp/wiki#-bug-tracking--feature-requests)
