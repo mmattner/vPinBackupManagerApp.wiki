@@ -61,8 +61,9 @@ VPBM provides built in command line support of all major functions. This allows 
 Integrated command line help is available and can be viewed by opening a Command Prompt, navigating to the VPBM folder and running the command: "vPinBackupManager --help".
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Download & Installation
-Download the latest stable release of VPBM from the [releases section](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)
-The self installing MSI is used for a clean installation. Once installed a self updater will check for available updates upon startup and allow the user to trigger an update (see Updates section below).
+Download the latest stable release of **VPBM** from the [releases section](https://github.com/mmattner/vPinBackupManagerApp/releases/latest) of the  **VPBM** Github repo.
+The self installing MSI is used for a clean installation.
+Once installed a self updater will check for available updates upon startup and allow the user to trigger an update (see Updates section below).
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Installing Updates
 **VPBM** contains built in update functionality. At startup, if connected to the internet, **VPBM** searches for any available updates. If an update is found, **VPBM** displays an indication of the update in the status bar.
 
