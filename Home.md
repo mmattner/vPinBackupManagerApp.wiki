@@ -25,10 +25,7 @@ VPX specific
 
 **NOTE: Additional filter rules can be setup by users to include additional content not met by the default rules**
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmFugllScreen.jpg" width="956" alt="VPBM"/>
-
-
-
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmFullScreen.jpg" width="956" alt="VPBM"/>
 
 
 The contents of a games backup can easily be viewed within the application using the tree view, while an integrated **Quick View** bar provides users a quick visual indication of the presence of critical files.
