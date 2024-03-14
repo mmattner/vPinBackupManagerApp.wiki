@@ -22,6 +22,7 @@ VPX specific
   * All stored game specific registry settings found in 'Computer\HKEY_CURRENT_USER\SOFTWARE\Freeware\Visual PinMame'
 * Future Pinball specific
   * Game libraries - (via custom filters)
+
 **NOTE: Additional filter rules can be setup by users to include additional content not met by the default rules**
 
 
