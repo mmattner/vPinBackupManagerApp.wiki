@@ -32,7 +32,7 @@ VPX specific
 
 
 
-The contents of a games backup can easily be viewed within the application using the tree view, while an integrated Quick View bar provides users a quick visual indication of the presence of critical files.
+The contents of a games backup can easily be viewed within the application using the tree view, while an integrated **Quick View** bar provides users a quick visual indication of the presence of critical files.
 
 Pinup database game details are displayed, as is Pinup media, in a manner consistent with how media is displayed within Pinup Menu Setup.
 
