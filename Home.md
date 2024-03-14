@@ -69,13 +69,18 @@ The self installing MSI is used for a clean installation. Once installed a self 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Installing Updates
 **VPBM** contains built in update functionality. At startup, if connected to the internet, **VPBM** searches for any available updates. If an update is found, **VPBM** displays an indication of the update in the status bar.
 
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/b092e3dc-8552-48fa-8758-5571900037d0)
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/ff8d54e7-9605-4457-91db-5da02c29e9e4)
 
-Clicking on the red text in the status bar will trigger a dialog confirming you wish to proceed with the update.
+Clicking on the red text in the status bar will trigger a dialog confirming you wish to proceed with the update and provide two methods of performing the update - automatic and manual.
+* An automatic update requires a single button click, but could present issues if Antivirus or Windows Defender block the update zip being downloaded from https://github.com/mmattner/vPinBackupManagerApp/releases/latest.
+* A manual update provides the user a set of steps to manually download the update pack and manually check it before performing the update with a supplied install script. To assist with this process the link to https://github.com/mmattner/vPinBackupManagerApp/releases/latest is copied into the clipboard for the user to paste into their browser of choice.
 
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/f47d4534-913d-4d53-9c59-de646fdbf6ad)
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/7fd433dc-fdad-45eb-8f73-a3a73296c2bb)
 
-Clicking OK launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time **VPBM** will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
+Clicking Yes launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time **VPBM **will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
+If the user clicks No, they are prevented a dialog containing the steps to perform a manual download (shown below). At this point they can either click OK and ignore the steps, or they can work through the steps to update the application version.
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/937cc0c6-7b68-4eb6-b079-af69a3b2025a)
+
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Bug Tracking & Feature Requests
 Users can report bugs or make feature requests on Github using the following [link](https://github.com/mmattner/vPinBackupManagerApp/issues/new).
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Integrations
