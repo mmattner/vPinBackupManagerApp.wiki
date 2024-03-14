@@ -57,6 +57,9 @@ This value corresponds to the value **Log Rotation Size (Mb)** described in the 
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Advanced Settings
 Advanced settings are only intended to be updated by users with an advanced knowledge of **VPBM** configuration and allow a mechanism to add new global filtering rules for emulators.
+
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d20f17b1-5d36-4417-abe0-38d445a1c095)
+
 By default, each emulator configuration in the Emulators configuration block contains only a Name value, providing a way for **VPBM** to identify the pinball emulators that it supports, similarly the **Pinup** configuration block contains only a **PinupDir** value indicating the location of the base **Pinup System** directory.
 Advanced users can add configuration elements to these configuration blocks to alter the way the **VPBM** manages the backup/restore process. The core function performed by **VPBM** is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of **filters** defined for each emulator type and **Pinup System** which are used to identify files that match individual games.
 Embedded within each emulator configuration is an additional **PathFilters** block, which by default is not used. This block however can be added to allow users to specify additional file filters that should be applied globally for a specific emulator, or **Pinup System**. This functionality should only be used where a new filter is to be applied to all games for a given emulator, in cases where a single game requires additional filters, refer to [Custom File Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Custom-File-Filters-Panel).
