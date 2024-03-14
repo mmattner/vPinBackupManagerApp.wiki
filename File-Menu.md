@@ -1,6 +1,3 @@
-
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/5b1dc281-ede1-4e5d-83b8-11f267454b7f)
-
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Refresh Menu Option
 The **Refresh** menu option performs a full refresh of all data stored within the **VPBM** effectively providing the same effect as re-starting the application.
 
