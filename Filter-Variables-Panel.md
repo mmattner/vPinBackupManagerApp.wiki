@@ -6,7 +6,7 @@ Because these variables are extracted from game scripts, and game scripts are co
 This panel serves two purposes - to display the current extracted values of various variables and provide context to users modifying custom file filters, and to allow users to override specific variables when appropriate.
 
 When modifying custom file filters, double clicking on a variable label (such as **[GAMENAME]**) will copy the text and allow it to be pasted into filter text fields.
-![modifyingFilterVariable](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0fdb5eba-b874-4575-bc82-7b6e74d3d382)
+![modifyingFilterVariable](https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/modifyingFilterVariable.gif)
 <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0fdb5eba-b874-4575-bc82-7b6e74d3d382"/>
 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Filter Variable Summary
