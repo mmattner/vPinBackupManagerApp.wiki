@@ -1,6 +1,3 @@
-
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/1ccf22f9-0660-4566-98d0-f94b0438772f)
-
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Overview
 The **Selected Game Pinup Media** panel provides a read only view of the currently selected games Pinup Popper media is a style consistent with the Pinup Popper Media Manager display. This information mirrors the information found within the Pinup Popper Games Manager.
 
@@ -11,7 +8,7 @@ The colour of media status buttons reflects the presence of Pinup Media of that 
 1. A green status button indicates that media was found.
 2. A yellow status button indicates that no media was found.
 
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/13533b69-8db4-4518-b68e-a4b705ba3174)
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/0b54f242-4c25-48aa-a9a6-5193117e0c72)
 
 Clicking on a green media status button will expand the tree view in the [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content) panel to navigate to the media type that has been clicked on.
 
