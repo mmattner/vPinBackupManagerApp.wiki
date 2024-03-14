@@ -5,7 +5,7 @@ More experienced users have the ability to edit the configuration file directly 
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Settings Menu
 The **Settings** menu option found in the **File** menu provides a easy to use method for changing basic application settings.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmFullScreen.jpg" width="484" alt="Settings form"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/Settings.jpg" width="484" alt="Settings form"/>
 
 The **Restore Defaults** button can be used to restore available settings back to the default values.
 The **Save** button can be used to save settings changes that have been made. Performing a save will restart the system so that the settings changes can take effect. The **Save** button is only enabled when there are valid changes to save. Values which have changed are shaded with a yellow background to highlight the proposed changes to the user.
