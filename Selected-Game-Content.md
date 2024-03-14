@@ -41,3 +41,17 @@ The tree view provides a complete tree-view representation of all content found 
 Expanding the tree and navigating to a file item will show the full path to the file on either the file system (when **Current** is selected in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) panel) or within the backup file. Double clicking on a file entry will attempt to open the file using the default Windows application associated with the file.
 
 Contents of the registry node (if present) provides a quick way of viewing current registry settings for the game.
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Update of Game Content
+The **Selected Game Content** panel will highlight when there are differences identified between the system and backup by highlighting the panels border in an error color. Additionally the files for which differences exist will use colour coding to help to identify the type of difference detected. These files will also trigger right context menu options to allow the differences to be corrected. Using this context menu can save the need to perform another full game backup or restore.
+
+The differences that may occur are:
+1. File only occurs in the current system: The file is highlighted in green when viewing the current system, the file will not be seen when viewing the backup. The context menu when viewing the current system will allow the file to be backed up or deleted.
+2. File only occurs in the backup: The file is not seen when viewing the current system, the file is highlighted in green when viewing the backup. The context menu when viewing the backup will allow the file to be restored or deleted from the backup.
+3. File occurs in both systems but has different content: The file is highlighted in red when viewing both the current system and the backup. The context menu will provide an option to backup or restore the file and to either delete the file or the file backup (whichever content is being viewed).
+
+If differences were found in either the **Selected Game Filter Variables** or the **Selected Game Custom Filters** panels, then the option to update files with differences is removed from the **Current Game Content** panel. This is because the values of filter variables and custom filters influences the file content displayed in the **Current Game Content** panel. As a result, these differences must be fixed first.
+
+In the case where it is content in the **VPReg.stg** file corresponding to the selected game that differs, the context menu options will appear on the **VPReg.stg** file itself rather than individual content.
+
+The image below shows a case where the games POV file has differences between the backup and the system and the backup content is being viewed.
+![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/c9fd550d-43de-4bf2-91bc-6d3140600240)
