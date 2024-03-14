@@ -23,6 +23,8 @@ VPX specific
 * Future Pinball specific
   * Game libraries - (via custom filters)
 ** NOTE: Additional filter rules can be setup by users to include additional content not met by the default rules
+
+
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/08faad12-affc-40ab-a134-c60d683fb617)
 
 
