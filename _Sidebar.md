@@ -35,7 +35,7 @@
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content#-overview)
 * [Quick View Status Strip](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content#-quick-view-status-strip)
 * [Tree View](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content#-tree-view)
-## [Selected Game Details Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Details)
+## [Selected Game Pinup Details Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Details)
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Details#-overview)
 ## [Selected Game Pinup Media Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media)
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media#-overview)
