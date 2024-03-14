@@ -46,7 +46,6 @@ This value corresponds to the value **Backup Path** described in the **Settings 
 This value corresponds to the value **Export Path** described in the **Settings Menu** section above.
 * _**Emulators**_<br/>
 The emulators block contains a list of all supported emulators identified by the name of the emulator - as it is stored within the **Emulator Setup** page of the **Pinup Popper Setup** application shown [here](https://www.nailbuster.com/wikipinup/doku.php?id=getting_started).
-
 While each emulator block only contains the emulator name by default, the blocks are designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
 * _**Pinup**_<br/>
 The Pinup block, is provided to explicitly define the location of the **Pinup System** application. Like each emulator block, the Pinup block is designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
