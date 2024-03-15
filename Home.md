@@ -1,7 +1,7 @@
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20"/> What is Virtual Pinball Backup Manager</span>
 
-Virtual Pinball Backup Manager (**VPBM**) is designed to manage backups of individual Virtual Pinball games within a Pinup System/Baller Installer installation.
+<sub>Virtual Pinball Backup Manager (**VPBM**) is designed to manage backups of individual Virtual Pinball games within a Pinup System/Baller Installer installation.</sub>
 
 **VPBM** currently supports Visual Pinball (VPX) and Future Pinball emulators.
 **VPBM** supports backup and restore of a wide range of game related content, including:
