@@ -1,8 +1,8 @@
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Settings Overview
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Settings Overview
 Settings are used to control finer details of how **VPBM** will operate. There are multiple ways of modifying settings targeting different experience levels.<br/>
 Most users will be able to do all that they need using the **File->Settings menu** which provides an integrated GUI to set the majority of application settings. This option is also the only way to add an **Export Host Identifier** to allow backups to be encoded for export to an alternate host. All backups are encoded to be only readable on the machine they were created on - but it is possibly to export these backups to be readable on another machine, using this setting.<br/>
 More experienced users have the ability to edit the configuration file directly using a text editor, while more advanced users are able to configure additional advanced filters to control the file matches assigned to each game. 
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Settings Menu
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Settings Menu
 The **Settings** menu option found in the **File** menu provides a easy to use method for changing basic application settings.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/settingsForm.jpg" width="484" alt="Settings form"/>
@@ -29,7 +29,7 @@ Provides the ability to alter the level of log detail produced. There are 6 leve
 * _**Log Rotation Size (Mb)**_<br/>
 All log files are rotated daily. This value allows users to rotate logs based on the size of the log, such that when logs reach the specified size, the active log file is stored and a new log file initiated. A value of 0 indicates that no size based rotation will take place. Any other value indicates the size (in Mb) at which the log will be rotated. A maximum value of 200 is allowed.
 
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Editing Settings File Manually
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Editing Settings File Manually
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/defaultConfig.jpg" width="240" alt="settings JSON">
 
@@ -52,7 +52,7 @@ This value corresponds to the value **Logging Level** described in the **Setting
 * _**LogRotationSizeMb**_<br/>
 This value corresponds to the value **Log Rotation Size (Mb)** described in the **Settings** Menu section above.
 
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Advanced Settings
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Advanced Settings
 Advanced settings are only intended to be updated by users with an advanced knowledge of **VPBM** configuration and allow a mechanism to add new global filtering rules for emulators.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/fullConfig.jpg" width="240" alt="settings JSON">
@@ -84,7 +84,7 @@ The filters in the example image identify the key fields that are populated for 
 * **ShowState**: This field is optional, but if added, the text in it is used to add an additional quick reference panel to the top of the [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content) panel.
 * **Mandatory**: Not shown in the example is a final field, which if added needs to be set to either **true** or **false** to highlight whether the file is required by the game. If using this field, then **ShowState** must also be set. Mandatory games show up red in the quick reference panel to the top of the [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content) panel.
 
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Inbuilt Filters
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Inbuilt Filters
 The following built-in filters exist by default for **VPBM**.
 ### **Visual Pinball X**
 * **Path**=_Tables, **Filters**=[GAMENAME].vpx
