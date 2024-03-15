@@ -1,5 +1,13 @@
 
-Note this change log takes effect from version 1.3 when VPBM became publicly available.
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Version 2.1
+* Added functionalitry to allow backup/restore/delete of individual content from backups and system.
+ Fixed bug preventing backup of very large games.
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Version 2.0
+* Complete refactor of VPBM GUI to better support display scales and support future growth of tool.
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Version 1.15
+* Fixed bug where VPBM enforced string constraints on database columns not strictly enforced by Pinups underlying database.
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Version 1.14
+* Fixed bug where certain PUP database strings that exceed the database set limits could not be read into VPBM.
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Version 1.13
 * Added support for backup/restore of B2STableSettings.xml entries.
 * Fixed bug identifying if VPX tables have 'user text' or VPReg.stg content.
