@@ -1,4 +1,4 @@
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Refresh Menu Option
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Refresh Menu Option
 The **Refresh** menu option performs a full refresh of all data stored within the **VPBM** effectively providing the same effect as re-starting the application.
 
 The **Refresh** menu option will not generally be required to be called but is of use if underlying game files or database settings may have been changed external to **VPBM** while the application is running. An example of this would be the case where Pinup was used to import new games and media without having restarted **VPBM**.
@@ -13,8 +13,8 @@ For emulators that use the registry to store information - for instance VPX, che
 * _**Game Backups**_ <br/>
 The **VPBM** backup folder structures are scanned for game backups. Backups will either match to installed games, and hence show up in the main game list, or not match live games, in which case the **Import** menu contains a **Restore From Backup** option allowing the game to be re-installed should the user wish to.
 
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Settings Menu Option
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Settings Menu Option
 The **Settings** menu option launches a dialog allowing users to adjust common **VPBM** settings. Refer to the **Settings Menu** section within [Application Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings). Updating settings results in the application restarting to allow setting updates to be reflected.
 
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Exit Menu Option
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Exit Menu Option
 The **Exit** menu option is used to terminate the application. Users can alternatively close the application with the **X** button in the top right corner.
