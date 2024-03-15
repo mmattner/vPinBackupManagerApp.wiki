@@ -9,7 +9,7 @@ Virtual Pinball Backup Manager (**VPBM**) is designed to manage backups of indiv
   * Pinup database settings
   * Pinup media files
   * Pup Packs
-VPX specific
+* VPX specific
   * B2S (backglass) files
   * B2S settings
   * POV (point-of-view) files
