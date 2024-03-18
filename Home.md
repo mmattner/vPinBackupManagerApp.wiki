@@ -79,7 +79,7 @@ If the user clicks No, they are prevented a dialog containing the steps to perfo
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/manualApplicationUpdateSteps.jpg" width="547" alt="update manual steps"/>
 
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Bug Tracking & Feature Requests
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Bug Tracking & Feature Requests
 Users can report bugs or make feature requests on Github using the following [link](https://github.com/mmattner/vPinBackupManagerApp/issues/new).
 # <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Integrations
 ## VPin Studio
