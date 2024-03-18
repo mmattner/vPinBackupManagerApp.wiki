@@ -1,6 +1,8 @@
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Overview
 This panel displays all games that are installed in the Pup database in a sortable table.
 
-# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Overview
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/InstalledGames.gif" width="360" alt="Installed Games"/>
+
 Entries within this list are colour coded to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
 
 Selected rows will be highlighted in a highlight colour, this will be described in more details along with colour coding rules below. 
