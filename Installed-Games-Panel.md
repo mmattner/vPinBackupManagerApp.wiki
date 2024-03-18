@@ -53,6 +53,7 @@ There are two filters available:
 The headings in the game list allow rows to be sorted. Clicking on the headers will adjust row sorting.
 
 Sorting can be performed on both the Emulator and Name columns in either an ascending or descending order. An arrow identifies the sort order being used.
+
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/sortingGames.gif" width="360" alt="Sorting Games">
 
 
