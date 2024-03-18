@@ -46,3 +46,29 @@ There are two filters available:
 1. **Emulator**: allows users to limit displayed games based on the emulator that game is using.
 2. **Game Status**: allows users to limit displayed games based on the games relationship to its backup.
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/filteringGames.gif" width="360" alt="Filtering Games">
+
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Sorting Games
+The headings in the game list allow rows to be sorted. Clicking on the headers will adjust row sorting.
+
+Sorting can be performed on both the Emulator and Name columns in either an ascending or descending order. An arrow identifies the sort order being used.
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/sortingGames.gif" width="360" alt="Sorting Games">
+
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Games Table Control Buttons
+Six buttons across the top of the Installed Games panel provide the key operations that are perfomed within VPBM. With the exception of "Import Backups" operations are performed on all selected games and described below:
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/InstalledGamesButtons.jpg" width="360" alt="Installed Games Buttons">
+**Backup Games**
+Pressing this button triggers processing to loop through all selected games and generate new backup files for them (if required), these backup files will be stored within the configured backup directory within a subdirectory based on the games emulator. Backup files contain a full set of fields and metadata used to restore the game when required, this content includes:
+1. All emulator specific game file content, such as (for VPX) rom files, backglass and POV files, and (for Future Pinball) BAM config files. These files will vary by emulator.
+2. Pinup Pup Packs - for games with pup packs.
+3. Pinup Player Media - for display within Pinup Popper.
+4. A game manifest file (**manifest.json**) which identifies and characterises every file within the backup file.
+5. A game details file (**gameDetails.json**) which stores every piece of game information found in the Pinup database Games table for the game.
+6. A registry settings file (**registrySettings.json**) which stores and game specific emulator registry settings.
+7. A custom file paths file (**customFilePaths.json**) which stores filter information to locate and additional 'game specific' emualtor files to be stored.
+
+**Restore Games**
+Pressing this button triggers processing to loop through all selected games and restoring them to a state consistant with the backup file (if required).
+This action effectively performs the reverse of the **Backup Games** button.
+All game and pinup files are restored, additionally the Pinup database is updated to match the stored content and and registry settings defined for the game are also updated.
