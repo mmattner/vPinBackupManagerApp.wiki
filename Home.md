@@ -90,4 +90,4 @@ Users can report bugs or make feature requests on Github using the following [li
 
 VPin Studio documentation can be found [here](https://github.com/syd711/vpin-studio/wiki).
 
-VPin Studio can be downloaded [here](https://github.com/mmattner/vPinBackupManagerApp/releases).
+VPin Studio can be downloaded [here](https://github.com/syd711/vpin-studio/releases).
