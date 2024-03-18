@@ -13,6 +13,8 @@ In the screenshot shown, the first three rows are selected.
 
 Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-games-list-control-buttons) if you want to jump straight into using the tool.
 
+
+***
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Viewing Backup Differences
 Hovering over a game marked as not matching the backup (first column marker shown in red) will provide a tooltip identifying all the differences between the backup file and the files currently installed. This allows the user to better understand the inconsistency and determine how to resolve it.
 
@@ -23,6 +25,7 @@ In the example below, the game <strong>007 Goldeneye (Sega 1996) VPinWorkshop 1.
 Changes shown in the tooltip are broken into the following categories:
 
 **Selected Game Filter Variables**
+
 Custom filter variable (overrides) created by the user differ between the live system and backup. Management of the selected games filter variables are discussed in [Selected Game Filter Variables](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameFilterVariables.html).
 
 **Selected Game Custom Path Filters**
