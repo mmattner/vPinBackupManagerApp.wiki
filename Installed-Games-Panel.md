@@ -37,3 +37,12 @@ Changes shown in the tooltip are broken into the following categories:
 The tooltip will describe the nature of the differences between the live system and backup for each difference.
 
 The [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameContent.html) and [Selected Game Details](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameDetails.html) panels can be used to investigate further the differences identified for the selected game.
+
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Filtering Games
+The Filter by Emulator combo box allows users to filter the games displayed in the game details table.
+
+There are two filters available:
+1. **Emulator**: allows users to limit displayed games based on the emulator that game is using.
+2. **Game Status**: allows users to limit displayed games based on the games relationship to its backup.
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/filteringGames.gif" width="360" alt="Filtering Games">
