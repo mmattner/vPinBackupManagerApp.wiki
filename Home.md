@@ -44,7 +44,6 @@ Integrated help is provided, with the various menus and application panels makin
 ## Help Quick Links
 * [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings)
 * [File Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/File-Menu)
-* [Import / Restore Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Import-Restore-Menu)
 * [Help Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Help-Menu)
 * [Installed Games Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel)
 * [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control)
