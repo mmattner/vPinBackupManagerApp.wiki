@@ -54,7 +54,6 @@ Integrated help is provided, with the various menus and application panels makin
 * [Filter Variables Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Filter-Variables-Panel)
 * [Custom File Filters Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Custom-File-Filters-Panel)
 * [Restore Game Backups Form](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form)
-* [Import New Games Form](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-New-Games-Form)
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Command Line Mode
 VPBM provides built in command line support of all major functions. This allows VPBM to be used by tools such as [VPin Studio](https://github.com/syd711/vpin-studio/wiki).
