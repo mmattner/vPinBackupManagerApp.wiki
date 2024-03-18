@@ -50,6 +50,3 @@
 * [Managing Custom File Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Custom-File-Filters-Panel#-managing-custom-file-filters)
 * [Making Custom File Filters Global](https://github.com/mmattner/vPinBackupManagerApp/wiki/Custom-File-Filters-Panel#-making-custom-file-filters-global)
 * [Path Variables](https://github.com/mmattner/vPinBackupManagerApp/wiki/Custom-File-Filters-Panel#-path-variables)
-## [Restore Game Backups Form](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form)
-* [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form#-overview)
-* [How to Restore Deleted Game Backups](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form#-how-to-restore-deleted-game-backups)
