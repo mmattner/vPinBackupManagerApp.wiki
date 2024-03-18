@@ -50,8 +50,8 @@ Integrated help is provided, with the various menus and application panels makin
 * [Selected Game Content Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content)
 * [Selected Game Pinup Details Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Details)
 * [Selected Game Pinup Media Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Media)
-* [Filter Variables Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Filter-Variables-Panel)
-* [Custom File Filters Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Custom-File-Filters-Panel)
+* [Selected Game Filter Variables Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Filter-Variables-Panel)
+* [Seelcted Game Custom File Filters Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Custom-File-Filters-Panel)
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Command Line Mode
 VPBM provides built in command line support of all major functions. This allows VPBM to be used by tools such as [VPin Studio](https://github.com/syd711/vpin-studio/wiki).
