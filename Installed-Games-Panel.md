@@ -11,7 +11,7 @@ In the screenshot shown, the first three rows are selected.
 * The second row is a game that has been backed up and the backup matches the game on disk - shown with a green first column marker.
 * The third row is a game that has not been backed up - shown with a white first column marker.
 
-Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-games-list-control-buttons) if you want to jump straight into using the tool.
+Jump straight to [Installed Games Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-Installed-Games-Control-Buttons) if you want to jump straight into using the tool.
 
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Viewing Backup Differences
