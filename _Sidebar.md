@@ -53,7 +53,3 @@
 ## [Restore Game Backups Form](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form)
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form#-overview)
 * [How to Restore Deleted Game Backups](https://github.com/mmattner/vPinBackupManagerApp/wiki/Restore-Game-Backups-Form#-how-to-restore-deleted-game-backups)
-## [Import New Games Form](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-New-Games-Form)
-* [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-New-Games-Form#-overview)
-* [How to Import New Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-New-Games-Form#-how-to-import-new-games)
-* [What Happens During an Import](https://github.com/mmattner/vPinBackupManagerApp/wiki/Import-New-Games-Form#-what-happens-during-an-import)
