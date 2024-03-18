@@ -104,3 +104,4 @@ Alternatively, games can be imported by using the following process:
 1. Use the Windows File Explorer to locate the backup file(s) to import and select them.
 2. Drag the files onto the VPBMs Installed Games Table (as highlighted in red below) and drop them to trigger the import.
 
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmDropFiles.jpg"  width="840" alt="Drop Files">
