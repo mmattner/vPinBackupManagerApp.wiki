@@ -4,9 +4,12 @@ This panel displays all games that are installed in the Pup database in a sortab
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGames.jpg" width="360" alt="Installed Games"/>
 
 
-Entries within this list are colour coded to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
+Entries within this table have a colour coded first column marker used to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
 
-Selected rows will be highlighted in a highlight colour, this will be described in more details along with colour coding rules below. 
+In the screenshot shown, the first three rows are selected.
+* The first row is a game that has been backed up but the backup does not match the game on disk - shown with a red first column marker.
+* The second row is a game that has been backed up and the backup matches the game on disk - shown with a green first column marker.
+* The third row is a game that has not been backed up - shown with a white first column marker.
 
 Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-games-list-control-buttons) if you want to jump straight into using the tool.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/aa45884c-12ae-4d2d-8ad1-0a9defd3c9c2)
