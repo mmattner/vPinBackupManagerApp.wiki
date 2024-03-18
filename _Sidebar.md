@@ -25,6 +25,7 @@
 * [Filtering Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-filtering-games)
 * [Sorting Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-sorting-games)
 * [Installed Games Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-installed-games-control-buttons)
+* [Installed Games Context Menu](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-installed-games-context-menu)
 * [Progress Reporting](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-progress-reporting)
 ## [Installed Games Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Control-Panel)
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control#-overview)
