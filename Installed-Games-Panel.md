@@ -71,6 +71,36 @@ Pressing this button triggers processing to loop through all selected games and 
 7. A custom file paths file (**customFilePaths.json**) which stores filter information to locate and additional 'game specific' emualtor files to be stored.
 
 **Restore Games**
+
 Pressing this button triggers processing to loop through all selected games and restoring them to a state consistant with the backup file (if required).
 This action effectively performs the reverse of the **Backup Games** button.
 All game and pinup files are restored, additionally the Pinup database is updated to match the stored content and and registry settings defined for the game are also updated.
+
+**Delete Games**
+
+Pressing this button deletes the game content, removing the game entirely from the current system for all selected games.
+Any backup files are NOT deleted meaning that they can be re-imported by using the **Import Backups** button, or by dragging a backed up file from the Windows file explorer onto the Games Table. A warning dialog is provided to ensure that users confirm the delete action is required.
+
+**Delete Backups**
+
+Pressing this button deletes all selected game backups, however game content is left as is.
+
+**Export Backups**
+
+This button is only enabled if two pre-conditions are met:
+1. An **Export Path** value has been configured in settings to specify where exported backups should be placed.
+2. An **Export Host Identifier** value has been configured in settings to specify which host to generate exported backups for.
+If clicked, existing backups for all selected games will be processed, with new copies made encoded for export to the intended **Export Host Identifier**.
+Once generated, these exports can be copied onto media and transferred to the export host.
+
+**Import Backups**
+
+Pressing this button results in a file dialog being opened allowing games to be imported into the system. The process used to improt games is:
+1. Click the Import Backups button.
+2. In the resulting Import VPBM Backups dialog, select one or more backups to restore.
+3. Press the Open button to trigger the import.
+
+Alternatively, games can be imported by using the following process:
+1. Use the Windows File Explorer to locate the backup file(s) to import and select them.
+2. Drag the files onto the VPBMs Installed Games Table (as highlighted in red below) and drop them to trigger the import.
+
