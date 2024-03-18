@@ -27,21 +27,13 @@ Changes shown in the tooltip are broken into the following categories:
 
 Custom filter variable (overrides) created by the user differ between the live system and backup. Management of the selected games filter variables are discussed in [Selected Game Filter Variables](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameFilterVariables.html).
 
-**Selected Game Custom Path Filters**
+**Selected Game Custom Path Filters**: Custom path filters created by the user differ between the live system and backup. Management of the selected games custom filters is discussed in [Selected Game Custom Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameCustomFilters.html).
 
-Custom path filters created by the user differ between the live system and backup. Management of the selected games custom filters is discussed in [Selected Game Custom Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameCustomFilters.html).
+**Selected Game Content**: Game content such as game files or game related entries in merged files (such as B2STableSettings.xml) differ between the live system and backup.
 
-**Selected Game Content**
+**Selected Game Pinup Details**: Pinup database values for the game differ between the live system and backup.
 
-Game content such as game files or game related entries in merged files (such as B2STableSettings.xml) differ between the live system and backup.
-
-**Selected Game Pinup Details**
-
-Pinup database values for the game differ between the live system and backup.
-
-**Selected Game Registry Content**
-
-Game specific registry settings differ between the live system and backup.
+**Selected Game Registry Content**: Game specific registry settings differ between the live system and backup.
 
 
 The tooltip will describe the nature of the differences between the live system and backup for each difference.
