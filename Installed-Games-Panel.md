@@ -17,4 +17,4 @@ Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBa
 Hovering over a game marked as not matching the backup (first column marker shown in red) will provide a tooltip identifying all the differences between the backup file and the files currently installed. This allows the user to better understand the inconsistency and determine how to resolve it.
 
 In the example below, the game <strong>007 Goldeneye (Sega 1996) VPinWorkshop 1.0 Mod VR</strong> is being hovered over (screen capture does not show the pointer icon) and shows that the POV file has differences and that several Pinup Database entries differ also.
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/GameDifferencesTooltip.jpg" width="360" alt="Game Difference Tooltip"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/gameDifferencesTooltip.jpg" width="360" alt="Game Difference Tooltip"/>
