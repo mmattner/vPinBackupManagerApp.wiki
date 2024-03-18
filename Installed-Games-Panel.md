@@ -55,7 +55,7 @@ Sorting can be performed on both the Emulator and Name columns in either an asce
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/sortingGames.gif" width="360" alt="Sorting Games">
 
 
-# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Games Table Control Buttons
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Installed Games Control Buttons
 Six buttons across the top of the Installed Games panel provide the key operations that are perfomed within VPBM. With the exception of "Import Backups" operations are performed on all selected games and described below:
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesButtons.jpg" width="360" alt="Installed Games Buttons">
 
