@@ -57,8 +57,10 @@ Sorting can be performed on both the Emulator and Name columns in either an asce
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Games Table Control Buttons
 Six buttons across the top of the Installed Games panel provide the key operations that are perfomed within VPBM. With the exception of "Import Backups" operations are performed on all selected games and described below:
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/InstalledGamesButtons.jpg" width="360" alt="Installed Games Buttons">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesButtons.jpg" width="360" alt="Installed Games Buttons">
+
 **Backup Games**
+
 Pressing this button triggers processing to loop through all selected games and generate new backup files for them (if required), these backup files will be stored within the configured backup directory within a subdirectory based on the games emulator. Backup files contain a full set of fields and metadata used to restore the game when required, this content includes:
 1. All emulator specific game file content, such as (for VPX) rom files, backglass and POV files, and (for Future Pinball) BAM config files. These files will vary by emulator.
 2. Pinup Pup Packs - for games with pup packs.
