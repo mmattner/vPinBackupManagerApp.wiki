@@ -14,7 +14,6 @@ In the screenshot shown, the first three rows are selected.
 Jump straight to [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-games-list-control-buttons) if you want to jump straight into using the tool.
 
 
-***
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Viewing Backup Differences
 Hovering over a game marked as not matching the backup (first column marker shown in red) will provide a tooltip identifying all the differences between the backup file and the files currently installed. This allows the user to better understand the inconsistency and determine how to resolve it.
 
