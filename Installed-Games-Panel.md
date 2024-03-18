@@ -105,3 +105,17 @@ Alternatively, games can be imported by using the following process:
 2. Drag the files onto the VPBMs Installed Games Table (as highlighted in red below) and drop them to trigger the import.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmDropFiles.jpg"  width="840" alt="Drop Files">
+
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Installed Games Context Menu
+The operations provides by the **Games Table Control Buttons** section above are also available via a right mouse button context menu within the **Games Table**.
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/InstalledGamesContextMenu.jpg" width="360" alt="Context Menu">
+
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Progress Reporting
+
+Processing triggered by these buttons can take some time, as such a progress bar is displayed across the bottom of the application while operations are occuring as shown below.
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/progressBar.gif"  width="360" alt="Progress Bar" />
+
