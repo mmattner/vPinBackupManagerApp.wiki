@@ -1,6 +1,6 @@
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Version 2.1
-* Added functionalitry to allow backup/restore/delete of individual content from backups and system.
+* Added functionality to allow backup/restore/delete of individual content from backups and system.
 * Fixed bug preventing backup of very large games.
 * Documentation uplift.
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Version 2.0
