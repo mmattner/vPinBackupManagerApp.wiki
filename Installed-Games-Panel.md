@@ -43,3 +43,7 @@ Pinup database values for the game differ between the live system and backup.
 
 Game specific registry settings differ between the live system and backup.
 
+
+The tooltip will describe the nature of the differences between the live system and backup for each difference.
+
+The [Selected Game Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameContent.html) and [Selected Game Details](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameDetails.html) panels can be used to investigate further the differences identified for the selected game.
