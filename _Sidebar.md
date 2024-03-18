@@ -23,8 +23,6 @@
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-overview)
 * [Viewing Backup Differences](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-viewing-backup-differences)
 * [Filtering Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-filtering-games)
-* [Restoring Deleted Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-restoring-deleted-games)
-* [Importing New Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-importing-new-games)
 * [Sorting Games](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-sorting-games)
 * [Games List Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-games-list-control-buttons)
 * [Progress Reporting](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-progress-reporting)
