@@ -37,7 +37,7 @@ Changes shown in the tooltip are broken into the following categories:
 
 The tooltip will describe the nature of the differences between the live system and backup for each difference.
 
-The [Selected Game Content Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content) and [Selected Game Pinup Details Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/selected-game-pinup-details) panels can be used to investigate further the differences identified for the selected game.
+The [Selected Game Content Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Content-Panel) and [Selected Game Pinup Details Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Pinup-Details-Panel) panels can be used to investigate further the differences identified for the selected game.
 
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Filtering Games
