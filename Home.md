@@ -70,7 +70,7 @@ Once installed a self updater will check for available updates upon startup and 
 
 Clicking on the red text in the status bar will trigger a dialog confirming you wish to proceed with the update and provide two methods of performing the update - automatic and manual.
 * An automatic update requires a single button click, but could present issues if Antivirus or Windows Defender block the update zip being downloaded from https://github.com/mmattner/vPinBackupManagerApp/releases/latest.
-* A manual update provides the user a set of steps to manually download the update pack and manually check it before performing the update with a supplied install script. To assist with this process the link to https://github.com/mmattner/vPinBackupManagerApp/releases/latest is copied into the clipboard for the user to paste into their browser of choice.
+* A manual update provides the user a set of steps to manually download the update pack and manually check it before performing the update with a supplied install script. To assist with this process the above link is copied into the clipboard for the user to paste into their browser of choice.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationUpdateConfirmation.jpg" width="364" alt="update confirmation"/>
 
