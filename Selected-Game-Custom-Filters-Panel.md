@@ -24,9 +24,9 @@ Both **Path** and **Filter** values may make use of VPBM path variables, describ
 
 In the example image the calculated values are **007 Goldeneye (Sega 1996) VPinWorkshop 1.0 MOD VR** for **[GAMENAME]** and gldneye for **[GAMECODE]**. The **[GAMECODE]** value is used in the second example filter to look for a directory inside the **VPinMAME\artwork** directory matching the **[GAMECODE]** value so would look for files or directories called **gldneye**.
 
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Managing Custom File Filters
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Managing Custom Filters
 Three buttons are provided to allow users to **Create** new, **Update** or **Delete** existing custom filters. These buttons will become available when they are valid to use.
 
 Once defined custom file filters will be considered along with the default file filters for the games emulator and influence which files are considered part of the game.
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Making Custom File Filters Global
+# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Making Custom Filters Global
 Should it be determined that a custom filter should be applied to all games for the current emulator, then the filter should be added globally via the VPBM configuration file, as described in [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings).
