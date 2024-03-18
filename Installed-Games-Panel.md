@@ -18,3 +18,16 @@ Hovering over a game marked as not matching the backup (first column marker show
 
 In the example below, the game <strong>007 Goldeneye (Sega 1996) VPinWorkshop 1.0 Mod VR</strong> is being hovered over (screen capture does not show the pointer icon) and shows that the POV file has differences and that several Pinup Database entries differ also.
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/gameDifferencesTooltip.jpg" width="360" alt="Game Difference Tooltip"/>
+
+
+Changes shown in the tooltip are broken into the following categories:
+**Selected Game Filter Variables**
+Custom filter variable (overrides) created by the user differ between the live system and backup. Management of the selected games filter variables are discussed in [Selected Game Filter Variables](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameFilterVariables.html).
+**Selected Game Custom Path Filters**
+Custom path filters created by the user differ between the live system and backup. Management of the selected games custom filters is discussed in [Selected Game Custom Filters](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel/selectedGameCustomFilters.html).
+**Selected Game Content**
+Game content such as game files or game related entries in merged files (such as B2STableSettings.xml) differ between the live system and backup.
+**Selected Game Pinup Details**
+Pinup database values for the game differ between the live system and backup.
+**Selected Game Registry Content**
+Game specific registry settings differ between the live system and backup.
