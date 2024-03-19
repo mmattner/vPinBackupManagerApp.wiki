@@ -57,4 +57,5 @@ If differences were found in either the **Selected Game Filter Variables** or th
 In the case where it is content in the **VPReg.stg** file corresponding to the selected game that differs, the context menu options will appear on the **VPReg.stg** file itself rather than individual content.
 
 The image below shows a case where the games POV file has differences between the backup and the system and the backup content is being viewed.
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/c9fd550d-43de-4bf2-91bc-6d3140600240)
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/updateGameContent.jpg" width="238" alt="Update Selected Game Content">
