@@ -41,12 +41,29 @@ This filter captures cases where VPX tables load custom text files and parse val
 While this variable is not expected to be used for custom filters as the default filter already consider it, however it is possible that multiple custom user text files could be used, in which case custom filters may be required.
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Overriding Filter Variables
-Functionality is provided to allow users to modify the value used for several variables. This would usually be done to correct parsing errors or populate values that couldnt be extracted.
+Variables that can be overridden have a checkbox available to mark them as being overridden. When initially enabling an override, the value used for the override matches the current extracted value. Users are then able to modify the value in the text field.
 
-Variables that can be overidden have a checkbox available to mark them as being overidden. When initially enabling an override, the value used for the override matches the current extracted value. USers are then able to modify the value in the text field.
+Color coding is used to highlight missing expected values (red) and values that need to be committed (yellow) by pressing the **Update** button.
 
-Color coding is used to highlight missing expected values (red) and values that need to be commited (yellow) by pressing the **Update** button.
+Color coding is used to highlight missing expected values (red) and values that need to be committed (yellow) by pressing the **Update** button.
 
-Color coding is used to highlight missing expected values (red) and values that need to be commited (yellow) by pressing the **Update** button.
+Changes applied to filter variables are immediately reflected in other panels.
 
-In the provided screenshot, the value for **[GAMECODE]** is being overidden but the value is yet to be committed.
+The following example shows an override being applied to the **[GAMECODE]** variable initially which results in files previously matched to the **[GAMECODE]** value no longer being matched to the game. This is reflected in both the **Installed Games** panel which shows the game no longer matches the backup and provides a tooltip highlighting the differences, and in the **Selected Game Content** panel which shows the files are no longer matched to the game.
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/modifyingFilterVariables.gif" width="958" alt="Overriding Selected Game Filter Variables">
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Backup and Restore of Filter Variables
+When filter variables are found to contain differences between the system and the backup, it is possible to perform a backup or restore of just the filter variables configuration - saving the need to perform another full game backup or restore.
+
+When differences have been detected, the **Selected Game Filter Variables** panel border and the individual **Variable Name/Code** names of any variables with differences are highlighted in an error colour. The examples below shows the case where the **[USERTXT]** variable is out of synch.
+
+Depending on whether the current or backup filter variables are being displayed, a **Backup Values** or **Restore Values** button is provided in the top right corner of the panel to allow the selected games filter variables to be backed up or restored - as seen in the images below.
+
+Pressing **Backup Values** or **Restore Values** button will backup or restore the selected games filter variables.
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameFilterVariablesDiff.gif" width="576" alt="Selected Game Filter Variable Diffs">
+
+Custom filter variables must be in synch prior to performing any individual file backups or restores in the **Selected Game Content** panel.
+
+
