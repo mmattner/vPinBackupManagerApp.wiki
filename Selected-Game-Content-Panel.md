@@ -1,5 +1,9 @@
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20"/> Overview
-The **Selected Game Content** panel provides a read only view of game files and related content that make up a game and its settings. This content includes:
+The **Selected Game Content** panel provides view of game files and related content that make up a game and its settings.
+
+The displayed information allows users to see what values have been found (when viewing current game content) or what values have been stored in the backup file (when viewing backup game content).
+
+This content includes:
 
 1. All emulator defined game files, as dictated by configured gamer filters. Examples includes game/table files, as well as B2S and POV files, VPinMAME ROM, and alt colour/sound files or BAM game config files.
 2. Any Pup Pack content for the game from within the Pinup System PupVideo directory.
@@ -8,16 +12,13 @@ The **Selected Game Content** panel provides a read only view of game files and 
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameContent.gif" width="236" alt="Selected Game Content">
 
-As mentioned above, this information is read only and allows users to see what values have been found (when viewing current game content) or what values have been stored in the backup file (when viewing backup game content).
-
-The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) panel.
-
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/SelectedGameContent.gif" width="236" alt="Selected Game Content">
+The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control-Panel) panel.
 
 1. If **Disk** is selected, the displayed content is taken from the currently active Pinup Popper database.
 2. If **Backup** is selected, the displayed content is taken from the currently games backup file.
 
 There are two components that make up this panel, these are listed here and described in further detail below.
+
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20"/> Quick View Status Strip
 The Quick View Status Strip is shown as a strip of traffic light coloured rectangles across the top of the **Selected Game Content** panel.
 
