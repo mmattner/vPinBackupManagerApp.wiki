@@ -1,4 +1,4 @@
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Overview
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20"/> Overview
 The **Selected Game Content** panel provides a read only view of game files and related content that make up a game and its settings. This content includes:
 
 1. All emulator defined game files, as dictated by configured gamer filters. Examples includes game/table files, as well as B2S and POV files, VPinMAME ROM, and alt colour/sound files or BAM game config files.
@@ -10,13 +10,13 @@ As mentioned above, this information is read only and allows users to see what v
 
 The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) panel.
 
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/SelectedGameContent.gif" width="236" alt="Selected Game Content">
+
 1. If **Disk** is selected, the displayed content is taken from the currently active Pinup Popper database.
 2. If **Backup** is selected, the displayed content is taken from the currently games backup file.
 
-![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/8dd482f3-d91e-4f21-98fd-48e7f789e6ac)
-
 There are two components that make up this panel, these are listed here and described in further detail below.
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Quick View Status Strip
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20"/> Quick View Status Strip
 The Quick View Status Strip is shown as a strip of traffic light coloured rectangles across the top of the **Selected Game Content** panel.
 
 This status strip provides a very quick to view indication of the presence or not of key game files. The makeup of the status panels shown in this strip will vary by emulator and is driven by emulator configuration. The colour of each status panel in the strip provides an indication of the game files status, the colours are:
@@ -28,7 +28,7 @@ This status strip provides a very quick to view indication of the presence or no
 Hovering the mouse over a status panel will provide a description of the file it represents, and for files that were found, will provide the file name for quick reference.
 
 For files that were found a single click will expand the tree view below to navigate to the file that has been clicked on.
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Tree View
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20"/> Tree View
 
 The Tree View is the large "Windows Explorer" like control that dominates the **Selected Game Content** panel.
 
@@ -41,7 +41,7 @@ The tree view provides a complete tree-view representation of all content found 
 Expanding the tree and navigating to a file item will show the full path to the file on either the file system (when **Current** is selected in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) panel) or within the backup file. Double clicking on a file entry will attempt to open the file using the default Windows application associated with the file.
 
 Contents of the registry node (if present) provides a quick way of viewing current registry settings for the game.
-# <img src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/a160ecf5-40f2-435f-984f-3d713716f3cf" width="20" /> Update of Game Content
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20"/> Update of Game Content
 The **Selected Game Content** panel will highlight when there are differences identified between the system and backup by highlighting the panels border in an error color. Additionally the files for which differences exist will use colour coding to help to identify the type of difference detected. These files will also trigger right context menu options to allow the differences to be corrected. Using this context menu can save the need to perform another full game backup or restore.
 
 The differences that may occur are:
