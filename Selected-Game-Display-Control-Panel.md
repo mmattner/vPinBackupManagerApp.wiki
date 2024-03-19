@@ -3,6 +3,6 @@ The **Selected Game Display Control** panel is provided to allow users to manage
 
 The control allows the user to select whether game information is to be displayed from the Current system (currently installed game - on disk) or from the Backup. The Backup option is only made available for games that have a backup file present. By default the Current option is selected.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameDisplayControl.gif" width="474" alt="Selected Game Display Control"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameDisplayControl.gif" width="754" alt="Selected Game Display Control"/>
 
 Content in other selected game content panels is updated to reflect the change and the title of these panels changed to reflect the display source, with the text "<strong>(Backup)</strong>" added if backup content ids being displayed. Controls in these panels may be disabled when viewing backups if modification is not possible.
