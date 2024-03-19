@@ -6,7 +6,7 @@ The **Selected Game Content** panel provides a read only view of game files and 
 3. Any Pinup Popper frontend game media files found in the Pinup System POPMedia directory structure.
 4. For emulators that make use of registry settings to store game information, a set of registry values used by the game.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/SelectedGameContent.gif" width="236" alt="Selected Game Content">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameContent.gif" width="236" alt="Selected Game Content">
 
 As mentioned above, this information is read only and allows users to see what values have been found (when viewing current game content) or what values have been stored in the backup file (when viewing backup game content).
 
