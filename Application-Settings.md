@@ -5,7 +5,7 @@ More experienced users have the ability to edit the configuration file directly 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Settings Menu
 The **Settings** menu option found in the **File** menu provides a easy to use method for changing basic application settings.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/settingsForm.jpg" width="484" alt="Settings form"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationSettingsForm.jpg" width="775" alt="Application Settings form">
 
 The **Restore Defaults** button can be used to restore available settings back to the default values.
 The **Save** button can be used to save settings changes that have been made. Performing a save will restart the system so that the settings changes can take effect. The **Save** button is only enabled when there are valid changes to save. Values which have changed are shaded with a yellow background to highlight the proposed changes to the user.
@@ -31,7 +31,7 @@ All log files are rotated daily. This value allows users to rotate logs based on
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Editing Settings File Manually
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/defaultConfig.jpg" width="240" alt="settings JSON">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationSettingsDefaultConfig.jpg" width="430" alt="Application Settings Default Config">
 
 The process for manually editing settings is simple, open the file vPinBackupManager.json located in the VPBM installation directory using your preferred text editor and edit the appropriate files discussed above.<br/> 
 **WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.** <br/>
@@ -55,7 +55,7 @@ This value corresponds to the value **Log Rotation Size (Mb)** described in the 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Advanced Settings
 Advanced settings are only intended to be updated by users with an advanced knowledge of **VPBM** configuration and allow a mechanism to add new global filtering rules for emulators.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/fullConfig.jpg" width="240" alt="settings JSON">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationSettingsAdvancedConfig.jpg" width="430" alt="Application Settings Advanced Config">
 
 By default, each emulator configuration in the Emulators configuration block contains only a Name value, providing a way for **VPBM** to identify the pinball emulators that it supports, similarly the **Pinup** configuration block contains only a **PinupDir** value indicating the location of the base **Pinup System** directory.
 Advanced users can add configuration elements to these configuration blocks to alter the way the **VPBM** manages the backup/restore process. The core function performed by **VPBM** is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of **filters** defined for each emulator type and **Pinup System** which are used to identify files that match individual games.
