@@ -21,7 +21,6 @@ There are two components that make up this panel, these are listed here and desc
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20"/> Quick View Status Strip
 The Quick View Status Strip is shown as a strip of traffic light coloured rectangles across the top of the **Selected Game Content** panel.
-
 This status strip provides a very quick to view indication of the presence or not of key game files. The makeup of the status panels shown in this strip will vary by emulator and is driven by emulator configuration. The colour of each status panel in the strip provides an indication of the game files status, the colours are:
 
 1. A red status panel indicates the corresponding file is marked as mandatory and was not found. Failure to supply this file will result in the game not running or being significantly limited.
@@ -41,9 +40,10 @@ The tree view provides a complete tree-view representation of all content found 
 2. Pinup system - containing Pup Pack content and POP media files that were found
 3. Registry settings - containing details of game specific registry settings.
 
-Expanding the tree and navigating to a file item will show the full path to the file on either the file system (when **Current** is selected in the [Selected Game Display Control](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control) panel) or within the backup file. Double clicking on a file entry will attempt to open the file using the default Windows application associated with the file.
+Expanding the tree and navigating to a file item will show the full path to the file on either the file system (when **Current** is selected in the [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control-Panel)) or within the backup file. Double clicking on a file entry will attempt to open the file using the default Windows application associated with the file.
 
 Contents of the registry node (if present) provides a quick way of viewing current registry settings for the game.
+
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20"/> Update of Game Content
 The **Selected Game Content** panel will highlight when there are differences identified between the system and backup by highlighting the panels border in an error color. Additionally the files for which differences exist will use colour coding to help to identify the type of difference detected. These files will also trigger right context menu options to allow the differences to be corrected. Using this context menu can save the need to perform another full game backup or restore.
 
