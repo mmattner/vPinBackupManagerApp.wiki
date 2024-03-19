@@ -51,7 +51,7 @@ Changes applied to filter variables are immediately reflected in other panels.
 
 The following example shows an override being applied to the **[GAMECODE]** variable initially which results in files previously matched to the **[GAMECODE]** value no longer being matched to the game. This is reflected in both the **Installed Games** panel which shows the game no longer matches the backup and provides a tooltip highlighting the differences, and in the **Selected Game Content** panel which shows the files are no longer matched to the game.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/modifyingFilterVariables.gif" width="958" alt="Overriding Selected Game Filter Variables">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameFilterVariablesModification.gif" width="958" alt="Selected Game Filter Variables Modification">
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Backup and Restore of Filter Variables
 When filter variables are found to contain differences between the system and the backup, it is possible to perform a backup or restore of just the filter variables configuration - saving the need to perform another full game backup or restore.
