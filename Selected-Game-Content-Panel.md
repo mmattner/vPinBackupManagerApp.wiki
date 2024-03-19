@@ -58,4 +58,4 @@ In the case where it is content in the **VPReg.stg** file corresponding to the s
 
 The image below shows a case where the games POV file has differences between the backup and the system and the backup content is being viewed.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/updateGameContent.jpg" width="380" alt="Update Selected Game Content">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameContentContextMenu.jpg" width="380" alt="Selected Game Content Context Menu">
