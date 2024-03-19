@@ -10,7 +10,7 @@ This content includes:
 3. Any Pinup Popper frontend game media files found in the Pinup System POPMedia directory structure.
 4. For emulators that make use of registry settings to store game information, a set of registry values used by the game.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameContent.gif" width="236" alt="Selected Game Content">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameContent.gif" width="380" alt="Selected Game Content">
 
 The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control-Panel) panel.
 
@@ -58,4 +58,4 @@ In the case where it is content in the **VPReg.stg** file corresponding to the s
 
 The image below shows a case where the games POV file has differences between the backup and the system and the backup content is being viewed.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/updateGameContent.jpg" width="238" alt="Update Selected Game Content">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/updateGameContent.jpg" width="380" alt="Update Selected Game Content">
