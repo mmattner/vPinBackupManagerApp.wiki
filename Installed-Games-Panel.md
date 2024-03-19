@@ -1,7 +1,7 @@
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Overview
 This panel displays all games that are installed in the Pup database in a sortable table.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGames.jpg" width="360" alt="Installed Games"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGames.jpg" width="576" alt="Installed Games"/>
 
 
 Entries within this table have a colour coded first column marker used to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
@@ -19,7 +19,7 @@ Hovering over a game marked as not matching the backup (first column marker show
 
 In the example below, the game <strong>007 Goldeneye (Sega 1996) VPinWorkshop 1.0 Mod VR</strong> is being hovered over (screen capture does not show the pointer icon) and shows that the POV file has differences and that several Pinup Database entries differ also.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/gameDifferencesTooltip.jpg" width="360" alt="Game Difference Tooltip"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesDiffTooltip.gif" width="576" alt="Installed Games Diff Tooltip"/>
 
 
 Changes shown in the tooltip are broken into the following categories:
@@ -46,7 +46,7 @@ The Filter by Emulator combo box allows users to filter the games displayed in t
 There are two filters available:
 1. **Emulator**: allows users to limit displayed games based on the emulator that game is using.
 2. **Game Status**: allows users to limit displayed games based on the games relationship to its backup.
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/filteringGames.gif" width="360" alt="Filtering Games">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesFiltering.gif" width="576" alt="Installed Games Filtering">
 
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Sorting Games
@@ -54,13 +54,13 @@ The headings in the game list allow rows to be sorted. Clicking on the headers w
 
 Sorting can be performed on both the Emulator and Name columns in either an ascending or descending order. An arrow identifies the sort order being used.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/sortingGames.gif" width="360" alt="Sorting Games">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesSorting.gif" width="576" alt="Installed Games Sorting">
 
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Installed Games Control Buttons
 Six buttons across the top of the Installed Games panel provide the key operations that are perfomed within VPBM. With the exception of "Import Backups" operations are performed on all selected games and described below:
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesButtons.jpg" width="360" alt="Installed Games Buttons">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesButtons.jpg" width="576" alt="Installed Games Buttons">
 
 **Backup Games**
 
@@ -107,18 +107,18 @@ Alternatively, games can be imported by using the following process:
 1. Use the Windows File Explorer to locate the backup file(s) to import and select them.
 2. Drag the files onto the VPBMs Installed Games Table (as highlighted in red below) and drop them to trigger the import.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmDropFiles.jpg"  width="840" alt="Drop Files">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesDropFiles.jpg"  width="576" alt="Installed Games Drop Files">
 
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Installed Games Context Menu
 The operations provides by the **Games Table Control Buttons** section above are also available via a right mouse button context menu within the **Games Table**.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/InstalledGamesContextMenu.jpg" width="360" alt="Context Menu">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesContextMenu.gif" width="576" alt="Installed Games Context Menu">
 
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Progress Reporting
 
 Processing triggered by these buttons can take some time, as such a progress bar is displayed across the bottom of the application while operations are occuring as shown below.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/progressBar.gif"  width="360" alt="Progress Bar" />
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesProgressBar.gif"  width="576" alt="Installed Games Progress Bar" />
 
