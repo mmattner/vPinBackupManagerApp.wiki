@@ -12,7 +12,7 @@ This content includes:
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameContent.gif" width="380" alt="Selected Game Content">
 
-The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control-Panel) panel.
+The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control-Panel).
 
 1. If **Disk** is selected, the displayed content is taken from the currently active Pinup Popper database.
 2. If **Backup** is selected, the displayed content is taken from the currently games backup file.
