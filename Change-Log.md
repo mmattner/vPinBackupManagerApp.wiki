@@ -2,6 +2,7 @@
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Version 2.1
 * Added functionality to allow backup/restore/delete of individual content from backups and system.
 * Fixed bug preventing backup of very large games.
+* Added checking of backup compatibility at startup.
 * Documentation uplift.
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Version 2.0
 * Complete refactor of VPBM GUI to better support display scales and support future growth of tool.
