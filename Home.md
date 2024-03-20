@@ -75,6 +75,7 @@ Clicking on the red text in the status bar will trigger a dialog confirming you 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationUpdateConfirmation.jpg" width="364" alt="update confirmation"/>
 
 Clicking Yes launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time **VPBM** will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
+
 If the user clicks No, they are prevented a dialog containing the steps to perform a manual download (shown below). At this point they can either click OK and ignore the steps, or they can work through the steps to update the application version.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/manualApplicationUpdateSteps.jpg" width="547" alt="update manual steps"/>
@@ -86,7 +87,6 @@ Users can report bugs or make feature requests on Github using the following [li
 <img align="left" src="https://github.com/mmattner/vPinBackupManagerApp/assets/483200/d1742dff-cf4c-4d7f-a4ea-748437680d15" title="VPin Studio">
 
 **VPBM** is being used by VPin Studio to provide backup and restore functionality.
-
 
 VPin Studio documentation can be found [here](https://github.com/syd711/vpin-studio/wiki).
 
