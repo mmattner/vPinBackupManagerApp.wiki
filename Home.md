@@ -72,6 +72,9 @@ Clicking on the red text in the status bar will trigger a dialog confirming you 
 * An automatic update requires a single button click, but could present issues if Antivirus or Windows Defender block the update zip being downloaded from https://github.com/mmattner/vPinBackupManagerApp/releases/latest.
 * A manual update provides the user a set of steps to manually download the update pack and manually check it before performing the update with a supplied install script. To assist with this process the above link is copied into the clipboard for the user to paste into their browser of choice.
 
+
+
+
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationUpdateConfirmation.jpg" width="364" alt="update confirmation"/>
 
 Clicking Yes launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time **VPBM** will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
