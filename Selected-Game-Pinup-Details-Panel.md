@@ -8,7 +8,7 @@ The source of information viewed in this panel is determined by the selections m
 1. If **Disk** is selected, the displayed content is taken from the currently active Pinup Popper database.
 2. If **Backup** is selected, the displayed content is taken from the currently games backup file.
 
-Content within the Selected Game Pinup Details panel will be colored red if the content differs between the installed game and database, or green if the content is only present in the installed game or database.
+Content within the **Selected Game Pinup Details** panel will be colored red if the content differs between the installed game and database, or green if the content is only present in the installed game or database.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGamePinupDetails.jpg" width="376" alt="Selected Game Pinup Details"/>
 
