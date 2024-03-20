@@ -27,7 +27,7 @@ Virtual Pinball Backup Manager (**VPBM**) is designed to manage backups of indiv
 
 **NOTE: Additional filter rules can be setup by users to include additional content not met by the default rules**
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmFullScreen.jpg" width="840" alt="VPBM"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmFullScreen.jpg" width="900" alt="VPBM"/>
 
 The contents of a games backup can easily be viewed within the application using the tree view, while an integrated **Quick View** bar provides users a quick visual indication of the presence of critical files.
 
@@ -66,19 +66,19 @@ Once installed a self updater will check for available updates upon startup and 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Installing Updates
 **VPBM** contains built in update functionality. At startup, if connected to the internet, **VPBM** searches for any available updates. If an update is found, **VPBM** displays an indication of the update in the status bar.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationUpdate.jpg" width="361.5" alt="update"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmApplicationUpdate.jpg" width="576" alt="VPBM Application Update"/>
 
 Clicking on the red text in the status bar will trigger a dialog confirming you wish to proceed with the update and provide two methods of performing the update - automatic and manual.
 * An automatic update requires a single button click, but could present issues if Antivirus or Windows Defender block the update zip being downloaded from https://github.com/mmattner/vPinBackupManagerApp/releases/latest.
 * A manual update provides the user a set of steps to manually download the update pack and manually check it before performing the update with a supplied install script. To assist with this process the above link is copied into the clipboard for the user to paste into their browser of choice.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationUpdateConfirmation.jpg" width="364" alt="update confirmation"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmApplicationUpdateConfirmation.jpg" width="583" alt="VPBM Application Update Confirmation">
 
 Clicking Yes launches the auto updater. As per the description the updater will take several minutes to complete (depending on internet speed). During this time **VPBM** will download the appropriate update zip (as found [here](https://github.com/mmattner/vPinBackupManagerApp/releases/latest)) before shutting down, unzipping the update and restarting.
 
 If the user clicks No, they are prevented a dialog containing the steps to perform a manual download (shown below). At this point they can either click OK and ignore the steps, or they can work through the steps to update the application version.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/manualApplicationUpdateSteps.jpg" width="547" alt="update manual steps"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/vpbmApplicationUpdateManualSteps.jpg" width="875" alt="VPBM Application Update Manual Steps">
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Bug Tracking & Feature Requests
 Users can report bugs or make feature requests on Github using the following [link](https://github.com/mmattner/vPinBackupManagerApp/issues/new).
