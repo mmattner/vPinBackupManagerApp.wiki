@@ -58,7 +58,7 @@ When filter variables are found to contain differences between the system and th
 
 When differences have been detected, the **Selected Game Filter Variables** panel border and the individual **Variable Name/Code** names of any variables with differences are highlighted in an error colour. The examples below shows the case where the **[USERTXT]** variable is out of synch.
 
-Depending on whether the current or backup filter variables are being displayed, a **Backup Values** or **Restore Values** button is provided in the top right corner of the panel to allow the selected games filter variables to be backed up or restored - as seen in the images below.
+Depending on whether the current or backup filter variables are being displayed, a **Backup Values** or **Restore Values** button is provided in the top right corner of the panel to allow the selected games filter variables to be backed up or restored - as seen below.
 
 Pressing **Backup Values** or **Restore Values** button will backup or restore the selected games filter variables.
 
