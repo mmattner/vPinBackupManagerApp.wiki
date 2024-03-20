@@ -35,7 +35,7 @@ When custom filters are found to contain differences between the system and the 
 
 When differences have been detected, the **Selected Game Custom Filters** panel border is highlighted in an error colour. The examples below shows the case a new filter has been created to search for files matching the pattern **[GAMENAME].dat** in the **Tables** folder.
 
-Depending on whether the current or backup custom filters are being displayed, a **Backup Filters** or **Restore Filters** button is provided in the top right corner of the panel to allow the selected games custom filters to be backed up or restored - as seen in the images below.
+Depending on whether the current or backup custom filters are being displayed, a **Backup Filters** or **Restore Filters** button is provided in the top right corner of the panel to allow the selected games custom filters to be backed up or restored - as seen below.
 
 Pressing **Backup Values** or **Restore Values** button will backup or restore the selected games CUSTOM filters.
 
