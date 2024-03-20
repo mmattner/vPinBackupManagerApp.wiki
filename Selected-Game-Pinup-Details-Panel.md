@@ -15,7 +15,7 @@ When Pinup details are found to contain differences between the system and the b
 
 When differences have been detected, the **Selected Game Pinup Details** panel border is highlighted in an error colour. The examples below show the case where the **Game Theme** and **ROM** values are out of synch.
 
-Depending on whether the current or backup filter variables are being displayed, a **Backup Values** or **Restore Values** button is provided in the top right corner of the panel to allow the selected games Pinup details to be backed up or restored - as seen in the images below.
+Depending on whether the current or backup filter variables are being displayed, a **Backup Values** or **Restore Values** button is provided in the top right corner of the panel to allow the selected games Pinup details to be backed up or restored - as seen below.
 
 Pressing **Backup Values** or **Restore Values** button will backup or restore the selected games Pinup details.
 ![image](https://github.com/mmattner/vPinBackupManagerApp/assets/483200/eecc060e-a6a0-48ca-97ce-18fa81bf0380)
