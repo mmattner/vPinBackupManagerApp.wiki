@@ -24,7 +24,7 @@ Three buttons are provided to allow users to **Create** new, **Update** or **Del
 
 Once defined, custom file filters will be considered along with the default file filters for the games emulator and influence which files are considered part of the game.
 
-The example below shows a new custom filter being added to **Fish Tales (Williams 1992) JLouLoulou 0.5** to add an extra data file to the Tables directory. Other panels are immedialtely updated after the filter is added.
+The example below shows a new custom filter being added to **Fish Tales (Williams 1992) JLouLoulou 0.5** to add an extra data file to the Tables directory. Other panels are immediately updated after the filter is added.
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameCustomFiltersCreateFilter.gif"  width="958" alt="Selected Game Custom Filters Create Filter">
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Making Custom Filters Global
