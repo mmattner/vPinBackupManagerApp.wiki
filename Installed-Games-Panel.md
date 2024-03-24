@@ -8,7 +8,7 @@ Entries within this table have a colour coded first column marker used to indica
 
 In the screenshot shown, the first three rows are selected.
 * The first row is a game that has been backed up but the backup does not match the game on disk - shown with a red first column marker.
-* The second row is a game that has been backed up and the backup matches the game on disk - shown with a green first column marker.
+* The second row is a game that has been backed up and the backup matches the game on disk - shown with a green first column marker. This row is also selected.
 * The third row is a game that has not been backed up - shown with a white first column marker.
 
 Jump straight to [Installed Games Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-Installed-Games-Control-Buttons) if you want to jump straight into using the tool.
