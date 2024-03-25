@@ -49,6 +49,8 @@ While each emulator block only contains the emulator name by default, the blocks
 * _**Pinup**_<br/>
 The Pinup block, is provided to explicitly define the location of the **Pinup System** application. Like each emulator block, the Pinup block is designed to allow additional advanced settings to be added as needed. Refer to [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings) below for additional settings that can be added here.
 The **PinupDir** value may be absolute or relative (the default), when set to relative, the path is relative to the value of **VpinballBasePath**.
+* _**ForceGameRescanAtStartup**_<br/>
+This value corresponds to the value <strong>Force Rescan of All Games at Startup</strong> described in the <strong>Settings Menu</strong> section above.
 * _**LogLevel**_<br/>
 This value corresponds to the value **Logging Level** described in the **Settings** Menu section above.
 * _**LogRotationSizeMb**_<br/>
