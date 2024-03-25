@@ -24,6 +24,8 @@ The **Export Host Identifier** will be shown shaded red if the current value is 
 **WARNING: Updating the Export Host Identifier value will result in all existing export files being deleted as they will not be valid with a new Export Host Identifier.**<br/>
 * _**This Host Identifier**_<br/>
 This value provides a read only view of the current machines host identifier which can be copied into another **VPBM** instances **Export Host Identifier** field. All games backed up by **VPBM** on this machine will use this host identifier to lock the backup files. Any backups imported to this machine from other machines must be encoded with this identifier to allow them to be extracted.
+* _**Force Rescan of All Games at Startup**_<br/>
+By default, at startup, all file content of all games is re-scanned to ensure <strong>VPBM</strong> provides an up-to-date picture of the system. For large collections this can be time consuming. Disabling this checkbox will result in scans only occurring for games without an existing manifest. This can save time but may result in out of date information being displayed. a <strong>Refresh Selected Rows</strong> button is provided on the <strong>Installed Games</strong> panel to allow these games to be rescanned at any time. This option can be used when it is known that system changes haven't ocurred between runs of <strong>VPBM</strong>.
 * _**Logging Level**_<br/>
 Provides the ability to alter the level of log detail produced. There are 6 levels available, in order from most granular to least, they are: Verbose, Debug, Information, Warning, Error, Fatal. The default level of Information is generally a suitable level to use, Verbose, or Debug would generally only be used by developers, while setting logging to Warning, Error, Fatal will reduce logging to only log in cases where abnormal events have occurred.
 * _**Log Rotation Size (Mb)**_<br/>
@@ -31,7 +33,7 @@ All log files are rotated daily. This value allows users to rotate logs based on
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Editing Settings File Manually
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationSettingsDefaultConfig.jpg" width="430" alt="Application Settings Default Config">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationSettingsDefaultConfig.jpg" width="490" alt="Application Settings Default Config">
 
 The process for manually editing settings is simple, open the file vPinBackupManager.json located in the VPBM installation directory using your preferred text editor and edit the appropriate files discussed above.<br/> 
 **WARNING: The Name values within the Emulators and Pinup blocks must not be altered as this is designed to match values stored within Pinup System.** <br/>
@@ -55,7 +57,7 @@ This value corresponds to the value **Log Rotation Size (Mb)** described in the 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Advanced Settings
 Advanced settings are only intended to be updated by users with an advanced knowledge of **VPBM** configuration and allow a mechanism to add new global filtering rules for emulators.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationSettingsAdvancedConfig.jpg" width="430" alt="Application Settings Advanced Config">
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/applicationSettingsAdvancedConfig.jpg" width="490" alt="Application Settings Advanced Config">
 
 By default, each emulator configuration in the Emulators configuration block contains only a Name value, providing a way for **VPBM** to identify the pinball emulators that it supports, similarly the **Pinup** configuration block contains only a **PinupDir** value indicating the location of the base **Pinup System** directory.
 Advanced users can add configuration elements to these configuration blocks to alter the way the **VPBM** manages the backup/restore process. The core function performed by **VPBM** is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of **filters** defined for each emulator type and **Pinup System** which are used to identify files that match individual games.
