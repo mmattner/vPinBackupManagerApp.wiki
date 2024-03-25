@@ -118,6 +118,7 @@ Alternatively, games can be imported by using the following process:
 2. Drag the files onto the VPBMs Installed Games Table (as highlighted in red below) and drop them to trigger the import.
 
 **Refresh Selected Rows**
+
 Pressing this button results in a rescan of all content found in the selected rows set of games. This behaves similarly to the <strong>Refresh</strong> menu option in the <strong>File</strong> menu, but only for those rows selected.
 
 
