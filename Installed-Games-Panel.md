@@ -4,7 +4,7 @@ This panel displays all games that are installed in the Pup database in a sortab
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGames.jpg" width="576" alt="Installed Games"/>
 
 
-Entries within this table have a colour coded first column marker used to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table, plus an additional <strong>Refresh Selected Games</strong> button on the row below. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
+Entries within this table have a colour coded first column marker used to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
 
 In the screenshot shown, the first three rows are selected.
 * The first row is a game that has been backed up but the backup does not match the game on disk - shown with a red first column marker.
@@ -68,7 +68,7 @@ Sorting can be performed on both the Emulator and Name columns in either an asce
 
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Installed Games Control Buttons
-Six buttons across the top of the Installed Games panel provide the key operations that are perfomed within VPBM. With the exception of "Import Backups" operations are performed on all selected games and described below:
+Six buttons across the top of the Installed Games panel, plus an additional <strong>Refresh Selected Rows</strong> on the row below provide the key operations that are perfomed within VPBM. With the exception of "Import Backups" operations are performed on all selected games and described below:
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesButtons.jpg" width="576" alt="Installed Games Buttons">
 
@@ -116,6 +116,10 @@ Pressing this button results in a file dialog being opened allowing games to be 
 Alternatively, games can be imported by using the following process:
 1. Use the Windows File Explorer to locate the backup file(s) to import and select them.
 2. Drag the files onto the VPBMs Installed Games Table (as highlighted in red below) and drop them to trigger the import.
+
+** Refresh Selected Rows **
+Pressing this button results in a rescan of all content found in the selected rows set of games. This behaves similarly to the <strong>Refresh</strong> menu option in the <strong>File</strong> menu, but only for those rows selected.
+
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesDropFiles.jpg"  width="576" alt="Installed Games Drop Files">
 
