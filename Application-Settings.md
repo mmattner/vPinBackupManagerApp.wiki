@@ -65,6 +65,8 @@ By default, each emulator configuration in the Emulators configuration block con
 Advanced users can add configuration elements to these configuration blocks to alter the way the **VPBM** manages the backup/restore process. The core function performed by **VPBM** is to search for all files associated with an individual game and package these files up into a standalone game backup, this process is driven by a set of **filters** defined for each emulator type and **Pinup System** which are used to identify files that match individual games.
 Embedded within each emulator configuration is an additional **PathFilters** block, which by default is not used. This block however can be added to allow users to specify additional file filters that should be applied globally for a specific emulator, or **Pinup System**. This functionality should only be used where a new filter is to be applied to all games for a given emulator, in cases where a single game requires additional filters, refer to [Selected Game Custom Filters Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Custom-Filters-Panel).
 Filters make use of some **VPBM** variables, and allow **VPBM** to calculate their values at runtime, which are:
+* _**[GAMEFOLDER]**_<br/>
+The path to the game relative to the base folder of the games emulator, as configured in Pinup System.
 * _**[GAMENAME]**_<br/>
 The name of the game as found on disk, minus the game extension.
 * _**[GAMECODE]**_<br/>
