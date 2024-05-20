@@ -1,1 +1,1 @@
-xxxx
+The **Find Orphaned Content menu** option launches a dialog wihich allows the user to make use of **VPBM** filters to identify and manage potential unused game content. Refer to TODO for more information on use of this dialog.
