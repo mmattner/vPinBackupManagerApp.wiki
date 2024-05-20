@@ -16,3 +16,12 @@ A request to delete files results in a dialog to allow the user to confirm the d
 
 Requests to delete content re done via the right mouse button context menu.
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/orphanedContentDelete.gif" width="785" alt="Installed Games Filtering"/>
+
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Allow Orphaned Content
+While best attempts are made, not all content identified as orphan content will require deletion. One example of this would be games not yet installed in Pinup System that the user intends to keep or install down the track.
+
+To address this situation, users can exclude content from the main list of potential orphaned content by using the **Add Item(s) to Allowed Orphans** right mouse button context menu. This option hides selected content, to allow users to focus on other content. This process is completely reversable as seen in the example below.
+
+In the example, 5 files are initially marked as allowed, and immediately hidden from the list of orphaned content. The user then reverses this change by using the **Display Allowed Orphan Content** radio button to change the view to a tree-view displaying the list of orphaned content that the user has marked as allowed, which allows users to use the right mouse context menu to clear files that have been marked as allowed.
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/orphanedContentExclude.gif" width="785" alt="Installed Games Filtering"/>
