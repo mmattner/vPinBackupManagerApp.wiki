@@ -33,9 +33,9 @@ Should it be determined that a custom filter should be applied to all games for 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Backup and Restore of Custom Filters
 When custom filters are found to contain differences between the system and the backup, it is possible to perform a backup or restore of just the custom filters configuration - saving the need to perform another full game backup or restore.
 
-When differences have been detected, the **Selected Game Custom Filters** panel border is highlighted in an error colour. The examples below shows the case a new filter has been created to search for files matching the pattern **[GAMENAME].dat** in the **Tables** folder.
+When differences have been detected, the **Selected Game Custom Filters** panel border is highlighted in an error colour. The examples below shows the case a new filter has been created to search for files matching the pattern **[GAMENAME].dat** in the same folder as the game file resides.
 
-Depending on whether the current or backup custom filters are being displayed, a **Backup Filters** or **Restore Filters** button is provided in the top right corner of the panel to allow the selected games custom filters to be backed up or restored - as seen below.
+Depending on whether the current or backup custom filters are being displayed, a **Backup Filters** or **Restore Filters** button is provided in the top right corner of the panel to allow the selected games custom filters to be backed up or restored.
 
 Pressing **Backup Values** or **Restore Values** button will backup or restore the selected games CUSTOM filters.
 
