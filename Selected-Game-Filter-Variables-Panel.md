@@ -21,6 +21,8 @@ Not all filter variables can be edited by the user (for instance **[GAMENAME]**)
 Not all games contain all filter variables. When no evidence can be found in game scripts of a variable being required, it is greyed out in the **File Variables Panel**. An example of this is **[VPREGCODE]** in the provided image. Even when a variable is greyed out, should the user detect that it is required, an override can still be applied by ticking the associated checkbox.
 
 A summary of available filter variables is provided below:
+## **[GAMEFOLDER]** - (All emulators) 
+This value is calculated based on several values. Firstly, the configured **GameDir** Pinup System setting for the selected games emulator forms the base of the folder. If the game exists ina sub-path of this folder then this sub-path is stored within the **GameFilename** value stored within the Pinup System database. This value is appended to the initial **GameDir** value. So for a VPX game with a filename called **myTables/myFirstGame.vpx**, assuming the default value of **Tables** set for the VPX emulator in Pinup, system, the expected value of **[GAMEFOLDER]** would be **Tables/myTables**.
 ## **[GAMENAME]** - (All emulators) 
 This value is taken straight from the Pinup System database. As such it cannot be overridden, as this a fundamental element of how Pinup System works. This will usually be the game filename minus the file extension.
 ## **[GAMECODE]** - (All emulators) 
