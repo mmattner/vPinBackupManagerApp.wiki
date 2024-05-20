@@ -14,8 +14,8 @@ This content includes:
 
 The source of information viewed in this panel is determined by the selections made in the [Selected Game Display Control Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Display-Control-Panel).
 
-1. If **Disk** is selected, the displayed content is taken from the currently active Pinup Popper database.
-2. If **Backup** is selected, the displayed content is taken from the currently games backup file.
+1. If **>Display Current Content** is checked, the displayed content is taken from the currently active Pinup Popper database.
+2. If **Display Backup Content** is checked, the displayed content is taken from the currently games backup file.
 
 There are two components that make up this panel, these are listed here and described in further detail below.
 
@@ -52,10 +52,12 @@ The differences that may occur are:
 2. **File only occurs in the backup**: The file is not seen when viewing the current system, the file is highlighted in green when viewing the backup. The context menu when viewing the backup will allow the file to be restored or deleted from the backup.
 3. **File occurs in both systems but has different content**: The file is highlighted in red when viewing both the current system and the backup. The context menu will provide an option to backup or restore the file and to either delete the file or the file backup (whichever content is being viewed).
 
-If differences were found in either the **Selected Game Filter Variables** or the **Selected Game Custom Filters** panels, then the option to update files with differences is removed from the **Current Game Content** panel. This is because the values of filter variables and custom filters influences the file content displayed in the **Current Game Content** panel. As a result, these differences must be fixed first.
-
 In the case where it is content in the **VPReg.stg** file corresponding to the selected game that differs, the context menu options will appear on the **VPReg.stg** file itself rather than individual content.
 
 The image below shows a case where the games POV file has differences between the backup and the system and the backup content is being viewed.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameContentContextMenu.jpg" width="380" alt="Selected Game Content Context Menu">
+
+If differences were found in either the **Selected Game Filter Variables** or the **Selected Game Custom Filters** panels, then the option to update files with differences is removed from the **Current Game Content** panel for all files other than the game file itself. This is because the values of filter variables and custom filters influences the file content displayed in the **Current Game Content** panel. As a result, these differences must be fixed first. This case is shown below.
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameContentContextMenu-FilterDeltas.gif" width="380" alt="Selected Game Content Context Menu Deltas">
