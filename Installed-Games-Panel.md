@@ -7,9 +7,10 @@ This panel displays all games that are installed in the Pup database in a sortab
 Entries within this table have a colour coded first column marker used to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
 
 In the screenshot shown, the first three rows are selected.
-* The first row is a game that has been backed up but the backup does not match the game on disk - shown with a red first column marker.
+* The first row is a game that has been backed up but the contents of the backup does not match the contents of the game on disk - shown with a red first column marker..
 * The second row is a game that has been backed up and the backup matches the game on disk - shown with a green first column marker. This row is also selected.
 * The third row is a game that has not been backed up - shown with a white first column marker.
+Note that, just like in Pinup Popper, it is possible to have more than one game with the same Name, this generally occurs when the same game is stored in multiple sub-folders of the configured emulator <strong>Games Folder</strong>, but could also be the result of manual renaming of the game within Pinup system.
 
 Jump straight to [Installed Games Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-Installed-Games-Control-Buttons) if you want to jump straight into using the tool.
 
