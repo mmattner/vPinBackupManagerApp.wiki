@@ -133,8 +133,7 @@ Pressing this button results in a rescan of all content found in the selected ro
 This performs the same processing as the **Refresh** menu option in the **File** menu, effectively refreshing content for all rows.
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Installed Games Context Menu
-The operations provides by the **Games Table Control Buttons** section above are also available via a right mouse button context menu within the **Games Table**.
-The main operations provides by the **Games Table Control Buttons** section above are also available via a right mouse button context menu within the **Games Table**.
+The main operations provided by the **Games Table Control Buttons** section above are also available via a right mouse button context menu within the **Games Table**.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesContextMenu.gif" width="576" alt="Installed Games Context Menu">
 
