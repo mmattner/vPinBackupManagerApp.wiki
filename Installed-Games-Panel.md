@@ -10,6 +10,7 @@ In the screenshot shown, the first three rows are selected.
 * The first row is a game that has been backed up but the contents of the backup does not match the contents of the game on disk - shown with a red first column marker..
 * The second row is a game that has been backed up and the backup matches the game on disk - shown with a green first column marker. This row is also selected.
 * The third row is a game that has not been backed up - shown with a white first column marker.
+
 Note that, just like in Pinup Popper, it is possible to have more than one game with the same Name, this generally occurs when the same game is stored in multiple sub-folders of the configured emulator <strong>Games Folder</strong>, but could also be the result of manual renaming of the game within Pinup system.
 
 Jump straight to [Installed Games Control Buttons](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-Installed-Games-Control-Buttons) if you want to jump straight into using the tool.
