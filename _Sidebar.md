@@ -14,7 +14,7 @@
 * [Refresh Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-refresh-menu-option)
 * [Settings Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-settings-menu-option)
 * [Exit Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-exit-menu-option)
-## [Utilities Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Utilites-Menu)
+## [Utilities Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Utilities-Menu)
 ## [Help Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Help-Menu)
 * [Help Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-help-menu-option)
 * [Report Bug / Request Feature Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-report-bug--request-feature-menu-option)
