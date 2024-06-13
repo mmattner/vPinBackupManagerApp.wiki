@@ -25,6 +25,7 @@ Fields within the window will be highlighted to mark changes that have been made
 CSV filters are designed to operate on CSV files looking for a line within the CSV file matching a given key in supplied column. Ff found the entire line matching the supplied key and column will be extracted when backing up files.
 
 The example below shows a filter designed to extract a line of CSV text from a CSV file identified in the **Filter Path** text field. The filter will look for a line in the CSV file with the games **[GAMECODE]** value in the first column (column 0).
+
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/creatingCSVFilter.gif" width="586" alt="Create CSVFilter"/>
 
 ## XML Filters
