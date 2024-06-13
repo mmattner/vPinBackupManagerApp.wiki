@@ -1,7 +1,6 @@
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Settings Overview
 Settings are used to control finer details of how **VPBM** will operate. There are multiple ways of modifying settings targeting different experience levels.<br/>
-Most users will be able to do all that they need using the **File->Settings menu** which provides an integrated GUI to set the majority of application settings. This option is also the only way to add an **Export Host Identifier** to allow backups to be encoded for export to an alternate host. All backups are encoded to be only readable on the machine they were created on - but it is possibly to export these backups to be readable on another machine, using this setting.<br/>
-More experienced users have the ability to edit the configuration file directly using a text editor, while more advanced users are able to configure additional advanced filters to control the file matches assigned to each game. 
+Most users will be able to do all that they need using the **File->Settings** menu which provides an integrated GUI to set the majority of application settings, with more advanced settings used to customise configured emulators and filters available via the ####### window, also launched from the **File** menu.
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Settings Menu
 The **Settings** menu option found in the **File** menu provides a easy to use method for changing basic application settings.
 
