@@ -7,8 +7,9 @@ This panel displays all games that are installed in the Pup database in a sortab
 Entries within this table have a colour coded first column marker used to indicate the status of backups for the corresponding game. Users may select one or more rows in this table to operate on using the buttons seen across the top of the table. The most recently selected row is treated as the primary row selection and information about this row is displayed in other panels within the application.
 
 In the screenshot shown, the first three rows are selected.
-* The first row is a game that has been backed up but the contents of the backup does not match the contents of the game on disk - shown with a red first column marker..
-* The second row is a game that has been backed up and the backup matches the game on disk - shown with a green first column marker. This row is also selected.
+
+* The first row is a game that has been backed up but the contents of the backup does not match the contents of the game on disk - shown with a red first column marker.
+* The second row is a game that has been backed up and the contents of the backup matches the contents of the game on disk - shown with a green first column marker. This row is bolded and shaded in as it has also selected by the user.
 * The third row is a game that has not been backed up - shown with a white first column marker.
 
 Note that, just like in Pinup Popper, it is possible to have more than one game with the same Name, this generally occurs when the same game is stored in multiple sub-folders of the configured emulator **Games Folder**, but could also be the result of manual renaming of the game within Pinup system.
@@ -70,7 +71,7 @@ Sorting can be performed on both the Emulator and Name columns in either an asce
 
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Installed Games Control Buttons
-Six buttons across the top of the **Installed Games** panel, plus two additional **Refresh** buttons on the rows below provide the key operations that are perfomed within **VPBM**. With the exception of the **Import Backups** and **Refresh All** buttons, operations are performed on all selected games withing the **Installed Games** panel.
+Five buttons across the top of the **Installed Games** panel, plus two additional **Refresh** buttons on the right hand size of the panel provide the key operations that are perfomed within **VPBM**. With the exception of the **Import Backups** and **Refresh All** buttons, operations are performed on the selected games withing the **Installed Games** panel.
 The operations performed by these six buttons and described below:
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesButtons.jpg" width="576" alt="Installed Games Buttons">
@@ -105,26 +106,18 @@ Pressing this button deletes all selected game backups.
 **Import Backups**
 
 Pressing this button results in a file dialog being opened allowing games to be imported into the system. The process used to import games is:
-1. Click the Import Backups button.
-2. In the resulting Import VPBM Backups dialog, select one or more backups to restore.
-3. Press the Open button in the **Import VPBM Backups** dialog to trigger the import.
+1. Click the **Import Backups** button.
+2. In the resulting **Import VPBM Backups** dialog, select one or more backups to restore.
+3. Press the **Open** button in the **Import VPBM Backups** dialog to trigger the import.
 
 Alternatively, games can be imported by using the following process:
 1. Use the Windows File Explorer to locate the backup file(s) to import and select them.
-2. Drag the files onto the VPBMs Installed Games Table (as highlighted in red below) and drop them to trigger the import.
+2. Drag the files onto the **VPBM**s **Installed Games Table** (as highlighted in red below) and drop them to trigger the import.
 
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/installedGamesDropFiles.jpg"  width="576" alt="Installed Games Drop Files">
 
-**Export Backups**
-
-This button is only enabled if two pre-conditions are met:
-1. An **Export Path** value has been configured in settings to specify where exported backups should be placed.
-2. An **Export Host Identifier** value has been configured in settings to specify which host to generate exported backups for.
-If the button is pressed, the existing backups for all selected games will be processed, with new copies made encoded for export to the intended **Export Host Identifier** and placed in the configured export folder structure.
-Once generated, these exports can be copied onto media and transferred to the external export host for use (via its **import** functionality).
-
-**Refresh Selected Rows**
+**Refresh Selected**
 
 Pressing this button results in a rescan of all content found in the selected rows set of games. This behaves similarly to the **Refresh** menu option in the **File** menu, but only for those rows selected.
 
