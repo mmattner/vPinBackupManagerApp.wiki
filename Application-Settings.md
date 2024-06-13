@@ -19,8 +19,7 @@ This value is stored in the settings file as **BackupPath** and represents the p
 This value provides a read only view of the current machines host identifier which can be copied into another **VPBM** instances **Alternate Host Identifier 1** or **Alternate Host Identifier 2** field. All games backed up by **VPBM** on this machine will use this host identifier to lock the backup files. Any backups imported to this machine from other machines must have had this machine encoded when created using the alternate host approach.
 * _**Alternate Host Identifier 1 / Alternate Host Identifier 2**_<br/>
 **VPBM** has been designed such that backups cannot be freely shared. To achieve this, when backups are written, they are encoded with information about the host they were generated on, and up to two alternate hosts that they can be shared with. These fields allow these alternate host identifiers to be set.
-There is more information on this security model in [Backup File Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Backup-File-Management).
-
+There is more information on this security model in [Backup File Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Backup-File-Management).<br/>
 To obtain the code to use to support configuring alternate hosts, a copy of **VPBM** must be installed on the intended other host (which is required to process backups regardless). Open the **VPBM** instance on the other host and open the corresponding Settings dialog (this dialog). Once on the Settings dialog, select and copy the (green) This Host Identifier text value and copy this text to this machine via any available means. The value obtained can then be pasted into the Alternate Host Identifier 1/2 text field to specify this host.
 Hovering over the text field (if valid) will provide a description of the proposed host in a tooltip.
 * _**Force Rescan of All Games at Startup**_<br/>
