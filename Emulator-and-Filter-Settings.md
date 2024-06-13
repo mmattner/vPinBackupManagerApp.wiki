@@ -38,7 +38,7 @@ Four buttons are provided in the Emulator and Pinup Filters panel to manage cust
 * Delete Selected Filter - Deletes the selected custom filter
 Additionally, there are two toggles which allow the user to filter the contents of the **Emulator and Pinup Filters** panel based on the application the filter is applied to (the Emulator or Pinup) or on the origin of the filter (built-in or custom) as shown below.
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/emulatorAndFilterSettingsApplyTemplate.gif" width="1086" alt="Apply Filter Template"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/emulatorAndFilterSettingsFilterFilters.gif" width="1086" alt="Filter Filters"/>
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Create/Update Filter Window
 The **Create/Update Filter** window is used to either create new, or update existing emulator or Pinup filters. This window is launched from the **Emulator and Filter Settings** window when the user elects to use the **Create Emulator Filter**, **Create Pinup Filter** or **Update Selected Filter buttons**.
