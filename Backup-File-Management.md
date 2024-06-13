@@ -13,10 +13,10 @@ In the first scenario, a master host (**HostA**) has been configured to share ba
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/altHostsScenario1.jpg" width="661" />
 ## Scenario 2
 In the second scenario, backups created on **HostC** is only shared with **HostA**, however any backups created on hosts **HostA** or **HostB** are shared with all three hosts.
-
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/altHostsScenario2.jpg" width="661" />
 ## Scenario 3
 In the final scenario, all three hosts have been configured to support sharing with the other two hosts in the example. This scenario is the cleanest scenario to use, and would support a setup where backups are stored on a central drive accessible to the three hosts, avoiding the need to transfer backups. Furthermore, this scenario would remove the cases where backups are shared to a host unable to process it.
-
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/altHostsScenario3.jpg" width="661" />
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Incompatible Backup Checks
 At selected times **VPBM** will perform checks of backup files to ensure that they are compatible with the current host. Some of these checks are triggered automatically while others are triggered by the user.<br/>
 In most cases, when backup files are found to be incompatible, the user is given the option to delete them, or to shutdown to resolve. The exception to this is when the files found to be invalid are in a list of games being operated on in a bulk operation. in this case, the user is notified, and is able to take steps to address these issues post the bulk operation completing.
