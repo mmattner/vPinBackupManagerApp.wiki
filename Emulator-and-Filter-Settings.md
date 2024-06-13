@@ -21,15 +21,30 @@ The title of the window is updated to reflect the command that launched the wind
 Fields within the window will be highlighted to mark changes that have been made or invalid field values.
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/createUpdateFilter.jpg" width="586" alt="Create/Update Filter"/>
 
+The **Create/Update Filter** window is divided into two portions, the top portion is used to define the filter type being set in the **Filter Type** selector. A **Mandatory** checkbox is provided for any filters that must be present for a game, the **Filter Description** allows a free text description of the game and the **Filter Path** provides the path the filter should use.
+
+There are three types of filters that users can add, which will be described individually below, they are:
+* **FILE Filter** - this is the most common filter and will almost always be the only type of filter a user would add. For FILE filters.
+* **CSV Filter** - this filter is able to extract a line of data from a comma separated value (CSV) file.
+* **XML Filter** - this filter is able to extract a line of data from an extensible markup language (XML) file.
+For all filters, a set of filter variables found in the **Available Filters** panel can be used in the **Filter Path** text field or within the **Filter Details** panels (who's contents changes based on the filter type). Hovering over a filter variable will display a tooltip describing the variable, while double clicking it will copy it to the clipboard for pasting into fields.
+
+## FILE Filters
+**FILE** filters are filters looking for actual files within the parent application directory. In almost all cases, this is the filter that users require to use to add an additional files to filter on. Unlike CSV and XML filters, file filters allow multiple filters to be supplied to be searched for in the path specified in **Filter Path**.
+
+In the example below a filter is setup to search for a file in the **[GAMEFOLDER]** with a .txt extension that matches the games filename.
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/creatingFileFilter.gif" width="586" alt="Create FILE Filter"/>
+
 ## CSV Filters
-CSV filters are designed to operate on CSV files looking for a line within the CSV file matching a given key in supplied column. Ff found the entire line matching the supplied key and column will be extracted when backing up files.
+**CSV** filters are designed to operate on CSV files looking for a line within the CSV file matching a given key in supplied column. Ff found the entire line matching the supplied key and column will be extracted when backing up files.
 
 The example below shows a filter designed to extract a line of CSV text from a CSV file identified in the **Filter Path** text field. The filter will look for a line in the CSV file with the games **[GAMECODE]** value in the first column (column 0).
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/creatingCSVFilter.gif" width="586" alt="Create CSVFilter"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/creatingCSVFilter.gif" width="586" alt="Create CSV Filter"/>
 
 ## XML Filters
-XML filters are designed to operate on XML files looking for a node within the top level of the XML file matching a given key, if found the entire block corresponding to the top level key will be extracted when backing up files.
+**XML** filters are designed to operate on XML files looking for a node within the top level of the XML file matching a given key, if found the entire block corresponding to the top level key will be extracted when backing up files.
 
 The example below shows a filter designed to extract a node from the XML file identified in the **Filter Path** text field. The filter will look for a node within the top level of the XML file which matches a games **[GAMECODE]** value.
 
