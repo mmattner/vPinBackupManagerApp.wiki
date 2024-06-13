@@ -43,6 +43,8 @@ Integrated help is provided, with the various menus and application panels makin
 
 ## Help Quick Links
 * [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings)
+* [Emulator and Filter Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Emulator-and-Filter-Settings)
+* [Backup File Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Backup-File-Management)
 * [File Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/File-Menu)
 * [Utilities Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Utilities-Menu)
 * [Help Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Help-Menu)
