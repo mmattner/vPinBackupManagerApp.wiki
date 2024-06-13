@@ -15,7 +15,7 @@
 * [The Emulator Settings Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Emulator-and-Filter-Settings#-the-emulator-settings-panel)
 * [The Emulator and Pinup Filters Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Emulator-and-Filter-Settings#-the-emulator-and-pinup-filters-panel)
 * [The Create/Update Filter Window](https://github.com/mmattner/vPinBackupManagerApp/wiki/Emulator-and-Filter-Settings#-the-createupdate-filter-window)
-* [Applying/Cancelling Emulator and Filter Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Emulator-and-Filter-Settings#-applying/cancelling-emulator-and-filter-settings)
+* [Applying/Cancelling Emulator and Filter Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Emulator-and-Filter-Settings#-applyingcancelling-emulator-and-filter-settings)
 ## [Backup File Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Backup-File-Management)
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Backup-File-Management#-overview)
 * [Example Scenarios](https://github.com/mmattner/vPinBackupManagerApp/wiki/Backup-File-Management#-example-scenarios)
