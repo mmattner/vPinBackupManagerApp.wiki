@@ -10,7 +10,7 @@ Below are three example scenarios of how alternate hosts may be configured on a 
 
 ## Scenario 1
 In the first scenario, a master host (**HostA**) has been configured to share backups with two connected hosts (**HostB** and **HostC**) however backups created on **HostB** and **HostC** are only shared with the master host **HostA**.
-  
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/altHostsScenario1.jpg" width="661" />
 ## Scenario 2
 In the second scenario, backups created on **HostC** is only shared with **HostA**, however any backups created on hosts **HostA** or **HostB** are shared with all three hosts.
 
