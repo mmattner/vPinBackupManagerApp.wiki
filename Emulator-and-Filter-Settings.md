@@ -10,6 +10,16 @@ There are two main functions of the Emulator and Filter Settings window, they ar
 * For each identified emulator, allowing users to view all filters that will be applied and allow them to add additional custom filters to address cases where game content is not correctly being located by built-infilters.
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Emulator Settings Panel
+Located at the top of the **Emulator and Filter Settings** window, this panel is largely provided to allow users to view details of emulators that have been defined within the **PinUP Popper Setup**s, **Emulators Setup** page. An example of which is shown below.
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/pinupEmulatorSetup.jpg" width="554" alt="Pinup Emulator Setup"/>
+
+Any emulator that is found in this setup, and that has been marked as active via the **Emulator Active in System** checkbox, will be displayed in the **Emulator Settings** panel. The panel below is the result of the **Visual Pinball X**, **Future Pinball** and a second VPX instance **Visual Pinball X2** being activated in **Pinup Popper Setup**. Key settings values set in **Pinup Popper Setup** are displayed in the **Emulator Settings** panel for easy reference as well as a **Emulator Template** selector which is enabled for emulators that don't have built in templates allocated to them.
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/emulatorSettingsPanel.jpg" width="1080" alt="Emulator Settings Panel"/>
+
+
+
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Emulator and Pinup Filters Panel
 
