@@ -8,3 +8,22 @@ These filters are different to the game specific filters that can be created as 
 There are two main functions of the Emulator and Filter Settings window, they are:
 * Viewing all emulators enabled in Pinup Popper Setup, and for non-standard emulators, specifying any built-in emulator templates to apply.
 * For each identified emulator, allowing users to view all filters that will be applied and allow them to add additional custom filters to address cases where game content is not correctly being located by built-infilters.
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Emulator Settings Panel
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Emulator and Pinup Filters Panel
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Create/Update Filter Window
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/creatingXMLFilter.gif" width="86" alt="Create XML Filter"/>
+## Applying/Cancelling Changes to a Filter
+Three buttons are available at the bottom of the Create/Update Filter window, that provide the ability to save or forget changes, they are:
+* **Revert** - Any changes made since the form was opened are reversed.
+* **Save** - Current values are saved and the window is closed - this button is only available if the window contains valid values.
+* **Close** - The window is closed with no changes made.
+Note that any filter changes applied on this window are only saved back to the parent Emulator and Filter Settings window, changes need to be saved on this page as well for them to be saved and used by the application.
+
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Applying/Cancelling Emulator and Filter Settings
+Two buttons are available at the bottom of the **Emulator and Filter Settings** window, that provide the ability to save or forget changes, they are:
+* **Save** - Current values are saved and the window is closed - this button is only available if the window contains valid values.
+* **Close** - The window is closed with no changes made.
