@@ -15,7 +15,8 @@ There are two main functions of the Emulator and Filter Settings window, they ar
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Create/Update Filter Window
 
-<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/creatingXMLFilter.gif" width="86" alt="Create XML Filter"/>
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/creatingXMLFilter.gif" width="586" alt="Create XML Filter"/>
+
 ## Applying/Cancelling Changes to a Filter
 Three buttons are available at the bottom of the Create/Update Filter window, that provide the ability to save or forget changes, they are:
 * **Revert** - Any changes made since the form was opened are reversed.
