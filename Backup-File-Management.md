@@ -32,4 +32,5 @@ When the currently selected (to display) game changes, or an operation is perfor
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/incompatibleBackupFileDetected.jpg" width="852" />
 ## Bulk Operatons
 When a bulk operation is launched which requires backup content to be processed, any backups with issues are skipped and a report is provided following the operation to outline the issues discovered, such as the dialog below, which shows that two backups could not be restored out of the backups selected due to incompatibilities. Should incompatibilities be detected, electing to use the Refresh commands will allow the user to see the explicit backups in question and allow them to be deleted if required.
+
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/skippedGameSummary.jpg" width="378" />
