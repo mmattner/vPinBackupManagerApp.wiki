@@ -31,6 +31,7 @@
 * [Help Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-help-menu-option)
 * [About Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-about-menu-option)
 * [Change Log Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-change-log-menu-option)
+* [Report Bug / Request Feature Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/Help-Menu#-report-bug--request-feature-menu-option)
 ## [Installed Games Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel)
 * [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-overview)
 * [Viewing Backup Differences](https://github.com/mmattner/vPinBackupManagerApp/wiki/Installed-Games-Panel#-viewing-backup-differences)
