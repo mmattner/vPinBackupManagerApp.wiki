@@ -6,3 +6,4 @@ The control allows the user to select whether game information is to be displaye
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/selectedGameDisplayControl.gif" width="754" alt="Selected Game Display Control"/>
 
 Content in other selected game content panels is updated to reflect the change and the title of these panels changed to reflect the display source, with the text "**(Backup)**" added if backup content ids being displayed. Controls in these other panels may be disabled when viewing backups if modification is not possible.
+If **VPBM** has been configiured to allow backup sharing to up to two alternate hosts, information about any alternate hosts set for the selected game will be displayed at the right of screen under the heading **Selected Game Backup Shared Hosts**.
