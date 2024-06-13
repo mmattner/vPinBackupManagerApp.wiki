@@ -23,6 +23,7 @@
 ## [File Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/File-Menu)
 * [Refresh Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-refresh-menu-option)
 * [Settings Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-settings-menu-option)
+* [Emulator and Filter Settings Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-emulator-and-filter-settings-menu-option)
 * [Exit Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-exit-menu-option)
 ## [Utilities Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Utilities-Menu)
 * [Find Orphaned Content](https://github.com/mmattner/vPinBackupManagerApp/wiki/Orphaned-Content-Manager)
