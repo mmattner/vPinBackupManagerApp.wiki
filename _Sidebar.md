@@ -11,6 +11,7 @@
 * [Editing Settings File Manually](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-editing-settings-file-manually)
 * [Advanced Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings#-advanced-settings)
 ## [Emulator and Filter Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Emulator-and-Filter-Settings)
+* [Overview](https://github.com/mmattner/vPinBackupManagerApp/wiki/Emulator-and-Filter-Settings#-overview)
 ## [Backup File Management](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Backup-File-Management)
 ## [File Menu](https://github.com/mmattner/vPinBackupManagerWiki/wiki/File-Menu)
 * [Refresh Menu Option](https://github.com/mmattner/vPinBackupManagerApp/wiki/File-Menu#-refresh-menu-option)
