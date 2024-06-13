@@ -4,3 +4,7 @@
 These filters are different to the game specific filters that can be created as described in [Selected Game Custom Filters Panel](https://github.com/mmattner/vPinBackupManagerApp/wiki/Selected-Game-Custom-Filters-Panel) as these filters are applied to every game for the specific emulator, or in the case of user added **Pinup Popper** filters, they would be applied to every game in the system.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/emulatorAndFilterSettingsSummary.jpg" width="543" alt="Emulator and Filter Settings Window Summary"/>
+
+There are two main functions of the Emulator and Filter Settings window, they are:
+* Viewing all emulators enabled in Pinup Popper Setup, and for non-standard emulators, specifying any built-in emulator templates to apply.
+* For each identified emulator, allowing users to view all filters that will be applied and allow them to add additional custom filters to address cases where game content is not correctly being located by built-infilters.
