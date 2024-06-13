@@ -22,3 +22,14 @@ At selected times **VPBM** will perform checks of backup files to ensure that th
 In most cases, when backup files are found to be incompatible, the user is given the option to delete them, or to shutdown to resolve. The exception to this is when the files found to be invalid are in a list of games being operated on in a bulk operation. in this case, the user is notified, and is able to take steps to address these issues post the bulk operation completing.
 
 A high level summary of how checks are triggered is provided below.
+## Startup Checks
+At startup, **VPBM** checks the compatibility of all backups found for installed games. Should any backups be found to be incompatible, a warning dialog is provided detailing the backups found to be incompatible, logs are also updated to detail the incompatible backups. Users are then able to either automatically delete the incompatible backups, or shutdown and address the issues manually. At most 25 incompatible backups will be displayed in this dialog.
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/incompatibleBackupsWarning.jpg" width="530" />
+## Content Refresh/Display
+Users can manually trigger checks of backups (either all backups or just selected backups) by clicking one of the refresh commands from the main windows. Like at startup, an option is presented to delete all incompatible backups.
+
+When the currently selected (to display) game changes, or an operation is performed on the current game requiring access to the backup (such as performing an individual file restore) checks are made to ensure the backup is still compatible. If issues are found the user is prompted and may choose to delete (and recreate) the backup, or to shutdown and investigate why there are issues.
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/incompatibleBackupFileDetected.jpg" width="852" />
+## Bulk Operatons
+When a bulk operation is launched which requires backup content to be processed, any backups with issues are skipped and a report is provided following the operation to outline the issues discovered, such as the dialog below, which shows that two backups could not be restored out of the backups selected due to incompatibilities. Should incompatibilities be detected, electing to use the Refresh commands will allow the user to see the explicit backups in question and allow them to be deleted if required.
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/skippedGameSummary.jpg" width="378" />
