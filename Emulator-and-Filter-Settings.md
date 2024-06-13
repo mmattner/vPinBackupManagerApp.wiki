@@ -18,6 +18,14 @@ Any emulator that is found in this setup, and that has been marked as active via
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/emulatorSettingsPanel.jpg" width="1080" alt="Emulator Settings Panel"/>
 
+Both the **Visual Pinball X** and **Future Pinball** emulators are core emulators in the virtual pinball ecosystem, and as such the filters that each emulator requires to find key content is well understood. As such, templates have been developed for each emulator documenting these filter requirements with names matching the emulators. When an emulator is active in the system, **VPBM** looks to see if a filter exists with matching name and if such a filter does, it is locked in as the template used to represent that emulator.
+
+Defined emulators with names not matching **VPBM** filters will initially not have a template assigned, the user is then able to select an appropriate filter to allocate, if such a template exists.
+
+In the example below, as various emulator options are applied to the **Visual Pinball X2** emulator, the associated filters that would be applied are shown immediately in the **Emulator and Pinup Filters** panel.
+
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/emulatorAndFilterSettingsApplyTemplate.gif" width="1086" alt="Apply Filter Template"/>
+
 
 
 
