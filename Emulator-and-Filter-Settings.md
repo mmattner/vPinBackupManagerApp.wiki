@@ -14,6 +14,9 @@ There are two main functions of the Emulator and Filter Settings window, they ar
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Emulator and Pinup Filters Panel
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Create/Update Filter Window
+XML filters are designed to operate on XML files looking for a node within the top level of the XML file matching a given key, if found the entire block corresponding to the top level key will be extracted when backing up files.
+
+The example below shows a filter designed to extract a node from the XML file identified in the **Filter Path** text field. The filter will look for a node within the top level of the XML file which matches a games **[GAMECODE]** value.
 
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/creatingXMLFilter.gif" width="586" alt="Create XML Filter"/>
 
