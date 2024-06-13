@@ -14,6 +14,15 @@ There are two main functions of the Emulator and Filter Settings window, they ar
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Emulator and Pinup Filters Panel
 
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> The Create/Update Filter Window
+The **Create/Update Filter** window is used to either create new, or update existing emulator or Pinup filters. This window is launched from the **Emulator and Filter Settings** window when the user elects to use the **Create Emulator Filter**, **Create Pinup Filter** or **Update Selected Filter buttons**.
+
+The title of the window is updated to reflect the command that launched the window. In the example below, the window was launched as a result of the user pressing the **Create Emulator Filter** button while viewing the Future Pinball emulator.
+
+Fields within the window will be highlighted to mark changes that have been made or invalid field values.
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/createUpdateFilter.jpg" width="586" alt="Create/Update Filter"/>
+
+
+
 XML filters are designed to operate on XML files looking for a node within the top level of the XML file matching a given key, if found the entire block corresponding to the top level key will be extracted when backing up files.
 
 The example below shows a filter designed to extract a node from the XML file identified in the **Filter Path** text field. The filter will look for a node within the top level of the XML file which matches a games **[GAMECODE]** value.
