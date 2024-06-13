@@ -1,6 +1,6 @@
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Settings Overview
 Settings are used to control finer details of how **VPBM** will operate. There are multiple ways of modifying settings targeting different experience levels.<br/>
-Most users will be able to do all that they need using the **File->Settings** menu which provides an integrated GUI to set the majority of application settings, with more advanced settings used to customise configured emulators and filters available via the ####### window, also launched from the **File** menu.
+Most users will be able to do all that they need using the **File->Settings** menu which provides an integrated GUI to set the majority of application settings, with more advanced settings used to customise configured emulators and filters available via the [Emulator and Filter Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Emulator-and-Filter-Settings) window, also launched from the **File** menu.
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Settings Menu
 The **Settings** menu option found in the **File** menu provides a easy to use method for changing basic application settings.
 
