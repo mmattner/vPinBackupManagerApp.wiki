@@ -16,5 +16,8 @@ The **VPBM** backup folder structures are scanned for game backups. Backups will
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Settings Menu Option
 The **Settings** menu option launches a dialog allowing users to adjust common **VPBM** settings. Refer to the **Settings Menu** section within [Application Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Application-Settings). Updating settings results in the application restarting to allow setting updates to be reflected.
 
+# <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Emulator and Filter Settings Menu Option
+The **Emulator and Filter Settings** menu option launches a window allowing users to inspect and modify filter settings related to emulators enabled within **Pinup Popper** as well as filters to detect Pinup content. Refer to [Emulator and Filter Settings](https://github.com/mmattner/vPinBackupManagerApp/wiki/Emulator-and-Filter-Settings) for details on how these emulator and filter settings can be managed.
+
 # <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/logo.png" width="20" /> Exit Menu Option
 The **Exit** menu option is used to terminate the application. Users can alternatively close the application with the **X** button in the top right corner.
