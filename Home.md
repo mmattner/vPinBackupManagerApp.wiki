@@ -37,7 +37,7 @@ Pinup database game details are displayed, as is Pinup media, in a manner consis
 
 **VPBM** has been designed to quickly highlight to users when a games backup has fallen out of synch with the currently installed version of the game, allowing users to use the functions provides to address the inconsistencies.
 
-**VPBM** backup files are encrypted and locked to the machine that they were created on, however a mechanism is provided to export games to a known external system. For infromation on this feature, refer to the **Export Path** and **Export Host Identifier** settings described in [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings). This process does not allow games to be exported and shared universally.
+**VPBM** backup files are encrypted and locked to the machine that they were created on, however a mechanism is provided to share game backups with up to two known alternate hosts. For information on this feature, refer to the **Alternate Host Identifier 1** and **Alternate Host Identifier 2** settings described in [Application Settings](https://github.com/mmattner/vPinBackupManagerWiki/wiki/Application-Settings). This process does not allow games to be exported and shared universally.
 
 Integrated help is provided, with the various menus and application panels making up the application each having their own help buttons. Quick links to this help is provided below.
 
