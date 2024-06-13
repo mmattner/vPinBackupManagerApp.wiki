@@ -21,8 +21,13 @@ The title of the window is updated to reflect the command that launched the wind
 Fields within the window will be highlighted to mark changes that have been made or invalid field values.
 <img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/createUpdateFilter.jpg" width="586" alt="Create/Update Filter"/>
 
+## CSV Filters
+CSV filters are designed to operate on CSV files looking for a line within the CSV file matching a given key in supplied column. Ff found the entire line matching the supplied key and column will be extracted when backing up files.
 
+The example below shows a filter designed to extract a line of CSV text from a CSV file identified in the **Filter Path** text field. The filter will look for a line in the CSV file with the games **[GAMECODE]** value in the first column (column 0).
+<img src="https://github.com/mmattner/vPinBackupManager/blob/master/Help/img/creatingCSVFilter.gif" width="586" alt="Create CSVFilter"/>
 
+## XML Filters
 XML filters are designed to operate on XML files looking for a node within the top level of the XML file matching a given key, if found the entire block corresponding to the top level key will be extracted when backing up files.
 
 The example below shows a filter designed to extract a node from the XML file identified in the **Filter Path** text field. The filter will look for a node within the top level of the XML file which matches a games **[GAMECODE]** value.
